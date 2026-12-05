@@ -53,7 +53,7 @@ Right-click actual wheelbarrows, carts, or draft animals to pull, hitch, or insp
 [h2]Adventure Life Modular Suite[/h2]
 [list]
 [*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849167042][b]Adventure Life - Work & Build[/b][/url] (this mod)
-[*] [b]Adventure Life - Trade & Orders[/b] — Adventure world economy, freight contracts, artisan orders, markets, and optional Living Realms bridge.
+[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3851027212][b]Adventure Life - Trade & Orders[/b][/url] — Adventure world economy, freight contracts, artisan orders, markets, and optional Living Realms bridge.
 [*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849167173][b]Adventure Life - Book & Art[/b][/url] — Poetry, music, dance composition, performances, manuscript writing, copying, and Markdown export.
 [*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849167382][b]Adventure Life - Simplified Chinese (DFCN)[/b][/url] — Standalone Chinese localization (requires DFCN).
 [/list]
@@ -103,7 +103,7 @@ If you find a bug, please share what happened together with your DFHack console 
 [h2]Adventure Life 系列模组[/h2]
 [list]
 [*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849167042][b]Adventure Life - Work & Build（工作与建造）[/b][/url]（本模组）
-[*] [b]Adventure Life - Trade & Orders（贸易与订单）[/b] — 冒险模式世界经济、商队承运、工匠订货、寄售市场与可选 Living Realms 跨模式交接。
+[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3851027212][b]Adventure Life - Trade & Orders（贸易与订单）[/b][/url] — 冒险模式世界经济、商队承运、工匠订货、寄售市场与可选 Living Realms 跨模式交接。
 [*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849167173][b]Adventure Life - Book & Art（艺术创作）[/b][/url] — 诗乐舞创作、演出预览、书稿写作抄写与 Markdown 导出。
 [*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849167382][b]Adventure Life 简体中文汉化 (DFCN)[/b][/url] — 独立简体中文汉化插件，自动识别已安装模组。
 [/list]
@@ -117,6 +117,7 @@ If you find a bug, please share what happened together with your DFHack console 
 
 ## 2. 贸易与订单 · Adventure Life - Trade & Orders
 
+* 创意工坊页面：<https://steamcommunity.com/sharedfiles/filedetails/?id=3851027212>
 * 建议标题：`Adventure Life - Trade & Orders [DFHack]`（或双语 `Adventure Life - Trade & Orders [DFHack] / 冒险模式：贸易与订单`）
 
 ### English (BBCode)
@@ -158,7 +159,7 @@ Visible commercial caravans appear on the fast-travel map as purple markers with
 
 [h2]Adventure Life Modular Suite[/h2]
 [list]
-[*] [b]Adventure Life - Trade & Orders[/b] (this mod)
+[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3851027212][b]Adventure Life - Trade & Orders[/b][/url] (this mod)
 [*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849167042][b]Adventure Life - Work & Build[/b][/url] — Construction, fishing, workshops, farming, beekeeping, husbandry, and transport.
 [*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849167173][b]Adventure Life - Book & Art[/b][/url] — Composition, performances, manuscript writing, copying, and Markdown export.
 [*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849167382][b]Adventure Life - Simplified Chinese (DFCN)[/b][/url] — Standalone Chinese localization (requires DFCN).
@@ -208,7 +209,7 @@ Full bilingual manual, source code, and manual packages: https://github.com/Hmia
 
 [h2]Adventure Life 系列模组[/h2]
 [list]
-[*] [b]Adventure Life - Trade & Orders（贸易与订单）[/b]（本模组）
+[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3851027212][b]Adventure Life - Trade & Orders（贸易与订单）[/b][/url]（本模组）
 [*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849167042][b]Adventure Life - Work & Build（工作与建造）[/b][/url] — 建造、钓鱼、工坊、农牧与车辆运输。
 [*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849167173][b]Adventure Life - Book & Art（艺术创作）[/b][/url] — 诗乐舞创作、演出预览、书稿写作抄写与 Markdown 导出。
 [*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849167382][b]Adventure Life 简体中文汉化 (DFCN)[/b][/url] — 独立简体中文汉化插件，自动识别已安装模组。
@@ -263,7 +264,7 @@ Transcribe works between real quires and scrolls while preserving original autho
 [list]
 [*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849167173][b]Adventure Life - Book & Art[/b][/url] (this mod)
 [*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849167042][b]Adventure Life - Work & Build[/b][/url] — Pair to craft your own paper, scrolls, quires, and bind books.
-[*] [b]Adventure Life - Trade & Orders[/b] — Trade routes, freight contracts, artisan orders, and world economy.
+[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3851027212][b]Adventure Life - Trade & Orders[/b][/url] — Trade routes, freight contracts, artisan orders, and world economy.
 [*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849167382][b]Adventure Life - Simplified Chinese (DFCN)[/b][/url] — Standalone Chinese localization (requires DFCN).
 [/list]
 
@@ -309,7 +310,7 @@ Full documentation, source code, and manual download packages: https://github.co
 [list]
 [*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849167173][b]Adventure Life - Book & Art（艺术创作）[/b][/url]（本模组）
 [*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849167042][b]Adventure Life - Work & Build（工作与建造）[/b][/url] — 合装后可亲手造纸、制作书帖卷轴并装订成书。
-[*] [b]Adventure Life - Trade & Orders（贸易与订单）[/b] — 冒险模式世界经济、商队承运与工匠订货。
+[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3851027212][b]Adventure Life - Trade & Orders（贸易与订单）[/b][/url] — 冒险模式世界经济、商队承运与工匠订货。
 [*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849167382][b]Adventure Life 简体中文汉化 (DFCN)[/b][/url] — 独立简体中文汉化插件，自动识别已安装模组。
 [/list]
 
@@ -350,7 +351,7 @@ Full documentation, source code, and manual download packages: https://github.co
 [h2]Supported Adventure Life Mods[/h2]
 [list]
 [*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849167042][b]Adventure Life - Work & Build[/b][/url]
-[*] [b]Adventure Life - Trade & Orders[/b]
+[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3851027212][b]Adventure Life - Trade & Orders[/b][/url]
 [*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849167173][b]Adventure Life - Book & Art[/b][/url]
 [/list]
 
@@ -384,7 +385,7 @@ Full translation tables, rulesets, and documentation: https://github.com/HmiaoH/
 [h2]支持的系列模组[/h2]
 [list]
 [*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849167042][b]Adventure Life - Work & Build（工作与建造）[/b][/url]
-[*] [b]Adventure Life - Trade & Orders（贸易与订单）[/b]
+[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3851027212][b]Adventure Life - Trade & Orders（贸易与订单）[/b][/url]
 [*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849167173][b]Adventure Life - Book & Art（艺术创作）[/b][/url]
 [/list]
 

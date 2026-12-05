@@ -35,7 +35,7 @@
 
 [h2]Adventure Life 系列模组[/h2]
 [list]
-[*] [b]Adventure Life - Trade & Orders（贸易与订单）[/b]（本模组）
+[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3851027212][b]Adventure Life - Trade & Orders（贸易与订单）[/b][/url]（本模组）
 [*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849167042][b]Adventure Life - Work & Build（工作与建造）[/b][/url] — 建造、钓鱼、工坊、农牧与车辆运输。
 [*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849167173][b]Adventure Life - Book & Art（艺术创作）[/b][/url] — 诗乐舞创作、演出预览、书稿写作抄写与 Markdown 导出。
 [*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849167382][b]Adventure Life 简体中文汉化 (DFCN)[/b][/url] — 独立简体中文汉化插件，自动识别已安装模组。

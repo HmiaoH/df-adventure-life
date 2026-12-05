@@ -34,7 +34,7 @@ Visible commercial caravans appear on the fast-travel map as purple markers with
 
 [h2]Adventure Life Modular Suite[/h2]
 [list]
-[*] [b]Adventure Life - Trade & Orders[/b] (this mod)
+[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3851027212][b]Adventure Life - Trade & Orders[/b][/url] (this mod)
 [*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849167042][b]Adventure Life - Work & Build[/b][/url] — Construction, fishing, workshops, farming, beekeeping, husbandry, and transport.
 [*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849167173][b]Adventure Life - Book & Art[/b][/url] — Composition, performances, manuscript writing, copying, and Markdown export.
 [*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849167382][b]Adventure Life - Simplified Chinese (DFCN)[/b][/url] — Standalone Chinese localization (requires DFCN).

@@ -33,7 +33,7 @@
 [list]
 [*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849167173][b]Adventure Life - Book & Art（艺术创作）[/b][/url]（本模组）
 [*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849167042][b]Adventure Life - Work & Build（工作与建造）[/b][/url] — 合装后可亲手造纸、制作书帖卷轴并装订成书。
-[*] [b]Adventure Life - Trade & Orders（贸易与订单）[/b] — 冒险模式世界经济、商队承运与工匠订货。
+[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3851027212][b]Adventure Life - Trade & Orders（贸易与订单）[/b][/url] — 冒险模式世界经济、商队承运与工匠订货。
 [*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849167382][b]Adventure Life 简体中文汉化 (DFCN)[/b][/url] — 独立简体中文汉化插件，自动识别已安装模组。
 [/list]
 

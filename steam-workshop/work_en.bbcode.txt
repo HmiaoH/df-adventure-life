@@ -35,7 +35,7 @@ Right-click actual wheelbarrows, carts, or draft animals to pull, hitch, or insp
 [h2]Adventure Life Modular Suite[/h2]
 [list]
 [*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849167042][b]Adventure Life - Work & Build[/b][/url] (this mod)
-[*] [b]Adventure Life - Trade & Orders[/b] — Adventure world economy, freight contracts, artisan orders, markets, and optional Living Realms bridge.
+[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3851027212][b]Adventure Life - Trade & Orders[/b][/url] — Adventure world economy, freight contracts, artisan orders, markets, and optional Living Realms bridge.
 [*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849167173][b]Adventure Life - Book & Art[/b][/url] — Poetry, music, dance composition, performances, manuscript writing, copying, and Markdown export.
 [*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849167382][b]Adventure Life - Simplified Chinese (DFCN)[/b][/url] — Standalone Chinese localization (requires DFCN).
 [/list]
