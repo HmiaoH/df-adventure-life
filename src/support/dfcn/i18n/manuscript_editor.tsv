@@ -1,0 +1,316 @@
+# Inventory manuscript editor and physical-reading labels
+Travel journal	旅行日志
+Custom book	定制书籍
+Start writing	开始写作
+Simple writing	简易写作
+Detailed manuscript	精细写作
+Edit draft	完善草稿
+Edit draft (travel journal)	完善草稿（旅行日志）
+Edit draft (continuation)	完善草稿（续写）
+Continue with a new chapter	续写新章
+Book title	书名
+Book title: {s}	书名：{s1}
+Chapters	章目
+Use the native name creator	使用原版命名
+The native name creator is unavailable right now.	目前不能打开原版命名。
+Leave the title blank to name it automatically.	留空时自动取书名。
+Native title: {s}	原语言书名：{s1}
+Translated title: {s}	译名：{s1}
+Automatic title: {s}	自动章名：{s1}
+Published chapter	已定稿章节
+Save and exit	保存退出
+Discard	放弃
+Move up	上移
+Move down	下移
+Publish	定稿
+Automatic	自动
+Style	文风
+Style: {s}	文风：{s1}
+That medium is unavailable for native writing right now.	原版写作目前不能使用该介质。
+Discard the existing draft before copying onto this item.	请先放弃该介质上的草稿，再抄写作品。
+Manuscript	稿件
+Choose a writing form	选择写作体裁
+Page count	页数
+Edit manuscript field	编辑稿件字段
+Save field (Ctrl+S)	保存字段（Ctrl+S）
+Back (Esc)	返回（Esc）
+Load UTF-8 file	载入 UTF-8 文件
+Save the text as UTF-8 in dfhack-config/resident-contracts-manuscript.txt first.	先把文字保存到 dfhack-config/resident-contracts-manuscript.txt，采用 UTF-8 编码。
+Choose a valid UTF-8 text file of up to 64 KiB.	请使用有效的 UTF-8 文本文件，最大 64 KiB。
+Known historical events	已知史事
+Choose a known historical event	选择一件已知史事
+Clear subject and historical event	清除题材与史事
+Choose a subject appropriate to the writing form.	请选择适合该体裁的题材。
+Choose how to describe the source of this work.	请选择作品的来源性质。
+Documented account	有据记述
+Retelling	转述
+Fiction	虚构
+Manual	手册
+Oral story	口述故事
+Sermon	布道
+Time span	年代范围
+Biographical approach	传记体例
+Sources and citations	来源与引用
+Place or region	地点或区域
+Chronology	年代顺序
+Area or topic	区域或主题
+Route or organization	路线或组织方式
+Skill or topic	技能或主题
+Materials and tools	材料与工具
+Procedure	步骤
+Historical approach	史述体例
+Point of view	视角
+Tone	语气
+Argument	论题
+Conclusion	结语
+Setting	场景
+Plot	情节
+Ending	结尾
+Storyteller	讲述者
+Speaker	说话者
+Purpose	用途
+Rhyme and meter notes	韵脚与格律笔记
+Stanzas and verse	诗节与诗行
+Passage order notes	乐段顺序笔记
+Voice and instrument notes	声部与乐器笔记
+Score notes	乐谱笔记
+Dancers and roles	舞者与角色
+Accompaniment notes	伴奏笔记
+Movement and rhythm notes	动作与节奏笔记
+Dance sections	舞段
+Playback order	播放顺序
+Native passage order	原有乐段顺序
+Start with passage group {d}	开篇演奏第{d1}组乐段
+Voice {d}: {s}, {d} to {d} performers	声部{d1}：{s1}，{d2}至{d3}人
+Read manuscript text	查看手稿正文
+Copy this written work	抄写这一册
+Unset	未设置
+Multiple lines	多行
+Untitled	未命名
+Native title	自动题名
+Single work	独立单篇
+Book with chapters	分章书稿
+Discard the existing draft before beginning another work.	请先处理该介质上的草稿。
+Check the manuscript sections before writing.	请检查稿件的章节设置。
+New chapters follow the existing contents.	新章接在已有正文之后。
+The selected writing medium has changed.	选定的书写介质已经改变。
+The selected source copy has changed.	选定的底本已经改变。
+Write some text or choose a subject before finishing.	请先填写正文或选择题材。
+Move this chapter earlier	向前移动本章
+Move this chapter later	向后移动本章
+Remove this draft chapter	删除草稿章节
+Remove this chapter from the draft?	从草稿中删除本章吗？
+Remove extra draft chapters before switching to single work.	改为独立单篇前，请先删去多余的草稿章节。
+Preview manuscript	预览稿件
+Finish writing	定稿落笔
+Save draft and return	保存草稿并返回
+Choose a blank medium	选择空白介质
+Choose a work to copy	选择抄写底本
+Open the main inventory to choose a carried book or blank medium.	请先打开主库存，再选随身作品或空白介质。
+Choose a performance you know	选择你已掌握的演出作品
+Choose a craft lesson reviewed by your teacher	选择经老师验看的工艺课
+Discard manuscript draft	放弃草稿
+Discard your unpublished changes?	放弃本次尚未定稿的修改吗？
+Continue manuscript draft	继续编辑草稿
+Start a manuscript	开始写稿
+Compose a performance	创作演出作品
+Cancel writing task	取消书写作业
+Personal journal	自撰日志
+Chapter nature	章节性质
+Chapter date	章节日期
+Chapter place	章节地点
+Chapter citations	章节引文
+Chapter references	章节引用
+Chapters ({d})	章目（{d1}）
+Chapter nature: {s}	章节性质：{s1}
+Chapter date: {s}	章节日期：{s1}
+Chapter place: {s}	章节地点：{s1}
+Chapter citations: {s}	章节引文：{s1}
+Chapter references: {s}	章节引用：{s1}
+Section details	篇目详情
+Read manuscript preview	阅读稿件预览
+Single work uses its first section.	独立单篇使用第一节。
+The other chapters remain in the draft.	其余章节保留在草稿中。
+Review the retained chapters before finishing a single work.	定稿为独立单篇前，请检查保留的章节。
+The game did not record the full text of this work.	游戏未记录这篇作品的完整正文。
+Use a single line of text for the title.	题名请用单行文字。
+Choose a chapter nature.	请选择章节性质。
+Write a journal entry before finishing.	请先填写一段日志正文。
+Writing medium: {s}	书写介质：{s1}
+Pages to write: {d}	新增页数：{d1}
+Length: one scroll	篇幅：一份卷轴
+Writing time: {d} ticks	书写耗时：{d1} 游戏时刻
+Begin writing	开始落笔
+Stop the current writing task?	停止当前书写作业吗？
+Finish or cancel the current writing task first.	请先完成或取消当前书写作业。
+There is no writing task to resume.	没有可继续的书写作业。
+Other work is active. Resume this writing task when you are free.	你正在进行其他工作，空闲时可以继续书写。
+You need a free hand to write.	你至少需要一只空闲的手才能书写。
+You cannot read or write in your current form.	当前形态无法读写。
+Finish the previous composition first.	请先完成上一件演出作品。
+Resume writing ({d} of {d} ticks)	继续书写（{d1}/{d2} 游戏时刻）
+Page count: {d}	页数：{d1}
+Chapter {d}	第{d1}章
+Chapter {d}: {s}	第{d1}章　{s1}
+Writing form	体裁
+Writing form: {s}	体裁：{s1}
+Chapter title	章名
+Title: {s}	书名：{s1}
+Chapter title: {s}	章名：{s1}
+Source: {s}	来源：{s1}
+Layout: {s}	体例：{s1}
+Layout	体例
+Body text: {s}	正文：{s1}
+Time span: {s}	年代范围：{s1}
+Biographical approach: {s}	传记体例：{s1}
+Sources and citations: {s}	来源与引用：{s1}
+Place or region: {s}	地点或区域：{s1}
+Chronology: {s}	年代顺序：{s1}
+Area or topic: {s}	区域或主题：{s1}
+Route or organization: {s}	路线或组织方式：{s1}
+Skill or topic: {s}	技能或主题：{s1}
+Materials and tools: {s}	材料与工具：{s1}
+Procedure: {s}	步骤：{s1}
+Historical approach: {s}	史述体例：{s1}
+Point of view: {s}	视角：{s1}
+Tone: {s}	语气：{s1}
+Argument: {s}	论题：{s1}
+Conclusion: {s}	结语：{s1}
+Setting: {s}	场景：{s1}
+Plot: {s}	情节：{s1}
+Ending: {s}	结尾：{s1}
+Storyteller: {s}	讲述者：{s1}
+Speaker: {s}	说话者：{s1}
+Purpose: {s}	用途：{s1}
+Rhyme and meter notes: {s}	韵脚与格律笔记：{s1}
+Stanzas and verse: {s}	诗节与诗行：{s1}
+Passage order notes: {s}	乐段顺序笔记：{s1}
+Voice and instrument notes: {s}	声部与乐器笔记：{s1}
+Score notes: {s}	乐谱笔记：{s1}
+Dancers and roles: {s}	舞者与角色：{s1}
+Accompaniment notes: {s}	伴奏笔记：{s1}
+Movement and rhythm notes: {s}	动作与节奏笔记：{s1}
+Dance sections: {s}	舞段：{s1}
+Playback order: {s}	播放顺序：{s1}
+{d} to {d} times	{d1}至{d2}遍
+
+# Book workflow and manuscript panels
+Discard draft	弃稿
+Choose a writing method	选择写作方式
+Finish the previous native writing first.	请先完成上一次原版写作。
+Copy a work	抄写作品
+Edit draft ({s}, {d} chapters)	完善草稿（{s1}·{d1}章）
+Edit travel journal draft ({d} chapters)	完善草稿（旅行日志·{d1}章）
+Confirm transcription	确认抄写
+Unknown author	作者不详
+Begin transcription	开始抄写
+Subject and references	题材与引用
+Style and tone	文风与语气
+Source nature	来源性质
+Form details	体裁特有信息
+Single scroll	卷轴单篇
+References ({d})	引用（{d1}）
+Writing style: {s}, {s}	文风：{s1}，{s2}
+Draft chapter	草稿章节
+Retained in draft	保留在草稿
+Preview and publish	预览定稿
+Clear title	清除书名
+Character	出场人物
+Recipient	收信人
+Moral lesson	寓意
+Value agenda	价值主张
+Character: {s}	出场人物：{s1}
+Recipient: {s}	收信人：{s1}
+Moral lesson: {s}	寓意：{s1}
+Value agenda: {s}	价值主张：{s1}
+Clear reference	清除引用
+Return to chapter	返回章节
+Studied engravings	已研读雕刻
+Choose a scholar topic	选择学术主题
+Known scholar topics	已知学术主题
+Choose a scholar topic you have learned.	请选择角色已学过的学术主题。
+Choose an academic form for this topic.	此学术主题需要学术体裁。
+Choose an available reference role.	请选择有效的引用角色。
+Choose an available writing style.	请选择有效的文风。
+Choose a value.	请选择价值主张。
+Choose a value	选择价值主张
+Writing style	文风
+Style strength	文风程度
+Writing skill	参与技能
+Writing	写作
+Prose	散文
+Use automatic style	采用自动文风
+Set writing style	手动选择文风
+Meandering	漫谈
+Cheerful	明快
+Depressing	沉郁
+Rigid	刻板
+Serious	严肃
+Disjointed	跳跃
+Ornate	华丽
+Forceful	有力
+Humorous	幽默
+Immature	稚拙
+SelfIndulgent	自我沉溺
+Touching	动人
+Compassionate	悲悯
+Vicious	尖刻
+Concise	简练
+Scornful	讥讽
+Witty	机敏
+Ranting	慷慨激愤
+Thorough	贯穿全文
+Somewhat	略显
+Hint	隐约
+History and accounts	历史与记述
+Practical and academic	实用与学术
+Literary writing	文学写作
+Published form is fixed	已定稿作品的体裁固定。
+Published layout is fixed	此介质或已定稿作品的体例固定。
+Single work publishes its first section. Other sections stay in the draft.	单篇只定稿第一节，其余章节保留在草稿。
+Ready to write	可以开始落笔
+The book title will be filled automatically.	书名会自动补全。
+The writing form will be filled automatically.	未指定体裁，采用自动体裁。
+The source nature will be filled automatically.	未指定来源性质，采用默认来源性质。
+Writing uses the default style.	未手动指定文风，采用默认文风。
+Editing draft	编辑草稿
+Draft saved	草稿已保存
+Choose what to write about	选择作品题材
+Let the game choose	使用原版自动题材
+Choose a subject or image	选择人物、地点或图像
+A selected subject is cited in the original work.	指定题材会作为引用加入原版成品。
+That writing form could not be started.	无法开始原版写作。
+Novel	长篇小说
+Play	剧本
+Letter	书信
+Encyclopedia	百科全书
+Dictionary	词典
+Atlas	地图集
+Cast	人物表
+Scenes and acts	场次与幕次
+Sender	写信人
+Closing	结尾
+Organization	组织方式
+Language or terminology	语种或术语
+Biography (HistoricalFigure)	传记（人物）
+Cultural history (Entity)	文化史（团体）
+[Lock]	[锁]
+[Del?]	[删?]
+Fields {d}/{d}	已填{d1}/{d2}
+{d} pg, {s}	{d1}页·{s1}
+Text written	已写正文
+Text empty	正文空白
+Summary only	仅有概要
+Text retained	正文保留
+Empty retained	空稿保留
+Time {d}, auto {d}	{d1}时刻·自动{d2}项
+Delete chapter	删除本章
+Confirm delete	确认删除
+Reference role: {s}	当前引用角色：{s1}
+Manual style	手动文风
+Mode: {s}	模式：{s1}
+Skill: {s}	技能：{s1}
+Strength	文风程度
+Body text	正文
+Handwritten title	手写书名
+Unsaved changes	有未保存的改动

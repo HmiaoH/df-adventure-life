@@ -1,0 +1,29 @@
+[h1]Adventure Life - Simplified Chinese (DFCN)[/h1]
+[b]Standalone Simplified Chinese localization extension for the Adventure Life Adventure Mode mod suite.[/b]
+
+[url=https://github.com/HmiaoH/df-adventure-life/blob/main/README_EN.md]English Overview on GitHub[/url] | [url=https://github.com/HmiaoH/df-adventure-life]简体中文说明（GitHub）[/url]
+
+[h2]Getting Started[/h2]
+[list]
+[*] [b]Requires DFCN[/b] (Dwarf Fortress Simplified Chinese localization framework) and at least one [b]Adventure Life[/b] gameplay mod.
+[*] [b]No world-generation activation needed:[/b] DFCN automatically loads [code]dfcn-extension.toml[/code], dictionaries, and rulesets when subscribed.
+[*] [b]Safe to toggle anytime:[/b] Saves and contracts remain fully compatible when switching between English and Simplified Chinese.
+[/list]
+
+[h2]Automatic Detection & Scoped Translation[/h2]
+[list]
+[*] Automatically detects whichever Adventure Life gameplay mods you have installed ([b]Work & Build[/b], [b]Trade & Orders[/b], [b]Book & Art[/b], or any combination).
+[*] Translates native conversations, right-click menus, crafting & workshop recipes, freight manifests, art & manuscript editors, and dynamic notifications with proper names, materials, quantities, and directions.
+[*] Short generic labels are strictly scoped inside [code]::resident_contracts[/code] domains so vanilla screens and unrelated mods are never affected.
+[*] Run [code]resident-contracts l10n[/code] or [code]resident-contracts status[/code] in DFHack to inspect detected mods and verify dictionary status.
+[/list]
+
+[h2]Supported Adventure Life Mods[/h2]
+[list]
+[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849167042][b]Adventure Life - Work & Build[/b][/url]
+[*] [b]Adventure Life - Trade & Orders[/b]
+[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849167173][b]Adventure Life - Book & Art[/b][/url]
+[/list]
+
+[h2]Source Code & Dictionaries[/h2]
+Full translation tables, rulesets, and documentation: https://github.com/HmiaoH/df-adventure-life

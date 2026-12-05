@@ -1,0 +1,13 @@
+base = "resident_contracts::compass"
+
+[[rulesets]]
+[rulesets.rules]
+"north" = "北"
+"northeast" = "东北"
+"east" = "东"
+"southeast" = "东南"
+"south" = "南"
+"southwest" = "西南"
+"west" = "西"
+"northwest" = "西北"
+"nearby" = "附近"

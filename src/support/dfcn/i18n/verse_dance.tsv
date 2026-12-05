@@ -1,0 +1,120 @@
+# Native poetry structures and dance choreography.
+Verse parts: {d}	诗歌段落：{d1}
+Tonal meter	声调格律
+Accent meter	重音格律
+Caesura: {s}	停顿：{s1}
+Line {d} caesura: {s}	第 {d1} 行停顿：{s1}
+Initial	行首
+Medial	行中
+Terminal	行末
+Stanzas: {d}	{d1} 节
+Stanzas: {d} to {d}	{d1} 至 {d2} 节
+This verse part uses a shared native rhyme scheme.	此诗段使用原版共享韵式。
+{d} feet with pattern {s}	{d1} 个音步，模式为 {s1}
+Pattern {s}	模式 {s1}
+{d} syllables	{d1} 个音节
+Lines per stanza in part {d}: {d}	第 {d1} 段每节行数：{d2}
+Stanzas in part {d}: {d}	第 {d1} 段节数：{d2}
+Stanzas in part {d}: {d} to {d}	第 {d1} 段节数：{d2} 至 {d3}
+Part {d} meter: {d} feet with pattern {s}	第 {d1} 段格律：{d2} 个音步，模式为 {s1}
+Part {d} meter: Pattern {s}	第 {d1} 段格律：模式 {s1}
+Part {d} meter: {d} syllables	第 {d1} 段格律：{d2} 个音节
+Part {d}, line {d}: {d} feet with pattern {s}	第 {d1} 段第 {d2} 行：{d3} 个音步，模式为 {s1}
+Part {d}, line {d}: Pattern {s}	第 {d1} 段第 {d2} 行：模式 {s1}
+Part {d}, line {d}: {d} syllables	第 {d1} 段第 {d2} 行：{d3} 个音节
+Poem meter	诗歌格律
+Meter in part {d}	第 {d1} 段格律
+Part {d}, line {d} meter	第 {d1} 段第 {d2} 行格律
+Stanza count in part {d}	第 {d1} 段节数
+Stanza count: {d}	节数：{d1}
+Stanza length in part {d}	第 {d1} 段每节长度
+Lines per stanza: {d}	每节行数：{d1}
+AA	AA
+AB	AB
+BA	BA
+BB	BB
+AAA	AAA
+BAA	BAA
+ABA	ABA
+AAB	AAB
+ABB	ABB
+BBA	BBA
+BAB	BAB
+BBB	BBB
+Dance sections: {d}	舞段数：{d1}
+Dance grouping: {s}	舞者编制：{s1}
+Dance formation: {s}	舞蹈队形：{s1}
+Dance path: {s}	舞蹈行进路线：{s1}
+Basic dance step: {s}	基本舞步：{s1}
+Basic dance step: {s} ({d} steps)	基本舞步：{s1}（{d1} 步）
+Basic dance step: {s} ({d} degrees)	基本舞步：{s1}（{d1} 度）
+Dance movement {d}: {s}	舞蹈动作 {d1}：{s1}
+Dance movement {d}: {s} ({d} steps)	舞蹈动作 {d1}：{s1}（{d2} 步）
+Dance movement {d}: {s} ({d} degrees)	舞蹈动作 {d1}：{s1}（{d2} 度）
+Section {d} grouping: {s}	第 {d1} 段舞者编制：{s1}
+Section {d} formation: {s}	第 {d1} 段队形：{s1}
+Section {d} path: {s}	第 {d1} 段行进路线：{s1}
+Section {d} basic step: {s}	第 {d1} 段基本舞步：{s1}
+Section {d} basic step: {s} ({d} steps)	第 {d1} 段基本舞步：{s1}（{d2} 步）
+Section {d} basic step: {s} ({d} degrees)	第 {d1} 段基本舞步：{s1}（{d2} 度）
+Section {d}, movement {d}: {s}	第 {d1} 段动作 {d2}：{s1}
+Section {d}, movement {d}: {s} ({d} steps)	第 {d1} 段动作 {d2}：{s1}（{d3} 步）
+Section {d}, movement {d}: {s} ({d} degrees)	第 {d1} 段动作 {d2}：{s1}（{d3} 度）
+Dance formation	舞蹈队形
+Basic dance step	基本舞步
+Dance movement {d}	舞蹈动作 {d1}
+Formation in section {d}	第 {d1} 段队形
+Basic step in section {d}	第 {d1} 段基本舞步
+Section {d}, movement {d}	第 {d1} 段动作 {d2}
+Named step {d}, movement {d}	舞步 {d1} 的动作 {d2}
+Basic step {d}: {s}	基本舞步 {d1}：{s1}
+Turn angle: {d} degrees	转身角度：{d1} 度
+Step count: {d}	步数：{d1}
+Keep the native rule	保留原版规则
+The selected form rule is unavailable.	所选形式规则已不可用。
+Solo	独舞
+Partner	双人舞
+Group	群舞
+Single line	一列
+Several lines	数列
+Circle	单环
+Double circle	双环
+Loosely mingled	松散交错
+Turn clockwise	顺时针
+Turn counter clockwise	逆时针
+Improvised path	即兴路线
+Intricate path	复杂路线
+Square step	方形舞步
+Circular step	环形舞步
+Triangle step	三角舞步
+Figure eight step	八字舞步
+Intricate step	复杂舞步
+Dance	舞蹈
+Turn	转身
+Facial expression	面部表情
+Hand gesture	手势
+Straight walk	直线行走
+Curved walk	弧线行走
+Run	跑步
+Leap	跳跃
+Kick	踢腿
+Left kick	左腿踢出
+Right kick	右腿踢出
+Leg lift	抬腿
+Left leg lift	抬左腿
+Right leg lift	抬右腿
+Body level	身体高度
+Body level change	改变身体高度
+Arm carriage	手臂姿势
+Raised left arm	抬左臂
+Raised right arm	抬右臂
+Raised arms	抬起双臂
+Spin	旋转
+Independent body movement	独立身体动作
+Sway	摇摆
+Forward bend	前屈
+Backward bend	后仰
+Leftward bend	左侧弯
+Rightward bend	右侧弯
+Footwork	脚步动作
+Movement along line of dance	沿舞蹈路线移动

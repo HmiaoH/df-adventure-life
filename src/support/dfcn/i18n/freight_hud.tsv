@@ -1,0 +1,34 @@
+[Alt+P] Purchase and place on the ground	[Alt+P] 购买并放置在地上
+[Alt+P] Retrieve and place on the ground	[Alt+P] 取出并放置在地上
+Freight for {e}	送往{e1}的货单
+You have reached the delivery place.	已到达交付点。
+Delivery at {s} in {e}	交付点在{e1}的{s1}
+Delivery at {s} in {e}, underfoot	脚下是{e1}的{s1}
+Delivery at {s} in {e}, {d} steps {s}	交付点在{e1}的{s1}，向{s2}{d1}步
+Delivery at {s} in {e}, {d} steps {s} and {d} steps {s}	交付点在{e1}的{s1}，向{s2}{d1}步、向{s3}{d2}步
+Money for the shops: {d}	采买款　{d1}
+At {s}, {d} each ({d} total)	在{s1}采买，每件{d1}，共{d2}
+{s}: {d} each, {d} in all	{s1}　单价{d1}，共{d2}
+Manifest {d} of {d} - next	货单 {d1}/{d2} · 下一张
+Cargo: {d} ordinary {i}	货物　{d1}件普通品质的{i1}
+Cargo: {d} well-crafted {i}	货物　{d1}件做工精良品质的{i1}
+Cargo: {d} finely-crafted {i}	货物　{d1}件制作精细品质的{i1}
+Cargo: {d} superior {i}	货物　{d1}件上乘品质的{i1}
+Cargo: {d} exceptional {i}	货物　{d1}件卓越品质的{i1}
+Cargo: {d} masterwork {i}	货物　{d1}件杰作品质的{i1}
+receiving ground	收货场
+central receiving ground	中央收货场
+central forest clearing	林中空地
+trade depot	贸易站
+market square	集市广场
+warehouse	仓库
+counting house	账房
+public courtyard	公共庭院
+mead hall	蜜酒厅
+public meadow	公共草地
+shop counter	商铺柜台
+market stall	摊位
+market tree	贸易树屋
+shaping tree	塑木树屋
+import shop	外来货商铺
+shop	商铺

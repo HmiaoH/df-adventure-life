@@ -1,0 +1,7 @@
+schema = 1
+id = "dfcn_resident_contracts_zh_hans"
+version = 18
+language = "zh-Hans"
+name = "居民委托与工匠订单"
+translations = "dfcn/translations.tsv"
+rulesets = "dfcn/rulesets/zh-Hans"

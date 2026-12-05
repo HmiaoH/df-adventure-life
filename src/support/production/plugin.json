@@ -1,0 +1,7 @@
+{
+  "id": "production",
+  "suite_api": 1,
+  "requires": [
+    "world-data"
+  ]
+}

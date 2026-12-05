@@ -1,0 +1,52 @@
+nearby	附近
+north	北
+northeast	东北
+east	东
+southeast	东南
+south	南
+southwest	西南
+west	西
+northwest	西北
+carve wooden cup	雕刻木杯
+This resident has no confirmed identity yet.	居民身份尚未就绪
+Your conversation partner has changed.	交谈对象已改变
+This bounty is unavailable.	侦察尚未交付或悬赏已接取
+The bounty target has changed.	目标已改变
+You cannot claim this reward yet.	当前无法领取
+Choose a reward.	请选择报酬
+The supplied material is invalid.	来料材质无效
+Item delivery failed.	物品交付失败
+Could not transfer ownership of the item.	无法变更物品归属
+Could not make the item.	无法生成成品
+Could not recover the finished item.	成品回收失败
+The original item has changed.	原物品状态已改变
+Return to the deposit site to recover the original item.	请回到交料地点，取回原物品
+The trade items have changed.	交易物品已改变
+This item cannot be handed over.	物品无法交付
+Could not split this stack.	无法拆分钱料
+The deposited material has changed.	来料状态已改变
+Could not consume the supplied material.	无法结算来料
+No local coinage is available. Choose goods instead.	当地没有铸币记录，请选择实物报酬
+Silver is unavailable for the reward.	缺少制作报酬所需的白银
+Could not identify the parties to this order.	无法确认订单所有人
+The supplied material has changed.	来料已改变
+You need suitable materials and tools.	材料或工具不足
+Choose a craftsperson.	请选择工匠
+This craftsperson is working on another order.	工匠正在执行另一笔订单
+Invalid payment selection.	货款物品已改变
+The offered payment falls short.	货款不足
+Place this order at a settlement.	需要在聚落中下单
+Workshop unreachable. Wait or request a refund.	工坊不可达，可等候或退款
+Order interrupted. Recover your deposit from the journal.	订单中断，请在日志取回钱料
+Waiting for the craftsperson to return	等待工匠返回
+Waiting for the craftsperson to finish another job	等待工匠结束当前工作
+Walking to the workshop	正在前往工坊
+Working at the workshop	正在工坊制作
+Crafting	制作中
+Craftsperson deceased. Claim a refund from the journal.	工匠已故，可在日志退款
+An edged tool is needed to continue.	需要利器才能继续
+Work continues while you are away	离场制作中
+This order belongs to another adventurer.	这不是你的订单
+Collect the order from the original craftsperson.	请向原工匠领取
+This order is already settled.	这笔订单已结清
+Refund incomplete. Collect the rest of your deposit.	退款尚未完成，可继续取回钱料

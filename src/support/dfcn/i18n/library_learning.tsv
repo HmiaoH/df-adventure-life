@@ -1,0 +1,70 @@
+Library	图书馆
+Donate a copy to the library	向图书馆捐赠一份副本
+Donate {s}	捐赠{s1}
+Bring a copy you made for the library.	请带一份自己制作的副本来捐赠。
+This copy was already donated.	这份副本已经捐赠过。
+Stand beside the same library bookcase.	请站到原来的图书馆书柜旁。
+That copy is no longer available to donate.	这份副本目前无法捐赠。
+This bookcase is full.	这个书柜已经放满了。
+The copy could not be shelved.	这份副本无法放入书柜。
+Donated {s} to {s}.	已将{s1}捐给{s2}。
+Library: {s}	图书馆：{s1}
+Shelved copy #{d}	入藏副本 #{d1}
+Source copy #{d}	来源版本 #{d1}
+Work: {s}	作品：{s1}
+Donated to the library	已捐赠给图书馆
+Did you read {s} at the library?	你在图书馆读过《{s1}》吗？
+I donated the copy of {s} you read.	你读过的《{s1}》是我捐的。
+{s} (copy #{d}, work #{d})	{s1}（副本 #{d1}，作品 #{d2}）
+I read {s} at {s}.	我在{s2}读过《{s1}》。
+It was good to see my own writing on the shelf.	能在书架上看到自己的作品，挺高兴的。
+I was there. I lingered over the part I remember firsthand.	我当时就在场。读到亲身经历的那段，我停了好一会儿。
+I paused when I came to my name.	读到自己的名字时，我停了一下。
+I slowed down when I came to {p}. We are family.	读到{p1}那一段，我放慢了些。那是我的家人。
+That part about my family mattered to me.	写到我家人的那一段，我很在意。
+I stopped to think over the passage on {s}.	读到{s1}那一段，我停下来想了一会儿。
+I could follow the passage on {s}.	关于{s1}的那一段，我能读懂。
+I know that verse form. I went back to see how the lines were put together.	我认得那个诗体，还翻回去看了几行是怎样接起来的。
+I know the musical form on those pages. I could hear how the parts fit as I read.	我认得书里写的曲式，读着读着，几个声部怎么配合就在脑子里响起来了。
+I knew the dance form. I tried to picture where each dancer would stand.	我认得那个舞式，还在想每个舞者该站在哪儿。
+I have worked here. That account puts familiar places into words.	我在这里做过事。书里写的，是我认得的地方。
+I wanted to know more about what happened in this place.	我一直想多知道一点这里发生过的事。
+I wanted to see how the author explained the work. I read the instructions slowly.	我想看看作者怎么讲这门活儿，做法那几页我读得很慢。
+I like having an account I can study at my own pace.	我喜欢这种能慢慢琢磨的记叙。
+I am glad you asked. I remember sitting with that volume.	很高兴你问起这本书。我记得坐下来读它的时候。
+I read it. I have little to add today.	我读过。今天没什么想多说的。
+I remember reading that copy.	我记得读过那一册。
+Thank you for making that copy available to readers.	谢谢你把那一册留给大家读。
+On behalf of {s}, thank you for adding that copy to our shelves.	我替{s1}谢谢你。你让书架上多了一份可以读的书。
+Thank you for making and donating that copy.	谢谢你抄了这一册，还把它捐了出来。
+Thank you for sharing your own writing with us.	谢谢你愿意把自己的作品拿出来给大家读。
+I am glad it was you who thought to leave it there.	想到把它留下来的人是你，我真高兴。
+I have little to say today, but I am grateful for the book.	我今天话不多，但这本书，我是感激的。
+I will point another reader to it when they ask.	再有人问起，我就告诉他们去哪儿找这本书。
+I can go back to the passage and read it again.	那一段，我还能回去再读一遍。
+The next reader who wants to know about this place can find it now.	以后再有人想了解这里，就有书可查了。
+Donated by {p}.	由{p1}捐赠。
+Copied by {p}.	由{p1}抄写。
+Written by {p}.	作者是{p1}。
+Read by {p}.	由{p1}读过。
+This reader's trust increased by {d}.	这位读者对你的信任增加了 {d1}。
+Donation acknowledged	捐赠已获感谢
+Discussed with the reader	已和读者谈过
+Watched the reader finish	亲眼见到读者读完
+The book left me unsettled. Some of it was hard to sit with.	那本书让我心里不太平静。有几段读下来很不好受。
+That book held me. I wanted time to think over what I had read.	那本书让我读得入了神。读完以后，还想一个人慢慢想一想。
+I learned something new about {s} from that passage.	那段文字让我对{s1}有了新的认识。
+I know that work myself. I stopped over the part about how it was done.	那门活我做过。读到讲做法的地方，我停下来仔细看了看。
+The {s} prose stood out to me.	那种{s1}的笔法，让我记住了这篇作品。
+I remember some of the events in {s} firsthand.	《{s1}》写的有些事，我亲身经历过。
+I came upon someone from my family in {s}.	我在《{s1}》里读到了自己的家人。
+It was strange seeing my own name in {s}.	在《{s1}》里看到自己的名字，感觉挺奇妙的。
+I took something new away from {s}.	读了《{s1}》，我学到了些新东西。
+There is a turn to the writing in {s} that stayed with me.	《{s1}》有种笔调，我读过就记住了。
+I was still turning {s} over in my mind after I closed it.	合上《{s1}》以后，我还在琢磨书里的话。
+I felt uneasy for a while after I put {s} down.	放下《{s1}》以后，我心里好一阵都不安生。
+I could picture how {s} would go in a performance.	读《{s1}》时，我脑子里已经有演出来的样子了。
+Something familiar caught my attention in {s}.	《{s1}》里有我熟悉的东西，读到那儿就留了心。
+So that copy came from you. I had to put it down for a while.	原来那一册是你送来的。我读到一半，把它搁下了好一阵。
+I would rather leave it there for today.	今天就说到这儿吧。
+I see. Now I know where that copy came from.	嗯。那我知道那一册是从哪里来的了。

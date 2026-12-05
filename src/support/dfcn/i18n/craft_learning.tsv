@@ -1,0 +1,47 @@
+Ask about craft lessons.	请教工艺。
+Could you demonstrate {s}?	能给我示范{s1}吗？
+I am ready to watch you work.	我准备好观摩了。
+Let us pause the demonstration.	请先暂停示范。
+Please inspect a piece I already made.	请看看我以前做的这件东西。
+Please inspect my work.	请验看我的作品。
+Remind me what we agreed to do.	请再告诉我一遍课题。
+Meet me at {s}. Leave the materials on the workshop floor so I can demonstrate.	我们在{s1}碰面。把材料放在工坊地上，我来示范。
+Come watch the stone work here. The subject is {s}.	来这里看我做石工。题材是{s1}。
+Stay where you can see me and let a few turns pass.	站在能看见我的地方，等待几个回合。
+Bring the piece for me to inspect, or speak to me beside the engraving.	把成品带来给我看。如果是雕刻，就在刻面旁跟我说话。
+Complete the workshop task "{s}" yourself. Then bring me the result.	请亲自完成工坊作业「{s1}」，再带成品来给我看。
+Smooth a rough stone surface, then engrave it. The subject is {s}.	先打磨一处粗糙石面，然后雕刻。题材是{s1}。
+Engrave the stone you just smoothed. The subject is {s}.	在刚打磨的石面上雕刻。题材是{s1}。
+the teacher's existing engraving	师傅的现有雕刻
+Smooth and engrave stone	打磨并雕刻石面
+The craft teacher is unavailable.	现在找不到合适的师傅。
+That craft lesson is no longer available.	这门工艺课现在无法开始。
+Return to the lesson site first.	请先回到约定的地点。
+The demonstration is finishing now.	示范正在结算。
+We can start the demonstration again when you are ready.	等你准备好，我们可以重新示范。
+Finish or pause the other demonstration first.	请先完成或暂停另一场示范。
+That engraving is no longer here.	那幅雕刻已经不在这里了。
+I recognize your workmanship on this piece.	看得出来，这是你亲手做的。
+I have inspected your work. You completed the lesson.	我看过你的作品了。这门课算学完了。
+I have already reviewed that piece.	这件作品我已经看过了。
+You left before the demonstration finished.	示范完成之前，你离开了。
+The demonstration did not produce verifiable work.	这次示范没有留下可核对的成果。
+The engraving does not depict the agreed subject.	雕刻的内容与约定题材不符。
+The engraving does not depict the agreed subject. Choose another rough stone surface.	雕刻的内容与约定题材不符。请另选一处粗糙石面。
+The teacher cannot reach the workshop.	师傅无法走到工坊。
+That stone surface is unavailable for the demonstration.	这处石面目前无法用于示范。
+I need a carving knife and a free hand for the demonstration.	示范需要一把雕刻小刀，还得腾出一只手。
+Demonstration arranged	已约好示范
+Watching the demonstration	正在观摩
+Practice assigned	等待亲手练习
+Reviewed by the teacher	师傅已验收
+Craft lesson withdrawn	已退出工艺课
+Ready for review	可以请师傅验看
+Teacher {s}	师傅 {s1}
+Subject {s}	题材 {s1}
+Demonstration {s}	示范成果 {s1}
+My work {s}	我的作品 {s1}
+Crafted item #{d}	成品 #{d1}
+Engraving image {d}/{d}	雕刻图像 {d1}/{d2}
+Skill experience {d} to {d}	技能经验从 {d1} 到 {d2}
+Use the lesson subject {s}	使用课题「{s1}」

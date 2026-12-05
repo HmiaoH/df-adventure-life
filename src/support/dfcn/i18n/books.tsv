@@ -1,0 +1,85 @@
+# Native paper, bindings, and written works
+Make paper and books	造纸与制书
+Personal journals cannot be sold or exchanged.	自撰日志不能售卖或交换。
+Make sheet from plant	用植物制纸
+Mash plant into slurry	把植物捣成纸浆
+Press plant slurry into paper sheet	把纸浆压成纸
+Make quire	制作书帖
+Make scroll	制作卷轴
+Bind book	装订成书
+Make rock scroll rollers	制作石卷轴轴杆
+Make rock book binding	制作石质书封
+Make wooden scroll rollers	制作木卷轴轴杆
+Make wooden book binding	制作木书封
+Process plants	加工植物纤维
+Write or copy a work	写作或抄写
+Write an account of a known event	记下已知史事
+Write an account with a custom title	记下史事并自拟书名
+Copy a carried work	抄写随身作品
+Open the native writing and performance menu	打开原版写作与表演菜单
+Bring a blank quire or scroll.	带来一份空白书帖或卷轴。
+You have not learned that historical event.	你还未得知这件史事。
+Could not write on the selected item.	无法在选定物品上书写。
+The game did not generate a title. You can enter a custom title.	原版未生成书名，可以选择自拟书名。
+The game did not generate a title for this account.	原版未能为这篇记述生成标题。
+You wrote an account of the historical event.	你写下了一篇史事记述。
+Bring the original written work.	带来要抄写的作品。
+You copied the work and kept its original author.	你抄写了这篇作品，保留了原作者署名。
+Learn a history event from a story or a written work first.	先从故事或读过的作品中了解一件史事。
+Name your account	给史事记述命名
+Choose a title for the account.	请为记述填写书名。
+Use characters supported by the game for the title.	请用游戏支持的字符填写书名。
+Add an account to your quire	续写书帖
+Bring your original unbound quire.	带来你自己写的未装订书帖。
+This event is already in the quire.	这件史事已经写在这份书帖里。
+You added another account to your quire.	你在书帖中续记了另一件史事。
+Learn another historical event from a story or a written work first.	先从故事或读过的作品中了解别的史事。
+Title (use characters supported by the game)	书名（使用游戏支持的字符）
+Keep the question marks in this title?	保留这个书名里的问号吗？
+Choose a subject for the chapter	为章节选择题材
+Biography	传记
+Chronicle	编年史
+Site guide	地点指南
+Cultural history	文化史
+Essay	随笔
+Short story	短篇故事
+Write a single work	写一篇独立作品
+Begin a book with chapters	开始撰写分章书稿
+A quire can be paginated and bound into a book.	书帖可以分页，也可以装订成书。
+A scroll holds one continuous work.	卷轴承载一篇连续的作品。
+1 page	1 页
+4 pages	4 页
+12 pages	12 页
+Choose a writing form for this subject.	请为这一题材选择写作体裁。
+Use a quire for pages and chapters.	请用书帖撰写有页码或章节的作品。
+Choose an available page count.	请选择可用的页数。
+You wrote the first chapter of your book.	你写下了这部书稿的第一章。
+Bring your original chaptered quire.	带来你自己撰写的分章书帖。
+The subject of this volume could not be restored.	无法恢复这部书稿的题材。
+You added a chapter to your quire.	你在书帖中续写了一章。
+Continue a chaptered quire	继续撰写分章书帖
+Add a chapter	续写一章
+{s} (pages {d}-{d})	{s1}（第 {d1} 至 {d2} 页）
+Write down a known performance	写下已知表演作品
+Choose a performance you know.	选择一部你已知的表演作品。
+You wrote down the performance and kept its original author.	你把这部表演作品写了下来，保留了原作者的署名。
+Write a craft lesson notebook	编写工艺课笔记
+Choose a craft lesson reviewed by your teacher.	选择一堂已由老师验收的工艺课。
+Workshop notes: {s}	工艺课笔记《{s1}》
+You wrote a notebook about your completed craft lesson.	你把完成的工艺课写成了一份笔记。
+Use a quire for a work with chapters.	多章作品请写在书帖上。
+Copy this work onto a scroll.	这份作品请抄到卷轴上。
+Write performances onto a scroll.	表演作品请写到卷轴上。
+That copy cannot be opened just now.	这份抄本现在打不开。
+The book has no pages to revise.	这本书还没有可修订的页面。
+Browse chapters	浏览章节
+Contents	目录
+Previous chapter	上一章
+Next chapter	下一章
+Close (Esc)	关闭（Esc）
+Pages {d} to {d}	第 {d1}–{d2} 页
+Pages not recorded	页码未记录
+Author: {s}	作者：{s1}
+Chapter {d} - {s}	第 {d1} 章 · {s1}
+Missing text #{d}	缺少编号为 {d1} 的文本
+This copy has a damaged layout. The native reader is disabled for this copy.	这本书的版式有损坏，只能通过章节视图查看。

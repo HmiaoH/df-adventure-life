@@ -1,0 +1,75 @@
+Take hold of the {i}	拉住{i1}
+Let go of the {i}	松开{i1}
+Reverse the {i} one step	把{i1}倒退一格
+Take items out of the {i}	取出{i1}内的物品
+There is nothing you can take from the {i}.	现在无法从{i1}取出物品。
+Hitch the {i} to this animal	把{i1}拴到这头牲畜身上
+Hitch the {i} to {s}	把{i1}拴到{s1}身上
+Unhitch the {i}	解开{i1}
+Leap into the {i}	跃入{i1}
+Leap into the {i} #{d}	跃入{i1} #{d1}
+{i} #{d}	{i1} #{d1}
+The {i} cannot pass.	{i1}过不去。
+Let go of the {i} first.	请先松开{i1}。
+You lost your grip on the {i}.	你松开了{i1}的车把。
+You lost your grip.	你松开了车把。
+Reverse the {i} one step.	可以把{i1}倒退一格。
+You are not pulling a cart.	你没有拉着推车。
+Wait until you can take a step with the {i}.	等能拉着{i1}迈步时再行动。
+Stand next to the {i} on the ground.	请站在地面上的{i1}旁边一格。
+Stand next to a cart on the ground.	请站在地面推车旁边一格。
+You need a free hand and steady footing to pull the {i}.	拉{i1}需要站稳，并腾出一只手。
+There is not enough room in the {i}.	{i1}里装不下这件物品。
+This item is no longer available to load into the {i}.	这件物品已经无法装进{i1}。
+This item is no longer available to load.	这件物品已经无法装车。
+This item is no longer available to unload from the {i}.	这件物品已经无法从{i1}卸下。
+This item is no longer available to unload.	这件物品已经无法卸车。
+The {i} is empty.	{i1}里没有货物。
+You have nothing here to load into the {i}.	随身和脚下都没有可以装进{i1}的物品。
+The local map is unavailable.	当前无法使用本地地图。
+You cannot hitch a cart here.	这里无法拴车。
+An animal is already hitched to the {i}.	已有一头牲畜拴着{i1}。
+An animal is already hitched to a wheelbarrow.	已有一头牲畜拴着推车。
+Choose a suitable pack animal next to you.	请选择身边可以驮运的牲畜。
+Bring the {i} next to the animal.	请把{i1}拉到牲畜身边。
+Bring a wheelbarrow next to the animal.	请把推车拉到牲畜身边。
+The {i} cannot reach the animal.	{i1}无法靠近这头牲畜。
+You hitch the {i} to the animal.	你把{i1}拴到了牲畜身上。
+No animal is hitched.	目前没有拴车的牲畜。
+The animal hitched to the {i} is out of reach.	拴着{i1}的牲畜离你太远。
+The hitched animal is out of reach.	拴车的牲畜离你太远。
+You unhitch the {i}.	你解开了{i1}。
+The {i} was left on the previous map.	{i1}留在了上一张本地地图。
+The wheelbarrow was left on the previous map.	推车留在了上一张本地地图。
+The {i} is no longer hitched.	{i1}已脱离牲畜。
+The wheelbarrow is no longer hitched.	推车已脱离牲畜。
+The animal pulled free of the {i}.	牲畜挣脱了{i1}。
+The startled animal flings the {i} away!	受惊的牲畜甩飞了{i1}！
+The minecart is no longer there.	矿车已离开原处。
+You need to stand next to the unoccupied, stationary {i}.	请站在停稳且没有乘员的{i1}旁边。
+The {i} has no clear track in your jump direction.	{i1}在你跃入的方向上没有畅通的轨道。
+You could not board the {i}.	你没能跃入{i1}。
+# Saved announcement texts from earlier versions.
+The cart cannot pass.	车过不去。
+Let go of the cart first.	请先松开推车。
+You lost your grip on the cart.	你松开了车把。
+Reverse the cart one step.	可以倒车一步。
+Wait until you can take a step.	等可以迈步时再行动。
+You need a free hand and steady footing to pull the cart.	拉车需要站稳，并腾出一只手。
+There is not enough room in the cart.	车里装不下这件物品。
+The cart is empty.	车里没有货物。
+You have nothing here to load.	随身和脚下都没有可以装车的物品。
+Bring the wheelbarrow next to the animal.	请把推车拉到牲畜身边。
+The wheelbarrow cannot reach the animal.	推车无法靠近这头牲畜。
+You hitch the wheelbarrow to the animal.	你把推车拴到了牲畜身上。
+No animal is hitched to the wheelbarrow.	推车没有拴在牲畜身上。
+You unhitch the wheelbarrow.	你解开了推车。
+The animal pulled free of the wheelbarrow.	牲畜挣脱了推车。
+The startled animal flings the wheelbarrow away!	受惊的牲畜甩飞了推车！
+You need an unoccupied, stationary minecart next to you.	请站在停稳的无人矿车旁边。
+The minecart has no clear track in that direction.	这个方向没有畅通的轨道。
+You could not board the minecart.	你没能跃入矿车。
+You take hold of the {i}.	你拉住了{i1}。
+You let go of the {i}.	你松开了{i1}。
+The {i} cannot enter fast travel.	无法带着{i1}进入快速旅行。
+Move to clear ground to set down the {i}.	请走到空地放下{i1}。

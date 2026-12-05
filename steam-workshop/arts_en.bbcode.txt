@@ -1,0 +1,41 @@
+[h1]Adventure Life - Book & Art[/h1]
+[b]Compose poetry, music, and dances, write multi-chapter books and travel journals, transcribe copies, and export your works to Markdown.[/b]
+
+[url=https://github.com/HmiaoH/df-adventure-life/blob/main/README_EN.md]English Manual on GitHub[/url] | [url=https://github.com/HmiaoH/df-adventure-life]简体中文说明（GitHub）[/url]
+
+[h2]Getting Started[/h2]
+[list]
+[*] [b]Requires DFHack[/b] (free on Steam): https://store.steampowered.com/app/2346660/DFHack_Dwarf_Fortress_Modding_Engine/
+[*] [b]Works on existing saves:[/b] Loads via [code]scripts_modinstalled[/code]. No new world required; works right away with existing forms, quires, scrolls, and books.
+[*] [b]Standalone & modular:[/b] Bundles only the shared core modules it needs. No separate core mod required.
+[*] [b]Tested on:[/b] Dwarf Fortress 53.17 and DFHack 53.17-r1.
+[*] [b]Verify in-game:[/b] Load an Adventure save and run [code]resident-contracts status[/code] in DFHack to confirm [code]arts[/code] is active.
+[/list]
+
+[h2]What It Adds[/h2]
+
+[b]Performance Previews & Instrument Recipes[/b]
+Press [code]P[/code] to open native performances. Preview venues, accompaniment, vocal/instrumental parts, and portable or built instruments for any known form or work. Click any instrument name to inspect its actual parts, materials, and assembly workshops in the current world.
+
+[b]Poetry, Music & Choreography Composition[/b]
+Under [code]P[/code] -> [b]Compose[/b], choose simple, detailed, adaptation, or native quick composition using forms your adventurer knows. Customize compatible rhythms, tempos, stanzas, or dance sections in a dual-pane editor, and pick subjects via the native image selector.
+
+[b]Study Engravings for Inspiration[/b]
+Right-click any nearby engraved stone surface and choose [b]Study this engraving[/b] to record its actual artwork and reuse it as a subject when composing or writing.
+
+[b]Manuscripts, Travel Journals & Versioned Chapters[/b]
+Press [code]i[/code], pick a real quire or scroll, and open [b]...[/b] to start simple or detailed writing—or keep a private [b]Travel journal[/b]. Quires support multi-chapter books and later continuation while keeping earlier published chapters read-only and preserving edition identity across copies.
+
+[b]Transcription, Reading, UTF-8 Import & Markdown Export[/b]
+Transcribe works between real quires and scrolls while preserving original authorship and edition. Read recorded text anytime via [b]...[/b] or [code]Ctrl+R[/code]. Import up to 64 KiB of UTF-8 text from [code]dfhack-config/resident-contracts-manuscript.txt[/code], and export published works to Markdown via [code]resident-contracts export-book "Title"[/code] or [code]--edition ID[/code].
+
+[h2]Adventure Life Modular Suite[/h2]
+[list]
+[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849167173][b]Adventure Life - Book & Art[/b][/url] (this mod)
+[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849167042][b]Adventure Life - Work & Build[/b][/url] — Pair to craft your own paper, scrolls, quires, and bind books.
+[*] [b]Adventure Life - Trade & Orders[/b] — Trade routes, freight contracts, artisan orders, and world economy.
+[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849167382][b]Adventure Life - Simplified Chinese (DFCN)[/b][/url] — Standalone Chinese localization (requires DFCN).
+[/list]
+
+[h2]Source Code & Feedback[/h2]
+Full documentation, source code, and manual download packages: https://github.com/HmiaoH/df-adventure-life

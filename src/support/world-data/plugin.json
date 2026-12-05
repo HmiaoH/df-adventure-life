@@ -1,0 +1,7 @@
+{
+  "id": "world-data",
+  "suite_api": 1,
+  "requires": [
+    "core"
+  ]
+}

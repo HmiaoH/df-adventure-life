@@ -1,0 +1,97 @@
+May I ask you about learning?	我能向你请教吗？
+What skills have you learned?	你学过哪些技艺？
+I have experience in {s}.	我学过{s1}。
+I have experience in {s} and {s}.	我学过{s1}和{s2}。
+I have experience in {s}, {s}, and {s}.	我学过{s1}、{s2}和{s3}。
+I have little training to speak of.	我没学过什么拿得出手的技艺。
+I would rather leave my training to myself.	我暂且不想谈自己学过的技艺。
+Could we talk about a performing troupe?	我们能谈谈演出团吗？
+Do you perform with a troupe?	你跟哪个团一起演出吗？
+I perform with {s}.	我跟{s1}一起演出。
+I do not belong to a troupe.	我没加入演出团。
+Who else could I talk to about {s}?	我还能找谁聊聊{s1}？
+I will remember that you perform with that troupe.	我记住了，你跟那个团一起演出。
+I do not have anyone here to introduce you to.	这里没有我能引见给你的人。
+You could speak to {p} about {s}. We perform together.	你可以找{p1}聊聊{s1}。我们一起演出。
+About the book I borrowed from you.	谈谈我向你借的那本书吧。
+May we talk about the library collection?	我们能聊聊图书馆的藏书吗？
+Could we discuss the performing arts?	我想请教演艺方面的事。
+Could we discuss manuscripts?	我们能谈谈手稿吗？
+Could we talk about apprenticeship?	我们能谈谈师承吗？
+Who else has shared your training?	你跟谁学过？又教过谁？
+May I return as your apprentice?	今后我可以作为学徒回来向你请教吗？
+I would like to end my apprenticeship.	我想结束这段师徒之约。
+We can part as teacher and pupil. The work you did is still yours.	那就到这里吧。你学到的本事，是你自己的。
+Come back when you have more to learn. I will know you as my apprentice.	还有想学的就回来。往后你就是我的学徒了。
+I learned from {p}.	我跟{p1}学过。
+I once studied with {p}.	我曾拜{p1}为师。
+{p} has studied with me.	{p1}是我的学生。
+{p} was once my pupil.	{p1}以前跟我学过。
+We both lived at {e}.	我们都曾住在{e1}。
+I have no lesson to offer here.	在这里我没有什么合适的可以教你。
+We cannot continue this lesson just now.	这节课眼下还不能继续。
+Performing arts	表演艺术
+Manuscripts	手稿
+A personal introduction	师友线索
+Teacher or pupil: {p}	师承人物：{p1}
+Source: {p}	消息来自：{p1}
+Apprenticeship with {p}	跟随{p1}学艺
+Continuing apprenticeship	师徒之约生效中
+Former apprenticeship	已结束的师徒之约
+Began in year {d}, day {d}.	始于第{d1}年，第{d2}日。
+Previous notes	上一页笔记
+Next notes	下一页笔记
+Location on map: {e}	在地图上查看{e1}
+Would you like a lesson from me?	要不要我来教你一段？
+Would you like me to teach you {s}?	你愿意跟我学《{s1}》吗？
+Shall we go over the example of {s}?	我们来回顾一下《{s1}》的示范，好吗？
+About our next performance of {s}.	谈谈我们下次演示《{s1}》的事吧。
+Yes. Perform that part again where I can hear or see it, then talk me through it.	好啊。在我能听见或看见的地方再演一遍，然后讲给我听。
+I still need to witness the new performance. Come find me afterwards.	我还没看到你这次的示范。演完再来找我吧。
+I cannot follow that form yet.	我还是没弄明白这个形式。
+I can follow that form now. I learned it from you.	现在我懂得这个形式了。这是你教我的。
+I recognized the form during the performance. Thank you for going over the part with me.	刚才演出时我认出了这个形式。谢谢你又给我讲了一遍。
+Student: {p}	学生：{p1}
+My teacher: {p}	我的老师：{p1}
+Musical part {d}	第{d1}声部
+Witnessed performance #{d}	亲自见证的演出 #{d1}
+Passed the form on	已传授该形式
+The pupil has died	学生已故
+Awaiting a demonstration	等待演出示范
+Teaching {p}	传艺给{p1}
+Withdraw from lesson	退出这门课
+Confirm withdrawal	确认退出课程
+Form: {s}	艺术形式：{s1}
+Would you like me to teach you {s}? (part {d})	你想跟我学《{s1}》的第{d1}声部吗？
+Shall we go over the example of {s}? (part {d})	来回顾《{s1}》第{d1}声部的示范，好吗？
+About our next performance of {s}. (part {d})	谈谈下次演示《{s1}》第{d1}声部的事吧。
+Study this engraving	端详这幅雕刻
+Studied engraving	看过的雕刻
+Use an engraving I studied	以看过的雕刻作题材
+Engraved image #{d}/{d}	雕刻图像 #{d1}/{d2}
+Image: {s}	图像：{s1}
+Carved by {p}.	由{p1}雕刻。
+Depicts {p}.	刻的是{p1}。
+May we talk about the engraving?	可以聊聊那幅雕刻吗？
+Does the engraving {s} mean anything to you?	你认识《{s1}》这幅雕刻吗？
+That is my work. I remember cutting those lines.	那是我的作品。我还记得刻下那些线条的情形。
+Yes. It is me you saw in the carving.	认得。你在那幅雕刻上看到的人就是我。
+I know the figure you saw. {p} is family.	我认得你看到的那个人。{p1}是我的家人。
+Discussed the engraving with {p}.	与{p1}谈过这幅作品。
+The teacher has died	老师已故
+Ended in year {d}, day {d}.	结束于第{d1}年，第{d2}日。
+End apprenticeship	结束师徒之约
+Shall we discuss a return performance?	聊聊再演一场的事，好吗？
+That form is a favorite of mine.	我特别喜欢这个形式。
+The occasion that form was made for means something to me.	这种表演所用的场合，对我很有意义。
+Would you like another performance of {s} here?	你想在这里再听或看一场《{s1}》吗？
+How was the return performance of {s}?	你觉得这次重演《{s1}》怎么样？
+Come back and perform it here when I can attend.	等我能到场的时候，再回来演一次吧。
+Thank you for coming back to perform it here.	谢谢你如约回来演了这一场。
+Return performance: {s}	回访演出：《{s1}》
+Return performance acknowledged	演出已获邀约人确认
+Speak to the listener	向邀约人回话
+Invited to perform here	已接受当地演出邀约
+Invited by {p}.	应{p1}之邀。
+Decline invitation	取消演出之约
+Invitation declined	演出之约已取消

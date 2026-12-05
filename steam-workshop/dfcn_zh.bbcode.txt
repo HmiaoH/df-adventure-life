@@ -1,0 +1,29 @@
+[h1]冒险模式的生活：简体中文汉化 (DFCN)[/h1]
+[b]《Adventure Life（冒险模式的生活）》系列模组的独立简体中文汉化扩展，自动识别已安装模组并无缝适配 DFCN。[/b]
+
+[url=https://github.com/HmiaoH/df-adventure-life]GitHub 中文主页与完整手册[/url] | [url=https://github.com/HmiaoH/df-adventure-life/blob/main/README_EN.md]English Documentation[/url]
+
+[h2]使用说明[/h2]
+[list]
+[*] [b]前置要求：[/b]需安装并启用 [b]DFCN[/b] 简体中文汉化框架，以及至少一个 [b]Adventure Life[/b] 玩法模组。
+[*] [b]无需创世启用：[/b]订阅后 DFCN 会自动挂载 [code]dfcn-extension.toml[/code]、词表与规则集，旧存档直接生效。
+[*] [b]中英文自由切换：[/b]存档、订单与运单记录支持在中英文界面之间切换后继续使用。
+[/list]
+
+[h2]自动识别与精准作用域[/h2]
+[list]
+[*] 自动识别你已订阅的 [b]Work & Build（工作与建造）[/b]、[b]Trade & Orders（贸易与订单）[/b]、[b]Book & Art（艺术创作）[/b] 任意单个或多个组合。
+[*] 完整覆盖原生对话、右键菜单、工坊配方与用料、商队货单与寄售、诗乐舞创作、书稿阅读及动态反馈（自动带入真实人名、材质、数量、品质与方位）。
+[*] 所有短词严格限定在 [code]::resident_contracts[/code] 专属作用域内，绝不干扰原版界面或其他第三方模组。
+[*] 游戏内在 DFHack 控制台输入 [code]resident-contracts l10n[/code] 或 [code]resident-contracts status[/code]，可随时查看自动识别到的模组与汉化就绪状态。
+[/list]
+
+[h2]支持的系列模组[/h2]
+[list]
+[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849167042][b]Adventure Life - Work & Build（工作与建造）[/b][/url]
+[*] [b]Adventure Life - Trade & Orders（贸易与订单）[/b]
+[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849167173][b]Adventure Life - Book & Art（艺术创作）[/b][/url]
+[/list]
+
+[h2]词表源码与反馈[/h2]
+完整词表源、规则集与手册见 GitHub：https://github.com/HmiaoH/df-adventure-life

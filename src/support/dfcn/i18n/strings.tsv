@@ -1,0 +1,88 @@
+Scout the site	前往侦察
+Report to the resident	返回领赏
+Scouting reward collected	侦察已交付
+Hunt the target	追踪目标
+Claim the bounty	返回领取悬赏
+Target killed by someone else	目标已被他人击败
+Bounty collected	悬赏已结清
+In production	制作中
+Ready for pickup	可取货
+Collected	已取货
+Refund available	可以退款
+Refunded	已退款
+Action unavailable	无法完成
+Enter: select    Esc: back	Enter 选择    Esc 返回
+The active adventurer has changed.	冒险者已切换
+The conversation has changed.	交谈对象已改变
+Confirm	确认
+Back	返回
+Field crafting	随身制作
+Workshop commission	工坊制作
+Handcrafted commission	徒手制作
+Choose a material	选择材料
+Provided by the artisan	工匠包料
+Select supplied material	选择来料
+Use the artisan's materials	清除来料
+Select coins or barter goods	选择货款，再返回订单
+Done selecting payment	完成选择
+Start crafting	确认开始手作
+Place order	确认订货
+Confirm production	确认制作
+The material will be used. You keep the tool.	将使用所选材料，工具保留。
+A suitable material and tool are required.	需要合格材料和工具
+Select enough payment to cover the price.	请选择足额货款
+Artisan catalog	订货目录
+No matching craft skill or reachable workshop.	缺少匹配的手艺或可达工坊
+Choose your reward	选择任务报酬
+Silver ring	银戒指
+Commission an item	向工匠订货
+Contract journal	冒险日志
+Quest details	委托详情
+Order details	订单详情
+Collect the finished item	收起成品
+Cancel and reclaim payment	取消并取回钱料
+Cancel order	取消订单
+Return all the materials and payment for this order.	取回本单所交的钱料。
+No quests or orders yet.	尚无委托或订单
+Residents in this conversation	当前交谈的居民
+Start a conversation with a local adult resident.	请与当地成年居民开始交谈
+Ctrl-Q Contracts	Ctrl-Q 委托与订货
+Ctrl-J Journal	Ctrl-J 日志
+Ctrl-K Field crafting	Ctrl-K 随身制作
+Resident Contracts	居民委托
+Labor {d}   Materials {d}   Credit {d}   Due {d}	工费 {d1}   材料费 {d2}   来料抵扣 {d3}   应付 {d4}
+Supplied material: {s}	来料：{s1}
+Payment: {s}  +{d}	货款：{s1}  +{d1}
+Select payment: {d} / {d}	选择钱币或易物：{d1} / {d2}
+Payment {d}. Excess offered {d}.	交付货款 {d1}，超付 {d2}。
+Coins: {d}	钱币：{d1}
+Turn in the quest: {s}	交付任务：{s1}
+Accept the bounty: {s}	接受讨伐：{s1}
+Scout: {s}  {s}	侦察：{s1}  {s2}
+Collect: {s}	取货：{s1}
+Issued by: {s}	委托人：{s1}
+Destination: {s}	目的地：{s1}
+Last known location: {s}	最近线索：{s1}
+Work left: about {d} minutes   Paid: {d}	剩余工时约 {d1} 分钟   已付：{d2}
+{s}  [Workshop job]	{s1}  [要塞工坊]
+[ ] {s}  Your estimate {s}   Offered {d}	[ ] {s1}  你的估价 {s2}   对方折价 {d1}
+[x] {s}  Your estimate {s}   Offered {d}	[x] {s1}  你的估价 {s2}   对方折价 {d1}
+Resident quests and commissions	居民委托与工匠订单
+Contract journal and field crafts	委托日志与随身制作
+Resident Contracts requires Adventure mode.	居民委托需要进入冒险模式。
+Return to the local map first.	请先返回当地地图。
+Scout the site  {s}	前往侦察  {s1}
+Report to the resident  {s}	返回领赏  {s1}
+Scouting reward collected  {s}	侦察已交付  {s1}
+Hunt the target  {s}	追踪目标  {s1}
+Claim the bounty  {s}	返回领取悬赏  {s1}
+Target killed by someone else  {s}	目标已被他人击败  {s1}
+Bounty collected  {s}	悬赏已结清  {s1}
+In production  {s}	制作中  {s1}
+Ready for pickup  {s}	可取货  {s1}
+Collected  {s}	已取货  {s1}
+Refund available  {s}	可以退款  {s1}
+Refunded  {s}	已退款  {s1}
+Quantity {d}   Working time: about {d} minutes	数量 {d1}   预计工时约 {d2} 分钟
+Report at: {s}	回报地点：{s1}
+Pickup site: {s}	取货地点：{s1}

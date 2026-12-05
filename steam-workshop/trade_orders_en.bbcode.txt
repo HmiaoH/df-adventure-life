@@ -1,0 +1,44 @@
+[h1]Adventure Life - Trade & Orders[/h1]
+[b]Real trade routes, freight contracts, consignment depots, artisan commissions, and a living Adventure Mode economy.[/b]
+
+[url=https://github.com/HmiaoH/df-adventure-life/blob/main/README_EN.md]English Manual on GitHub[/url] | [url=https://github.com/HmiaoH/df-adventure-life]简体中文说明（GitHub）[/url]
+
+[h2]Getting Started[/h2]
+[list]
+[*] [b]Requires DFHack[/b] (free on Steam): https://store.steampowered.com/app/2346660/DFHack_Dwarf_Fortress_Modding_Engine/
+[*] [b]Works on existing saves:[/b] Starts directly in Adventure Mode without creating a new world. Existing artisan orders keep their issuer, materials, and progress.
+[*] [b]Standalone & modular:[/b] Includes its own minimal core, transport (carts & pack animals), and native trade UI modules. No separate core mod needed.
+[*] [b]Optional Living Realms Bridge:[/b] Supports Render's [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3848401900]Living Realms[/url] (0.5.1, 0.5.0, and 0.4.0) for Fortress <-> Adventure handoff on the same timeline, and runs fully standalone without it.
+[*] [b]Verify in-game:[/b] Load an Adventure save and run [code]resident-contracts status[/code] in DFHack to confirm [code]trade-orders[/code] is active.
+[/list]
+
+[h2]What It Adds[/h2]
+
+[b]Daily Adventure World Economy[/b]
+Settlements settle supply and demand daily from real population use, local workplaces, projects, and market stock. Persistent shortages generate quarterly supply contracts, merchant houses dispatch real caravans along trade roads, and your trading genuinely moves local availability and prices.
+
+[b]Freight Contracts & Independent Two-End Pricing[/b]
+Speak to a settlement's trade official ([code]k[/code]) to pick up a freight load under a supply contract. The issuer pays your local carriage fee and shopping funds up front; you purchase the listed physical goods from local shopkeepers, haul them by companion, pack animal, or wheelbarrow, unload at the destination receiving point, and report to the local factor or official. Both origin and destination price their carriage fee independently from locally known reputation, official personality, and local prosperity.
+
+[b]Natural Inspections, Shared Credit & Messengers[/b]
+Delivery inspection happens naturally when an informed official or designated shopkeeper passes the receiving tile—supporting multi-company proportional manifest credit and equal surplus value sharing. Credit changes travel back along trade roads via messengers, shaping future contract access, load limits, and carriage rates across settlements.
+
+[b]Artisan Orders & Cross-Settlement Supply[/b]
+Commission craftspeople directly through native [code]k[/code] conversation using local workshops and inputs, or ask registered shopkeepers to import finished goods or materials along active trade routes. Track deadlines, deposits, and pickup sites from native [code]Q[/code] -> Agreements.
+
+[b]Consignment, Free Trading, Pack Animals & Wheelbarrows[/b]
+Consign stacks at depots for residents and merchant houses to buy even while you travel, then return to collect coin proceeds or reclaim unsold stock. General stores can stock working wheelbarrows, owners can sell real caged pack animals, and you can trade ordinary merchandise on your own account using [code]Alt+P[/code] to place purchased goods directly at your feet.
+
+[b]Travel Map Caravans & Local Customs[/b]
+Visible commercial caravans appear on the fast-travel map as purple markers with white borders—end travel on their road segment to meet the company en route (they trade once stopped at market). Routes respect diplomacy, conflicts, and cultural customs such as elven grown-wood rules and tree-canopy shops.
+
+[h2]Adventure Life Modular Suite[/h2]
+[list]
+[*] [b]Adventure Life - Trade & Orders[/b] (this mod)
+[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849167042][b]Adventure Life - Work & Build[/b][/url] — Construction, fishing, workshops, farming, beekeeping, husbandry, and transport.
+[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849167173][b]Adventure Life - Book & Art[/b][/url] — Composition, performances, manuscript writing, copying, and Markdown export.
+[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849167382][b]Adventure Life - Simplified Chinese (DFCN)[/b][/url] — Standalone Chinese localization (requires DFCN).
+[/list]
+
+[h2]Source Code & Feedback[/h2]
+Full bilingual manual, source code, and manual packages: https://github.com/HmiaoH/df-adventure-life

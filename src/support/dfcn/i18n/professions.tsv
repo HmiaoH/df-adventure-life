@@ -1,0 +1,38 @@
+gather {s}	采集{s1}
+catch {s}	捕捞{s1}
+prepare {s} biscuits	用{s1}烹制饼点
+prepare {s} stew	用{s1}烹制炖菜
+prepare {s} roast	用{s1}烹制烤餐
+engrave a general market sign	雕刻集市招牌
+engrave a carpenter sign	雕刻木匠店招牌
+engrave a stone furniture sign	雕刻石家具店招牌
+That is outside my trade.	我不擅长这门手艺。
+Bring the material: no local source is known.	当地没有已知料源，请自备材料。
+Payment is arranged in the native barter screen.	请在原版交易界面商议交换。
+Attending to another job	正在处理其他工作
+Resting or attending to personal needs	正在休息或照顾生活所需
+Responding to danger	正在应对危险
+Off duty	休息时段
+Waiting for the artisan	等待工匠归来
+Gathering local materials	正在收集当地材料
+Making the goods during working hours	正在工作时段内制作
+The workplace is unreachable.	暂时无法抵达工位。
+Finished; waiting for the artisan to be present.	货物已做好，待工匠回来备货。
+The artisan could not stock the finished goods.	工匠暂时无法把成品放入货单。
+The artisan could not carry the finished goods.	工匠暂时无法携带成品。
+Waiting for the supplied materials to be available.	等候来料可供结算。
+Finished goods were placed in the artisan's barter inventory.	成品已放入工匠的原版交易库存。
+Use native barter with the artisan.	请与工匠进行原版以物换物。
+clean {s}	清理{s1}
+forage for {s}	采摘{s1}
+cut {s} timber	砍伐{s1}木材
+mine {s}	开采{s1}
+tan a hide	鞣制一张生皮
+Preparing the goods	正在整理货物
+The artisan has died.	工匠已故。
+Could not yet return the supplied material.	来料暂时无法退还。
+Cancel and reclaim supplied material	取消订货并取回来料
+Cancel this commission and return your supplied material?	取消这笔订货，取回你交出的材料？
+There is no supplied material to reclaim here.	这笔订货没有可取回的来料。
+The artisan died after making the goods.	工匠在制成货物后身亡。
+The artisan died after making the goods. Material settlement is pending.	工匠在制成货物后身亡，来料尚待结算。

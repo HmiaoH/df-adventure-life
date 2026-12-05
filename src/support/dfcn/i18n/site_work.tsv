@@ -1,0 +1,48 @@
+Other actions here	此处的其他操作
+View farm plot	查看田地
+Craft at this workshop	在这里制作
+Tend this farm plot	打理这块田地
+Construction stage: {d} / {d}	施工进度：{d1} / {d2}
+Footprint: {d} x {d}	占地：{d1} × {d2}
+Fertilizer: {d} / {d}	施肥量：{d1} / {d2}
+Queued jobs: {d}	工坊内的作业：{d1}
+Stand inside a workshop to make something here.	请站在工坊内进行制作。
+There are no available recipes at this workshop.	这座工坊目前没有可执行的配方。
+Stand inside the worksite first.	请先走进工位内。
+Finish construction first.	请先完成施工。
+The worksite is no longer here.	这里已经没有原先的工位。
+The item is no longer here.	这件物品已经不在这里了。
+Select this tile to till the soil.	选定此格开始整地。
+{i} (On the ground)	{i1}（地面）
+
+# Native building names used in the inspection heading.
+Vermin Catcher's Workshop	害虫捕坊
+Craftsdwarf's Workshop	工艺品工坊
+Stoneworker's Workshop	石匠工坊
+Soap Maker's Workshop	皂匠工坊
+Carpenter's Workshop	木匠工坊
+Craftsman's Workshop	工艺品工坊
+Clothier's Workshop	裁缝工坊
+Mechanic's Workshop	机械师工坊
+Butcher's Workshop	屠夫工坊
+Jeweler's Workshop	珠宝匠工坊
+Metalsmith's Forge	金属锻造坊
+Bowyer's Workshop	制弓工坊
+Farmer's Workshop	农夫工坊
+Tanner's Workshop	制革工坊
+Custom Workshop	自定义工坊
+Dyer's Workshop	染坊
+Butcher's Shop	屠夫工坊
+Siege Workshop	攻城器械工坊
+Glass Furnace	玻璃窑
+Leather Works	皮革工坊
+Wood Furnace	烧木窑
+Dyer's Shop	染坊
+Screw Press	螺旋压榨机
+Fishery	渔业工坊
+Kitchen	厨房
+Smelter	熔炉
+Ashery	灰坊
+Still	蒸馏工坊
+Loom	织布机
+Farm Plot	农田

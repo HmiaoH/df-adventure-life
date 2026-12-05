@@ -1,0 +1,48 @@
+# Adventure farm plots, planting actions and results
+Farm plot	农田
+Build farm plot	开垦农田
+Prepare a rectangle of soil for planting.	开垦一片可供播种的矩形土地。
+Choose a farm plot no larger than 31 by 31 tiles.	选择不超过 31 × 31 格的农田。
+Choose both corners on the same level.	请在同一楼层选择两个角。
+Choose the first corner. Click the map or press Enter.	点击地图或按回车选择第一个角。
+Choose the opposite corner. Click the map or press Enter.	点击地图或按回车选择对角。
+Select first corner	选定第一个角
+Select second corner	选定对角
+Mark this rectangle, then walk to the farm plot.	标记这片土地后，走到农田旁。
+Farm plot: {d} x {d}	农田：{d1} × {d2}
+Farm plots need uncovered soil or a muddy floor.	农田需要裸露的土壤或铺有泥浆的地面。
+Stand beside the farm plot to build it.	走到选定的农田地块旁再开垦。
+Could not place the farm plot.	无法在这里开垦农田。
+Could not complete the farm plot.	无法完成农田建设。
+Stand inside the farm plot first.	请先站到这块农田内。
+This tile already has a crop.	这一格已种有作物。
+Bring seeds that grow here in this season.	带来适合这片土地和当前季节的种子。
+This farm plot is already fully fertilized.	这块农田已经施足肥料。
+Bring a bar of potash.	带来一块钾碱。
+Select a farm action.	选择一项农田操作。
+Plant seeds	播种
+Fertilize farm plot	施肥
+Check crop growth	查看作物长势
+Harvest crop	收获作物
+Could not separate a seed from the stack.	无法从这堆种子中取出一粒。
+Could not plant the selected seed.	无法播下选定的种子。
+You planted a seed.	你播下了一粒种子。
+Could not use the selected potash.	无法使用选定的钾碱。
+You fertilized the farm plot with potash.	你给农田施了钾碱。
+There is no crop on this tile.	这一格没有作物。
+This crop is ready to harvest.	这株作物已经成熟，可以收获。
+This crop is still growing.	这株作物还在生长。
+Could not harvest the crop.	无法收获这株作物。
+You harvested the crop.	你收获了作物。
+The planted crop here is gone.	这里种下的作物不见了。
+Cleared the farm plot surface.	清理了农田表面。
+Tilled the farm plot soil.	翻整了农田土壤。
+Leveled the completed farm plot.	平整了农田地块。
+Uproot crop	拔除作物
+Stand on or beside the selected farm tile.	请站在选定田格上或它的相邻格。
+Pick up the ripe crop before sowing here again.	请先拾取成熟作物，再在这一格播种。
+A crop withered as the season changed.	一株作物随季节更替而枯萎。
+A crop has ripened and is ready to pick up.	一株作物成熟了，可以拾取。
+There is no growing crop on this tile.	这一格没有正在生长的作物。
+Could not uproot the crop.	无法拔除这株作物。
+You uprooted the crop.	你拔除了作物。

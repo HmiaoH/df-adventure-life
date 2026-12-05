@@ -1,0 +1,4 @@
+The workshop output count must be between 1 and 100.	工坊产量必须在 1 到 100 之间。
+This workshop job does not support changing its output count.	这项工坊作业不支持修改产量。
+You finished the job, but the output count could not be changed.	你完成了作业，但未能调整产量。
+The workshop job ended before its output could be verified.	工坊作业已结束，未能核实产物。

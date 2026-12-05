@@ -1,0 +1,32 @@
+base = "resident_contracts::animals"
+
+[[rulesets]]
+[rulesets.rules]
+"{shown} #{@d1}" = "{shown} #{@d1}"
+"{shown}" = "{shown}"
+
+[[rulesets]]
+name = "shown"
+[rulesets.rules]
+"{@bt_name}, {kind} ({training})" = "{@bt_name}，{kind}（{training}）"
+"{kind} ({training})" = "{kind}（{training}）"
+"{kind}" = "{kind}"
+
+[[rulesets]]
+name = "kind"
+[rulesets.rules]
+"{::creatures}" = "{::creatures}"
+"{::creatures::caste::name}" = "{::creatures::caste::name}"
+
+[[rulesets]]
+name = "training"
+[rulesets.rules]
+"tame" = "驯服"
+"semi-wild" = "半野生"
+"trained" = "已训练"
+"-trained-" = "-已训练-"
+"+trained+" = "+已训练+"
+"*trained*" = "*已训练*"
+"≡trained≡" = "≡已训练≡"
+"☼trained☼" = "☼已训练☼"
+"wild" = "野生"

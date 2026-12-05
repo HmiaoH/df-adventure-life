@@ -1,0 +1,38 @@
+# Adventure hive construction, source colonies, and harvest actions
+Hive	蜂箱
+Place hive	安放蜂箱
+One finished hive. Choose an above-ground floor.	需要一只成品蜂箱。选择地表地面。
+Bring a finished hive.	带来一只成品蜂箱。
+Choose an above-ground floor for the hive.	在地表选择一格地面安放蜂箱。
+Tend this hive	照料蜂箱
+Collect wild bee colony	采集野生蜂群
+Install bee colony	安置蜂群
+Split bee colony	分出一群蜜蜂
+Harvest hive products (ends the colony)	采收蜂巢和王浆（会消耗蜂群）
+Check hive products	查看蜂巢和王浆
+Check colony growth	查看蜂群生长
+Move next to the hive or colony first.	请先走到蜂箱或蜂群旁。
+The wild colony is no longer here.	这群野生蜜蜂已不在这里。
+Could not collect the colony.	无法采集蜂群。
+You collected a wild bee colony.	你采集了一群野生蜜蜂。
+The finished hive is no longer here.	这只完工的蜂箱已不在这里。
+The hive is busy.	这只蜂箱正在作业中。
+This hive already has a colony.	这只蜂箱已有蜂群。
+Could not install the colony.	无法安置蜂群。
+You installed the bee colony.	你在蜂箱里安置了蜂群。
+Bring a live colony to install.	带来一群活蜜蜂放进蜂箱。
+This colony is still growing.	这群蜜蜂还在生长，暂时不能分群。
+Place a reachable empty hive before splitting a colony.	分群前先放置一只可以到达的空蜂箱。
+You split the colony. The parent colony remains in its hive.	你分出了一个蜂群。母群仍留在原蜂箱。
+This hive has no colony.	这只蜂箱里没有蜂群。
+Honeycomb and royal jelly are still forming.	蜂巢和蜂王浆还在形成。
+Bring an empty jug.	带来一只空壶。
+Could not gather the hive products.	无法采收蜂巢和蜂王浆。
+You gathered honeycomb and royal jelly. The colony is spent.	你收获了蜂巢和蜂王浆。蜂箱里的蜂群已消耗。
+Honeycomb and royal jelly are ready.	蜂巢和蜂王浆已可以采收。
+This colony is ready to split.	这群蜜蜂已可以分群。
+Honeycomb and royal jelly should be ready in about {d} days.	蜂巢和蜂王浆预计约 {d1} 天后可采收。
+This colony should be ready to split in about {d} days.	这群蜜蜂预计约 {d1} 天后可分群。
+Honeycomb and royal jelly should be ready in about a day.	蜂巢和蜂王浆预计约 1 天后可采收。
+This colony should be ready to split in about a day.	这群蜜蜂预计约 1 天后可分群。
+The beehive here is gone.	这里的蜂箱不见了。

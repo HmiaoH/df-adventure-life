@@ -1,0 +1,15 @@
+Choose the required workshop materials.	请选择作业所需材料。
+The native workshop job is unavailable.	这项原版工坊作业目前不可用。
+Choose the original workshop materials again.	请重新选择这项作业的原材料。
+Missing workshop material: {s}.	缺少作业材料：{s1}。
+Configured workshop material slot {s} is unavailable.	此工坊作业没有配置中指定的第 {s1} 个材料槽。
+The nearby materials cannot fill every workshop requirement.	附近材料无法同时满足这项工坊作业的全部要求。
+Solid cooking ingredient	固体食材
+Cooking ingredient	食材
+Workshop ingredient	工坊原料
+Fuel	燃料
+Prepare easy meal	准备简餐
+Prepare fine meal	准备精致餐点
+Prepare lavish meal	准备豪华餐点
+Render fat	熬制油脂
+Item to decorate	要装饰的原物

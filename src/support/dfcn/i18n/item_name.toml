@@ -1,0 +1,17 @@
+base = "resident_contracts::item_name"
+
+[[rulesets]]
+[rulesets.rules]
+"{cart}" = "{cart}"
+"-{cart}-" = "-{cart}-"
+"+{cart}+" = "+{cart}+"
+"*{cart}*" = "*{cart}*"
+"≡{cart}≡" = "≡{cart}≡"
+"☼{cart}☼" = "☼{cart}☼"
+"{::items}" = "{::items}"
+
+[[rulesets]]
+name = "cart"
+[rulesets.rules]
+"{::materials::state::adjective} wheelbarrow" = "{::materials::state::adjective}手推车"
+"{::materials::state::adjective} minecart" = "{::materials::state::adjective}矿车"

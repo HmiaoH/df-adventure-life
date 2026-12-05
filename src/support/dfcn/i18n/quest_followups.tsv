@@ -1,0 +1,129 @@
+# Fixed help subjects used to form native follow-up questions.
+A poem	一首诗
+Music or dancing	音乐或舞蹈
+A story	一个故事
+Something to read	一本读物
+A little statue	一件小雕像
+A cooked meal	一份熟食
+A drinking cup	一个饮杯
+A change of clothes	一件换洗衣物
+Replacement gear	替换装备
+A drink of liquor	一份酒
+A toy for my collection	一件收藏的玩具
+A fine amulet	一件精致的护身符
+A book about philosophy	一本哲学书
+Something to eat	一份吃的
+Something to drink	一份喝的
+
+Recite a poem for me and stay until the performance is over.	给我朗诵一首诗，等到演出结束。
+Play music or dance for me and stay until the performance is over.	给我演奏一曲或跳一支舞，等到演出结束。
+Tell a story with me there to hear it.	当面给我讲个故事吧。
+Bring me a book with writing I can read.	请给我带一本写有内容、可以阅读的书。
+Bring me a figurine.	请给我带一件小雕像。
+Choose the figure and material you like.	雕成什么、用什么材料，都由你选。
+Bring me a cooked meal.	请带一份做好的饭菜来。
+Bring me a usable drinking cup.	请带一个能用的饮杯来。
+Bring an unworn replacement of the same kind and fit.	请带一件同款、合身、没有磨损的衣物来。
+The color and material are up to you.	颜色和材质由你选。
+Bring an unworn piece of the same kind and material.	请带一件同款、同材质、没有磨损的装备来。
+Bring me an alcoholic drink.	请带一份酒来。
+I am happy to leave the choice to you.	选哪种由你决定。
+Bring me a toy.	请给我带一件玩具。
+Pick whichever toy catches your eye.	挑一件你看得上眼的吧。
+Bring me an unworn amulet of exceptional workmanship.	请带一件做工出众、没有磨损的护身符来。
+Bring me a book that actually discusses philosophy.	请带一本确实谈论哲学的书来。
+Any dish will do.	什么菜都可以。
+Any drink will do.	什么饮料都可以。
+Bring me a drink.	请带一份喝的来。
+Come back and tell me what happened.	回来告诉我事情办得怎样。
+supplies for {s}	{s1}所需的材料
+I am short of {s} for {s}.	我手头缺{s1}，没法把{s2}做下去。
+I need enough {s} for the work, about {d}.	我得有足够的{s1}才能做，约需{d1}份。
+What {s} do you need for {s}?	要做{s2}，你需要哪种{s1}？
+Bring the material to me so I can check it against the work still to do.	把材料交给我，我会按剩下的活核对用料。
+Bring it to me yourself.	请你亲自交给我。
+I need to be there to hear the finished performance. Speak to me when it is over.	我得在场听完整场演出。演完再来和我说话。
+Bring it to me yourself so I can see what you found.	请亲自带给我，让我看看你找到了什么。
+word for {s}	捎给{s1}的话
+news of {s}	{s1}的近况
+a message for your family	给你家人捎的话
+news of your family	你家人的近况
+Tell them in person, then let me know you reached them.	当面转达，然后回来告诉我你见到了对方。
+Ask them yourself how they are faring, then tell me what they said.	亲口问问对方近况，回来把答复告诉我。
+a message to carry	需要转达的口信
+Give the message in person and return with word from the recipient.	当面转达，再把对方的答复带回来。
+finding someone	找人
+See the person for yourself and tell me where you found them.	亲眼见到对方，再告诉我你是在哪儿见到的。
+a look around {s}	去{s1}看看
+a look around the settlement	在聚落周围看看
+Go yourself and tell me what you find there.	亲自走一趟，回来告诉我你看到了什么。
+seeking out {s}	寻找{s1}
+finding the target	寻找目标
+Return after you or one of your companions has dealt with the named target.	你或你的同伴解决了指定目标以后就回来。
+Tell me what you know of the death and how you came to hear it.	告诉我你对这件死讯知道些什么，又是从哪儿听说的。
+See the actual item and bring word of where you found it.	亲眼见到那件物品，再告诉我是在哪儿找到的。
+Come back within eight days.	八天之内回来。
+Please come back within half a day.	请在半天之内回来。
+Please come back within a day.	请在一天之内回来。
+Please bring it within three days.	请在三天之内把东西带来。
+The time we agreed on has passed.	我们约好的时限已经过了。
+If you happen to find {s}, I would be pleased. Any good drink will do.	能找到{s1}的话我会很高兴，别的好酒也行。
+I have a liking for {s}. Use your judgment if you find something else.	我喜欢{s1}。要是找到别的合适的，你看着办就好。
+Would you like to hear a poem?	你想听我朗诵一首诗吗？
+Would music or dancing help?	听一曲音乐或看一支舞会好些吗？
+Would you like to hear a story?	你想听我讲个故事吗？
+Who should I look for?	我该去找谁？
+Who should receive the message?	这话要带给谁？
+What would you like me to look for?	你想让我去查些什么？
+Which way should I go?	我该往哪个方向走？
+Who or what should I look for?	你想让我去找谁，或找什么？
+What am I looking for?	我该找什么？
+Could you tell me about {s}?	能说说{s1}的事吗？
+I could use help with {s} or {s}.	{s1}和{s2}这两件事，哪件有你帮忙都好。
+I could use help with {s}, or {s}.	这几件事需要帮忙：{s1}，还有{s2}。
+Would you like me to go and see for myself at {s}?	要我亲自去{s1}看看吗？
+Would it help if I looked around {s}?	我去{s1}一带看看，能帮上忙吗？
+Would you like me to seek out {s}?	你想让我去寻找{s1}吗？
+Who should I speak to about the beast?	这头巨兽的事，我该去和谁谈？
+Speak to whoever commands the local guard. I can only tell you what I heard.	去找管本地卫队的人吧。我只能说说自己听来的消息。
+Are there already orders about this?	这件事已经有军令了吗？
+I have word that the beast is dead.	我得到消息，那头巨兽已经死了。
+I have word that the beast is dead. Would you hear my account?	我得到消息，那头巨兽已经死了。你愿意听我说说吗？
+Tell me what you know about the death and who brought you word.	把这件死讯和告诉你消息的人说给我听。
+I already have that account.	这条消息我先前听过了。
+I was there when the beast died. {s}	巨兽死的时候我在场。{s1}
+I saw the beast die. {s}	我亲眼看到了那头巨兽死去。{s1}
+I heard it from {s}. {s}	我是从{s1}那里听说的。{s2}
+I heard this told, but I cannot name the first witness. {s}	这事我是听来的，说不上最初是谁亲眼见到的。{s1}
+What do you know for certain about what happened?	这件事，有哪些是你能确定的？
+I told you what happened to {s}.	我已经和你说了{s1}出了什么事。
+I do not want another death over this.	这件事已经死了人，我不想再有人丧命。
+Avenge {s}	为{s1}复仇
+Do you want me to avenge {s}?	你愿意让我为{s1}复仇吗？
+If you go after {s}, tell me what becomes of them.	如果你去找{s1}，回来告诉我对方怎么样了。
+Look into the death of {s}	查访{s1}的死因
+Would you like me to look into what happened to {s}?	你愿意让我去查查{s1}出了什么事吗？
+Go to {s}, see what you can learn, and speak to me privately when you return.	去{s1}看看能查到什么，回来再私下告诉我。
+Trace {s}	寻找{s1}的下落
+Should I try to find out what happened to {s}?	要我去打听{s1}的下落吗？
+See if you can find {s} at {s}. I only ask for word of it.	去{s2}看看能不能找到{s1}。回来告诉我下落就好。
+Trace the heirloom	寻找遗物下落
+The person who asked cannot take this report here now.	当初托你去办的人现在不能在这里听你回报。
+I cannot confirm from whom you learned of the death.	我没法确认这条死讯是从哪儿传给你的。
+A relative was killed by {s}.	有一位亲人被{s1}杀害了。
+Avenge a fallen relative	为遇害的亲人复仇
+Look into a death in the family	查访一桩亲人遇害的事
+A witness said: {s}	有位目击者说：{s1}
+The scene was checked. What started the fight is still unknown.	已经查过现场，仍然不知道争斗因何而起。
+I will remember what the witness told you.	我会记住那位目击者告诉你的话。
+I am glad you looked. We may never know what began the quarrel.	谢谢你走这一趟。也许我们不会知道这场争斗是怎么开始的。
+Would you like me to look for {p}?	你想让我去找{p1}吗？
+Would you like me to trace {s}?	你愿意让我打听{s1}的下落吗？
+If you see {p}, ask how they are and bring me their answer.	见到{p1}的话，请问问近况，再把答复告诉我。
+If you find {s}, come back and tell me where you saw it.	如果找到了{s1}，回来告诉我是在哪儿见到的。
+Whereabouts unknown	下落不明
+Return to the resident who asked and speak to them in person.	请返回找当初托付你的居民，当面说话。
+I still need a firsthand answer from that person.	还需要你亲口问到那人的答复。
+I still need you to see the actual artifact yourself.	还需要你亲眼看到那件宝物。
+I found them in person. They told me: {s}	我当面见到了那人。对方是这么说的：{s1}
+I saw the artifact myself at {e}.	我在{e1}亲眼看到了那件宝物。

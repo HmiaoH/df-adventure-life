@@ -1,0 +1,75 @@
+Performance conditions	演出条件
+Location: {s}	场地：{s1}
+Site: {s}	地点：{s1}
+Outdoors	室外
+Indoors or underground	室内或地下
+Liquid on the performance tile.	演出位置有液体。
+Standing in a workshop.	当前站在工坊内。
+Blocked nearby tiles: {d} of {d}	周围 {d2} 格可见地块中，{d1} 格受阻
+Occupied nearby tiles: {d} of {d}	周围 {d2} 格可见地块中，{d1} 格有人占用
+Nearby tiles partly out of view.	附近有部分地块不可见。
+Instrument	乐器
+Voice	人声
+Chanting	吟诵
+Spoken voice	念白
+Singing	歌唱
+{s}, performers {d} to {d}	{s1}，表演者 {d1} 至 {d2} 人
+[Recipe] {s}	【配方】{s1}
+Performers: {d} to {d}	表演者 {d1} 至 {d2} 人
+Instrument recipe: {s}	乐器配方：{s1}
+Instrument recipe unavailable.	当前世界没有可读取的乐器配方。
+Component recipe unavailable.	当前世界没有可读取的部件配方。
+Make at	制作工坊
+Or make at	备选制作工坊
+Assemble at	总装工坊
+Or assemble at	备选总装工坊
+Workshop unspecified in the recipe.	原配方未指定工坊。
+Recipe ingredient	配方原料
+Required tool: {s}	需要工具：{s1}
+Required container: {s}	需要容器：{s1}
+Required container: Sand-containing item	需要装有沙子的容器
+Material units: {d}	用量：{d1} 材料单位
+{d} x Logs	原木 × {d1}
+{d} x Metal bars	金属锭 × {d1}
+{d} x Clay boulders	黏土块 × {d1}
+{d} x Tanned hide	鞣制皮革 × {d1}
+{d} x Unrotten bone body part	未腐烂的骨制身体部位 × {d1}
+{d} x Non-economic hard stone boulders	非经济硬石块 × {d1}
+{d} x Collected plant thread	成卷植物纤维线 × {d1}
+{d} x Collected silk thread	成卷丝线 × {d1}
+{d} x Plant cloth	植物纤维布 × {d1}
+{d} x Sand powder	沙 × {d1}
+{d} x Sand-containing item	装有沙子的容器 × {d1}
+{d} x {s}	{s1} × {d1}
+Fuel at non-magma furnaces.	非岩浆炉需要燃料。
+Fuel required.	需要燃料。
+Kiln	陶窑
+Magma Kiln	岩浆陶窑
+Magma Glass Furnace	岩浆玻璃窑
+Magma Forge	岩浆锻造坊
+Choose: {s}	可选声部：{s1}
+Game confirms roles and space.	可用声部和场地由游戏最终确认。
+Preview: chant.	预览：吟诵。
+Preview: speak.	预览：念白。
+Preview: sing.	预览：歌唱。
+Confirm the vocal method in DF.	发声方式需在原生菜单确认。
+Preview: play instrument.	预览：用乐器演奏。
+Preview: imitate without it.	预览：无乐器时可尝试模仿。
+Carried. Play unconfirmed.	已携带乐器，能否演奏待确认。
+Check fixed instrument in DF.	固定乐器能否使用由原生菜单确认。
+Pick up the instrument to play.	拿起乐器后即可尝试演奏。
+Confirm this voice in DF.	此声部需在原生菜单确认。
+No role shown for this voice.	当前原生列表未显示此声部。
+The game checks room to dance.	游戏会检查场地能否容纳舞蹈动作。
+Accompaniment: {s}	伴奏：{s1}
+Choose a performance for details.	选择演出，查看所需条件。
+What did you think of my performance of {s}?	你觉得我表演的《{s1}》怎么样？
+What did you think of my performance?	你觉得我的演出怎么样？
+I was there when you performed {s}.	你表演《{s1}》时，我就在场。
+I was there for your performance.	你表演时我就在场。
+I recognized that piece.	我认出那首作品了。
+I know the form you used.	我知道你用的曲式。
+I have performed before myself.	我以前也演出过。
+I have watched other performances too.	我也看过其他人的演出。
+I like to think about how a performance is put together.	我喜欢琢磨一场演出是怎么安排的。
+I rarely give much thought to the craft behind a performance.	我很少去琢磨演出的技艺。

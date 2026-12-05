@@ -1,0 +1,219 @@
+Commissions	订货
+You have no commissions.	你还没有下过订单。
+Commission {d} of {d}	第 {d1} 笔订单，共 {d2} 笔
+Ordered on: {s}	下单时间：{s1}
+Ordered around: {s}	约在 {s1} 下单
+Customer: {s}	订购人：{s1}
+Supplier: {s}	接单人：{s1}
+Settlement: {s}	地点：{s1}
+Status: {s}	状态：{s1}
+In progress	进行中
+Production finished	制作完毕
+Available for trade	可以交易
+Interrupted	已中断
+Cancelled	已取消
+Traded	已交易
+Not recorded	无记录
+Previous commission	上一笔订单
+Next commission	下一笔订单
+Speak to the supplier and trade for the goods.	找接单人交谈，通过原版交易换取货物。
+Field woodcarving	野外木雕
+Carve a log with an edged tool.	用有刃工具雕刻原木。
+carve wooden bowl	雕刻木碗
+carve wooden figurine	雕刻木制小像
+Could we speak about local work?	能聊聊本地的委托吗？
+Have you heard of any trouble or work?	你听说附近有什么麻烦，或有什么事要人帮忙吗？
+What could you make or gather for me?	你能为我制作或采集些什么？
+What would you like to hear about?	你想打听哪件事？
+I will do it.	这件事交给我。
+Thank you. I will remember our agreement.	多谢，我会记住我们的约定。
+I have no news to act on just now.	眼下我没有能托付给你的事。
+This is what I can make or gather here. What do you need?	这些是我在此地能做或能找到的东西。你需要什么？
+I have no suitable work or supplies here.	这里没有我能接手的活计或能供给的物资。
+Use my material for the order.	用我提供的材料。
+Please gather what you need and begin.	请你备料开工吧。
+Yes, please gather the materials.	好的，劳烦你自己备料。
+I will take the goods.	我愿意收下实物报酬。
+I will take the coins.	我想领取钱币。
+You have done what we agreed. Thank you.	你履行了约定。多谢。
+You have brought word. How shall I reward you?	你带回了消息。你希望得到怎样的报酬？
+Come back when you have the goods.	找到东西之后再来找我吧。
+Your order is in my goods. Let us trade.	你订的东西就在我的货物里，来交易吧。
+May I see your goods?	能让我看看你的货物吗？
+I have finished the work. Let me set the goods out.	东西做好了。等我把货拿出来。
+I have kept the item you already paid for.	那件你付过款的东西，我给你留着。
+I am here to collect it.	我来取货。
+I am still working on it.	这份活还在做。
+Let us cancel this order.	取消这笔订单吧。
+Very well.	好。
+Thank you. That is all.	多谢，我要问的就这些。
+What else can you tell me?	还有别的可选项吗？
+What news have you heard of {s}?	你听过{s1}那边的什么消息？
+Tell me about the earlier choices.	再说说刚才那几项吧。
+Let us return to what we were discussing.	回到刚才的话题吧。
+I have received the message. Take my answer back.	我收到了。请把我的回信带回去。
+Could you {s}?	能请你{s1}吗？
+I can supply {s}. Shall I gather the materials?	我能提供{s1}。需要我去备料吗？
+I have noted your order for {s}. I will trade it when it is ready.	你要的{s1}我记下了，等做好了就能交易。
+About my order for {s}.	我想问问订购的{s1}。
+I have news about {s}.	关于{s1}，我有消息要告诉你。
+May I speak with {s}?	我能和{s1}说话吗？
+Here is my {s}.	这是我带来的{s1}。
+Use my {s}.	可以用我的{s1}。
+Ask for a task (new menu)	接取任务（子菜单）
+Order goods (new menu)	订购（子菜单）
+Is there any work I can do for you?	有什么事我能帮忙吗？
+Back to the previous topic	返回上一级话题
+I can do that. Shall I gather the materials?	这件事我能做。要我去备料吗？
+I will {s}. When the goods are ready, we can trade.	我会{s1}。货好了，我们再交易。
+My commission: {s}	我订的货：{s1}
+Stage: {s}	当前阶段：{s1}
+Quantity: {d}	数量：{d1}
+Making the goods	正在制作
+Work paused	工作暂缓
+Workshop unreachable	工坊不可达
+Working while you are away	离场制作中
+I cannot source the material here. Can you supply it?	这地方找不到合用的材料。你能提供吗？
+May I collect my prepaid order?	我可以取走先前付过款的东西吗？
+May we trade for my finished goods?	我订的货齐了，现在可以交易吗？
+How is my commission coming along?	我订的东西做到哪一步了？
+Finish introductions and discuss trade.	结束寒暄，谈谈交易。
+You finished the job.	你完成了这项作业。
+Your commission for {s} is ready.	「{s1}」的订货已经备好了。
+I am still working on an earlier order.	我还在做先前接下的订单。
+I would rather keep my distance from you.	我还是想离你远一点。
+I prefer to keep this matter to myself.	这件事我想暂且放在自己心里。
+After what I saw here, I am more cautious about making promises.	在这儿见过那些事后，我许诺前得多想一想。
+I have too much on my mind to make a new arrangement today.	今天我心里有太多事，没法再作新的约定。
+I would like to know you better before we make an arrangement.	等我和你熟悉一点，再谈这件事吧。
+I am glad it is you asking.	你来问我，我很高兴。
+I can put those materials straight to work.	那些材料我拿到就能用上。
+I have seen trouble here myself. A careful report would help.	我在这儿亲眼见过乱子。要是能查清楚，就帮大忙了。
+There is some work I could use your help with.	有点活儿想请你帮个忙。
+There is something I would like to ask of you.	有件事我想拜托你。
+I do not have a workshop request for you right now.	眼下没有工坊的活要麻烦你。
+I have heard nothing I can send you to check.	我没听说有什么事能请你去查。
+I have no family matter to ask you about at present.	眼下家里没有什么事要麻烦你。
+There is nothing I need from you just now.	我现在没有什么要请你帮忙的。
+I would like to be clear about what we are agreeing to.	我们先把约定说清楚吧。
+If you bring part of it first, I can put that to use.	你先带来一部分也行，我拿到就能用。
+I would take it as a kindness.	你若肯帮忙，我会记得这份好意。
+Bring what we agreed on and I can get back to work.	带来我们说好的东西，我就能接着干活了。
+Thank you. I will be here waiting for word.	多谢。我就在这儿等消息。
+Take care on the road. I will wait for your report.	路上小心。我等你回来报信。
+I look forward to hearing it.	我等着听你的表演。
+It is agreed. I will keep your payment ready.	说定了。我会把报酬留给你。
+Thank you for agreeing to help.	谢谢你肯帮忙。
+That is enough for the work. You have my thanks.	东西够干活了，多谢你。
+I am grateful you brought word of them.	多谢你把他们的消息带回来。
+Now I know what happened there. Thank you for making the journey.	我总算知道那儿发生了什么。辛苦你跑这一趟。
+Thank you for taking the time to perform.	多谢你肯抽空表演。
+You have earned what I promised you.	我许诺的报酬是你应得的。
+I will remember that you did this for me.	你帮我的这件事，我会记在心里。
+For you, I can make time for this.	是你来托我的话，我能抽出时间。
+I have plenty of practice doing this work.	这活儿我做过很多次。
+I know how to do that work here.	这里的这门活儿我很熟。
+I can take this on if we agree on the terms.	条件谈好，我就能接下这单。
+I can take this order.	这单我能接。
+I would ask at least {d} per item in barter.	到时候易货，每件我至少要价 {d1}。
+I agree to those terms.	我同意这些条件。
+The quoted material has changed. Ask for a new quote.	报价用的材料变了。请重新问价。
+Our agreed minimum is {d} per item.	说好的最低价是每件 {d1}。
+I would need at least {d} for everything you selected. You offered {d}.	你选的东西合计至少要 {d1}。你只出了 {d2}。
+Agreed minimum per item: {d}	约定最低价（每件）：{d1}
+Please buy the matching stacks in separate trades.	这些货堆不好区分，请分开交易。
+Part of the order was traded. The remaining stock needs to be located.	订单已成交一部分。还要找一下剩下的货。
+There is one thing you could help me with.	刚才说的事，有一件确实想请你帮忙。
+Is there anything you need for your work?	你刚说到这门手艺，有什么用得上的东西吗？
+Could I help with the family matter you mentioned?	你刚提到家里人，有什么我能帮忙的吗？
+Is there anything I could bring you?	我能给你带点什么吗？
+Would it help if I did something for you?	听你这么说，有什么我能帮忙的吗？
+There is one thing holding up my work, if you want to hear it.	手上的活卡在一件事上了。你想听，我就说说。
+I cannot promise that.	这件事我答应不了。
+If you happen to hear word of them, I would still like to know.	要是碰巧听到了他们的消息，还望告诉我一声。
+Another evening, perhaps.	那就改天晚上吧。
+Then I had better see who else has some to spare.	那我得去问问，还有谁能匀我一点。
+I understand. You have your own affairs to see to.	我明白，你也有自己的事要忙。
+Very well. I will ask someone else.	也罢，我再问问别人。
+I would rather you asked them quietly.	见到人了，私下问一声就好。
+Hold it up against mine when you come back. The fit matters.	拿回来时跟我身上这件比一比，得合身才行。
+Bring a volume I can open and read. I have little use for blank pages.	带本翻开就有字可读的吧，空白书页我用不上。
+I will listen. It is good to have your company.	我会听的。能跟你坐一会儿，我很高兴。
+One less thing to worry about. Come find me when you have it.	这下少操一份心了。凑到了就来找我吧。
+Tell me what you see with your own eyes. We have had enough rumors.	回来告诉我你亲眼看见了什么。这阵子传闻已经够多了。
+You have made a good start. Another {d} will see me through.	这趟已经帮上忙了。再有 {d1} 份就够我用。
+That helps. I am still short by {d}.	能顶一阵。我还缺 {d1} 份。
+I have enough here now. Save yours for your next journey.	我这儿已经凑够了。你的留着路上用吧。
+That is the last of what I was missing. At least I can get on with my work.	缺的这下齐了。总算能接着干活了。
+I knew I could count on you. That is all the material I need.	我就知道托你办靠谱。这批料够用了。
+Next time I take a drink, I will have a cup of my own.	下回喝酒，我也有自己的杯子了。
+That looks like the right size. I can finally change out of these old things.	看着正合身。我总算能把磨破的换下来了。
+Something to read tonight! I wonder what is in it.	今晚有书读了！让我看看里面写了什么。
+Let me have a closer look at the carving. Thank you.	让我仔细看看这尊小像的雕工。谢了。
+A cooked meal! It was good of you to remember.	是做好的饭菜！难得你还记着。
+I am glad I stayed to hear that verse.	能留下来听到这首诗，真好。
+That performance was just the change I wanted.	看完这场，我的心情也换了个样。
+I had never heard it told that way. Thank you for the story.	以前没听过这样的讲法。多谢你讲给我听。
+Is there something you need checked?	你说的这件事，有什么需要我去看一眼的吗？
+Do you need someone to check on that?	你需要有人去核实刚才的消息吗？
+About our agreement.	我想谈谈先前说好的事。
+I am glad I could help.	能帮上忙就好。
+I will take what you promised.	我就收下你先前答应的东西了。
+You remembered our agreement.	你还记得我们说好的事。
+What do you need me to bring?	你想让我带点什么来？
+Who are you worried about?	你惦记的是谁？
+What would you like me to check?	你想让我去核实什么？
+That person is no longer here.	那个人已经不在这里了。
+They are dead.	他们已经死了。
+They are not here right now.	他们现在不在这里。
+They are asleep. Wake them first.	他们睡着了，先叫醒他们。
+They are unconscious and cannot answer.	他们昏迷不醒，无法回答。
+They cannot talk in their current state.	他们现在这个样子没法交谈。
+They are in the middle of a fight.	他们正在打斗。
+They will not talk to you now.	他们现在不会跟你谈。
+Is there anything I can do for you?	有什么我能帮忙的吗？
+There are a few things you could help with.	有几件事能请你搭把手。
+There is something you could help with.	有件事想请你帮忙。
+I have nothing to ask of you right now.	我眼下没有什么事想麻烦你。
+That is all for now.	我先问到这里。
+Why do you need this?	你为什么需要这个？
+What exactly do you need?	你具体需要什么？
+What are the terms?	我们怎么约定？
+What should I bring back as proof?	回来时要带什么作证？
+Go there yourself and tell me what you actually saw.	你亲自去一趟，回来跟我说说你看到了什么。
+Bring the goods to me yourself so I can check them.	把东西亲手交给我，让我验一验。
+I would like to help with something I heard.	我听说了一件事，想帮上忙。
+May I ask more about those troubles?	刚才说的烦恼，还能再谈谈吗？
+What else have you heard of this?	关于这件事，你还听说过什么？
+I would like to help.	我愿意帮忙。
+Enough of these troubles for now.	这些烦恼就先谈到这里吧。
+Could I help with this? {s}	我能帮忙吗？{s1}
+I can go and see for myself.	我可以亲自去看看。
+I can look about nearby if I stay clear of trouble.	我可以在附近看看，先避开危险。
+I could track down the beast.	我可以去追查那只巨兽。
+I cannot make an arrangement here.	我在这里没法和你约定这件事。
+There is no current report I can send you to check.	我眼下没有能托你去查的消息。
+I have heard about it, but you will have to ask someone charged with keeping this place safe.	我知道这件事，你得去问管这里安危的人。
+I can make no promise about that. Ask a local official who knows the roads.	我没法应下这件事。去问问熟悉这里道路的官员吧。
+You already have orders about this. Follow the terms you were given.	你已经领了这件事的命令，照原来说好的办吧。
+There are standing orders about this. Ask the commander for them.	这件事已经有军令了，去问指挥官吧。
+What are the standing orders?	现有的军令怎么说？
+We have no confirmed target I can commission you to pursue.	还没有能确认的目标，没法托你追查。
+I have no standing orders to give you for that report.	这条消息没有我能交给你的军令。
+There is already an arrangement about that.	这件事已经有约定了。
+Let me ask about something else.	我想问问别的事。
+Go to {s} and tell me what you see for yourself.	到{s1}去一趟，回来跟我说说你亲眼看见的事。
+Look around {s} and tell me what the roads are like. Stay out of danger.	在{s1}附近看看，回来告诉我路上的情形。别涉险。
+Find {s} near {s} and return if the threat is ended.	去{s2}一带找{s1}。危险解除后，就回来告诉我。
+Come back within eight days. I am asking a favor.	八天内回来吧。就当帮我个忙。
+The original official can no longer receive this report here.	原来接手的官员已经不能在这里听取这份报告。
+The opportunity to report has passed	这件事已经过了回报的时机
+Bring a replacement for {s}	为{s1}找一件替换品
+Will you bring me the same kind in good condition?	你能给我带一件同样的、没磨损的吗？
+My {s} is worn out, and I still have to use it on duty.	我的{s1}已经磨坏了，值勤时还得用。
+Tell me about your workshop agreement.	说说你的工坊约定吧。
+Tell me about your craft lesson.	说说你的工艺课吧。
+Tell me about {s}.	说说{s1}吧。
+A force was said to be marching toward {s}.	听说一支部队正朝{s1}行进。
+A force was said to be harassing {s}.	听说有一支部队在骚扰{s1}。
+I have heard that {s} was occupied.	我听说{s1}被占领了。

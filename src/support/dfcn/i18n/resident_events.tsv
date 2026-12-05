@@ -1,0 +1,20 @@
+Recent events	最近事件
+No dated events are known.	还没有得知时间可核对的事件。
+News I can share	可以转述的消息
+No news is available to share.	目前没有可以转述的消息。
+{p} was slain at {e}	{p1}在{e1}被杀
+{p} was slain	{p1}被杀
+A beast was slain at {e}	一头巨兽在{e1}被杀
+A beast was seen	有人目击巨兽
+{p} was seen at {e}	有人在{e1}目击{p1}
+{p} was seen	有人目击{p1}
+A beast was seen at {e}	有人在{e1}目击巨兽
+A native report mentioned a sighting of {p}.	原版传闻提到有人目击{p1}。
+Tell about {p} was slain at {e}.	谈起{p1}在{e1}被杀的事。
+Tell about {p} was slain.	谈起{p1}被杀的事。
+Tell about {p} was seen at {e}.	谈起在{e1}目击{p1}的事。
+Tell about {p} was seen.	谈起目击{p1}的事。
+Could we revisit the news about {p} was slain at {e}?	能再聊聊{p1}在{e1}被杀的事吗？
+Could we revisit the news about {p} was slain?	能再聊聊{p1}被杀的事吗？
+Could we revisit the news about {p} was seen at {e}?	能再聊聊在{e1}目击{p1}的事吗？
+Could we revisit the news about {p} was seen?	能再聊聊目击{p1}的事吗？

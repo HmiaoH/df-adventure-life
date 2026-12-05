@@ -1,0 +1,42 @@
+# Adventure cage traps, taming, and animal placement
+Free a hand and finish your current action first.	先腾出一只手并结束当前动作。
+Bring an empty cage.	带来一只空笼。
+Hold an empty cage in your hands.	请把一只空笼拿在手上。
+Finish your current action before working on the cage trap.	先做完手头的动作，再来布设笼陷阱。
+Bring a mechanism.	带来一个机构。
+The cage trap is no longer available.	此笼陷阱已不可用。
+Choose a clear floor tile next to you.	选择相邻的一格空地面。
+The cage trap could not be built here.	无法在这里布设笼陷阱。
+You set a cage trap.	你布设了一个笼陷阱。
+The cage could not be installed.	无法装上笼子。
+You reload the cage trap.	你重新装填了笼陷阱。
+The cage could not be removed.	无法从陷阱取下笼子。
+You set the trap cage down at your feet.	你把陷阱上的笼子取下来放在脚边。
+Collect the occupied trap cage	取下装有动物的笼子
+Remove the cage from the trap	取下陷阱上的笼子
+Reload the cage trap	重装笼陷阱
+Set cage trap	布设笼陷阱
+The animal is no longer in that cage within reach.	这只动物已不在触手可及的原笼中。
+Bring suitable raw food for this animal.	带来适合这只动物的生食。
+This animal cannot be tamed.	这只动物无法驯养。
+Finish or stop the current animal training first.	先完成或停止手头的驯养。
+Stay next to the cage and wait a short time to tame the animal.	守在笼边短暂等待，直到驯养完成。
+You tame the {s}.	你驯养了{s1}。
+The animal could not be released here.	无法在这里放出动物。
+You release the {s} from the cage.	你从笼里放出了{s1}。
+Stop taming the {s}	停止驯养{s1}
+Continue taming the {s} ({d}/{d} turns)	继续驯养{s1}（{d1}/{d2} 回合）
+Tame the {s}	驯养{s1}
+Release the {s} from the cage	从笼中放出{s1}
+The restraint is no longer available.	此拴具已不可用。
+Lead the animal next to the restraint first.	先把动物牵到拴具旁。
+You tie the {s} to the restraint.	你把{s1}系在拴具上。
+The animal is no longer tethered within reach.	触手可及的拴具上已没有这只动物。
+The animal could not be untied here.	无法在这里解开动物。
+You untie the {s}.	你解开了{s1}。
+Lead the animal inside a pen with a closed gate first.	先把动物牵入圈舍，再关好门。
+You leave the {s} in the pen.	你把{s1}留在圈舍里。
+Tie the {s} to the restraint	把{s1}系在拴具上
+Untie the {s}	解开{s1}
+Leave the {s} in the pen	把{s1}留在圈舍里
+The original animal or fittings are awaiting verification here.	等待在这里核对原来的动物或构件。

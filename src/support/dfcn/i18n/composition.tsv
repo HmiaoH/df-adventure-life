@@ -1,0 +1,268 @@
+Choose a subject for the poem	为诗歌选择题材
+Choose a subject for the music	为乐曲选择题材
+Choose a subject for the dance	为舞蹈选择题材
+Choose a subject for the book	为书籍选择题材
+Choose a subject and write a work	选择题材并著书
+Choose a subject with a name or an image.	请选择有名称的题材或一幅图像。
+You finished writing the work.	你写完了这部作品。
+Subject: {s}	题材：{s1}
+Use the original form	沿用原形式
+Set the tempo	选择乐曲速度
+Choose the rhythmic pattern	选择节奏型
+Set the rhythmic accent	安排重音
+Use syncopation	使用切分重音
+Use straight accents	使用规整重音
+Review form and arrangement	查看形式与编排
+Arrange the score	原生乐谱编排
+Shape the stanzas	原生诗体规则
+Plan the dance sections	原生舞式编排
+Compose the poem	完成诗作
+Compose the music	完成作曲
+Prepare the choreography	完成编舞
+The form settings are no longer available.	这套形式已无法用于创作。
+The game could not start this composition.	当前无法开始这次创作。
+Voices: {d}	声部：{d1}
+Rhythm: {s}	节奏：{s1}
+Tempo: {s}	速度：{s1}
+Passage {d}: {s}	第{d1}乐段：{s1}
+Set tempo for {s}	设定{s1}的速度
+Repeats for passage group {d}	第{d1}组乐段的反复次数
+Play {d} times	演奏{d1}遍
+Play {s}, {d} to {d} times	乐段{s1}，演奏{d1}至{d2}遍
+{s} ({s} beats)	{s1}（{s2}拍）
+free tempo	自由速度
+very slow	极慢
+slow	慢
+walking pace	行板速度
+moderately paced	中速
+moderately fast	中快速
+fast	快
+very fast	极快
+extremely fast	极速
+vocal part	人声声部
+Devotion requires a native devotion target.	献礼用途需要曲式已有的原版敬奉对象。
+unrelated	独立乐段
+verse	主歌
+chorus	副歌
+finale	终曲
+coda	尾声
+theme	主题
+variation	变奏
+bridge passage	过渡段
+Rhythmic accent: syncopation	重音：切分
+Rhythmic accent: no added syncopation	重音：无额外切分
+Passage {d} tempo: {s}	第{d1}乐段速度：{s1}
+Voice {d}: {s}	第{d1}声部：{s1}
+melody	旋律
+counterpoint	对位
+harmony	和声
+rhythm	节奏
+The work is complete, but the arrangement could not be applied.	作品已完成，所选编排未能写入作品。
+The work is complete, but the subject could not be recorded.	作品已完成，所选题材未能写入作品。
+{s} | Verse parts: {d}	{s1}｜{d1} 个诗体段落
+{s} | {d} passages, {d} voices	{s1}｜{d1} 个乐段，{d2} 个声部
+{s} | Dance sections: {d}	{s1}｜{d1} 个舞段
+{s} | Verse parts: {d} [Draft]	{s1}｜{d1} 个诗体段落 [草稿]
+{s} | {d} passages, {d} voices [Draft]	{s1}｜{d1} 个乐段，{d2} 个声部 [草稿]
+{s} | Dance sections: {d} [Draft]	{s1}｜{d1} 个舞段 [草稿]
+Start composition	开始创作
+Adapt a known work	参照已有作品改编
+View base form details	查看底本详情
+Use native quick composition	原版快速创作
+Discard unavailable draft	放弃无法继续的草稿
+The work selected for adaptation is no longer available.	选作改编来源的作品已不可用。
+No studied engraving is available.	当前没有可用的研读雕刻。
+Let the game choose the subject	由游戏选择题材
+Choose a name in the game language	用原语言命名
+Restore automatic title	恢复自动题名
+Native-language title: {s}	原语言题名：{s1}
+Work title: {s}	作品题名：{s1}
+Title	题名
+Base form	底本
+Subject	题材
+Global tempo and rhythm	全曲速度与节奏
+Global meter	全诗格律
+Formation and movements	队形与舞步
+Accompaniment and dancers	伴奏与舞者
+No accompaniment	无伴奏
+Result: an independent form	结果：独立新形式
+Result: use the base form	结果：沿用底本形式
+Source work: {s}	改编来源：{s1}
+Changed: {s}: {s}	已修改：{s1}，{s2}
+Changed: playback group order	已修改：播放组顺序
+Inherited native settings: {d}	沿用的原生设置：{d1} 项
+The game sets the composition time.	开工后由原版推进创作时间。
+First playback group: {d}	首个播放组：{d1}
+Independent form	独立形式
+Use the base form	沿用底本
+[x] {s}	[x] {s1}
+[ ] {s}	[ ] {s1}
+Written stanzas	撰写诗节
+Written score passages	撰写乐段笔记
+Written dance sections	撰写舞段笔记
+Add stanza	新增诗节
+Add score passage	新增乐段笔记
+Add choreography section	新增舞段笔记
+Stanza {d}	第 {d1} 节诗
+Stanza {d}: {s}	第 {d1} 节诗：{s1}
+Score passage {d}	第 {d1} 乐段
+Score passage {d}: {s}	第 {d1} 段乐谱笔记：{s1}
+Choreography section {d}	第 {d1} 段编舞笔记
+Choreography section {d}: {s}	第 {d1} 段编舞笔记：{s1}
+Verse lines	诗行
+Verse lines: {s}	诗行：{s1}
+Written refrain	自撰叠句
+Written refrain: {s}	自撰叠句：{s1}
+Passage notes	乐段笔记
+Passage notes: {s}	乐段笔记：{s1}
+Rehearsal notes	排演笔记
+Rehearsal notes: {s}	排演笔记：{s1}
+Formation notes	队形笔记
+Formation notes: {s}	队形笔记：{s1}
+Route notes	路线笔记
+Route notes: {s}	路线笔记：{s1}
+Move section earlier	将此段上移
+Move section later	将此段下移
+Delete draft section	删除本段草稿
+Remove this section and its text?	删除此段及其全部文字？
+Empty section	空白段落
+About written sections	关于自撰段落
+Written sections are saved with the work.	自撰段落随作品保存。
+Native performances follow the playable form settings.	原生演出按形式规则进行。
+Native verse parts	原生诗体段落
+Verse part {d}	第 {d1} 段诗体规则
+Native score passages	原生曲式乐段
+Native choreography sections	原生舞式舞段
+Native dance section {d}	第 {d1} 个原生舞段
+Original section details	底本段落详情
+Original accompaniment and cast	底本伴奏与舞者配置
+Native voices	原生声部
+Playback groups	乐段播放组
+Play group earlier	将本组向前调一位
+Play group later	将本组向后调一位
+Restore native playback order	恢复底本播放顺序
+About this form	关于所选形式
+Meter organizes stress, tone or syllables.	格律安排重音、声调或音节。
+Native refrains link lines in the form.	原生叠句通过诗体的诗行引用表示。
+A playback group keeps its passages together.	同一播放组的乐段会一起演奏。
+A voice can play, sing, speak or chant.	声部可使用乐器、歌唱、念白或吟唱。
+A dance form gives the cast size and steps.	舞式规定舞者人数与舞步。
+A dance section can follow a musical passage.	舞段可与指定的伴奏乐段相配合。
+Review native performance settings	查看最终原生编排
+Earlier draft text	旧版草稿正文
+Earlier draft text: {s}	旧版草稿正文：{s1}
+Read written section	阅读本段草稿
+Edit this section	修改本段
+The new work will use its own form.	新作将使用独有的艺术形式。
+The new work will use the selected form.	新作将使用所选的底本形式。
+The game determines how long composition takes.	创作耗时由游戏决定。
+This verse part uses a native refrain.	本段诗体包含原生叠句规则。
+Accompanying passage: {d}	伴奏为第 {d1} 乐段
+Dancers: {d}	舞者人数：{d1}
+Dancers: {d} to {d}	舞者人数：{d1} 至 {d2}
+Dance path	舞蹈行进路线
+Path in section {d}	第 {d1} 段行进路线
+Set the tempo: {s}	乐曲速度：{s1}
+Choose the rhythmic pattern: {s}	节奏型：{s1}
+Set the rhythmic accent: {s}	重音安排：{s1}
+Set tempo for {s}: {s}	{s1}速度：{s2}
+Repeats for passage group {d}: {s}	第 {d1} 播放组的反复：{s1}
+Poem meter: {s}	诗歌格律：{s1}
+Meter in part {d}: {s}	第 {d1} 段诗体格律：{s1}
+Part {d}, line {d} meter: {s}	第 {d1} 段第 {d2} 行格律：{s1}
+Stanza count in part {d}: {s}	第 {d1} 段诗体的诗节数：{s1}
+Stanza length in part {d}: {s}	第 {d1} 段每节长度：{s1}
+Formation in section {d}: {s}	第 {d1} 个舞段的队形：{s1}
+Path in section {d}: {s}	第 {d1} 个舞段的路线：{s1}
+Basic step in section {d}: {s}	第 {d1} 个舞段的基本舞步：{s1}
+Simple composition	简易创作
+Detailed composition	精细创作
+Refine draft	完善草稿
+Base form: {s}	底本形式：{s1}
+Overview	总览
+{d}. Passage	{d1}. 乐段
+{d}. Verse part	{d1}. 诗段
+{d}. Dance section	{d1}. 舞段
+Preview	预览
+Clear subject	清除题材
+Compose without a subject	跳过题材并开始创作
+Discard composition draft	放弃创作草稿
+Finish composition	完成创作
+Begin composing this work?	开始创作这部作品？
+This combination is unavailable in the current form.	当前形式不支持这组参数。
+Unspecified	未指定
+entertainment	娱乐
+commemoration	纪念
+devotion	礼敬
+military	军旅
+Poem tone	诗歌基调
+Poem tone: {s}	诗歌基调：{s1}
+Narrative	叙事
+Dramatic	戏剧
+Reflective	沉思
+Riddle	谜语
+Ribald	粗俗诙谐
+Light	轻快
+Solemn	庄重
+Dance occasion	舞蹈场合
+Dance occasion: {s}	舞蹈场合：{s1}
+Sacred	祭仪
+Celebration	庆典
+Participation	共同参与
+Social	交际
+Performance	表演
+War	战事
+Movement modifier: {s}	动作风格：{s1}
+Modifier for Dance movement {d}: {s}	动作 {d1} 的风格：{s1}
+Modifier for Section {d}, movement {d}: {s}	第 {d1} 段动作 {d2} 的风格：{s1}
+Modifier for Named step {d}, movement {d}: {s}	舞步 {d1} 的动作 {d2} 风格：{s1}
+Movement type for Dance movement {d}: {s}	动作 {d1} 的类型：{s1}
+Movement type for Section {d}, movement {d}: {s}	第 {d1} 段动作 {d2} 的类型：{s1}
+Movement type for Named step {d}, movement {d}: {s}	舞步 {d1} 的动作 {d2} 类型：{s1}
+Named step {d}, movement {d}: {s}	舞步 {d1} 的动作 {d2}：{s1}
+Graceful	优雅
+Serene	安详
+Calm	平静
+Grotesque	怪诞
+Crude	粗犷
+Refined	精练
+Understated	含蓄
+Delicate	细腻
+Elaborate	繁复
+Expressive	富有表现力
+Strong	强劲
+Large	大幅度
+Weightless	轻盈
+Fluid	流畅
+Undulating	起伏
+Soft	柔和
+Jerking	急促抽动
+Sharp edged	棱角分明
+Straight lined	直线分明
+High	高位
+Low	低位
+Loudly percussive	重击
+Softly percussive	轻击
+Aborted	中断
+Partially realized	部分完成
+Energetic	有活力
+Passionate	热烈
+Vivacious	活泼
+Joyous	欢快
+Proud	傲然
+Flamboyant	张扬
+Lively	生动
+Spirited	精神饱满
+Vigorous	有力
+Intense	强烈
+Aggressive	凌厉
+Powerful	雄健
+Sluggish	迟缓
+Relaxed	放松
+Passive	被动
+Subtle	细微
+Sensual	感性
+Debauched	放纵
+Twisting	扭转
+Sprightly	轻捷
+Sinuous	蜿蜒

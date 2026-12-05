@@ -1,0 +1,98 @@
+Part {d}, {s}	第 {d1} 声部（{s1}）
+Listen for {s} when this form begins.	听这个曲式开头的{s1}。
+This form has {d} musical parts.	这个曲式有 {d1} 个声部。
+{s} needs {d} to {d} performers.	{s1}需要 {d1} 至 {d2} 人。
+You heard me imitate {s}.	你刚才听到了我模仿{s1}。
+You heard me play {s}.	你刚才听到了我演奏{s1}。
+This part uses a fixed instrument. Check the performance menu here.	这个声部用的是固定乐器。请在此处打开演出菜单查看。
+You are holding {s}. Check which parts the performance menu offers.	你正拿着{s1}，打开演出菜单看看能选哪些声部。
+I have {s} in hand.	我手里正拿着{s1}。
+Bring {s} in hand, or try imitation if the performance menu offers it.	拿着{s1}来，演出菜单有模仿选项的话也可以试试。
+Could you teach me {s}, {s}?	你能教我《{s1}》的{s2}吗？
+Could you teach me {s}?	你能教我《{s1}》吗？
+Could you teach me the part I heard in {s}, {s}?	你能教我刚才在《{s1}》里听到的{s2}吗？
+Could you teach me the form I saw in {s}?	你能教我刚才在《{s1}》里看到的形式吗？
+Can I go over {s} with you?	我能和你复习一下《{s1}》吗？
+Could you explain {s} again?	你能再讲一遍《{s1}》吗？
+How should I rehearse {s}?	我该怎么排练《{s1}》？
+Can we discuss my performance of {s}?	能聊聊我练习的《{s1}》吗？
+Look for {s} among your known works in Perform.	可以在演出菜单的已知作品里找到《{s1}》。
+This form uses individual works. Find or compose a piece in this form before performing it.	这个形式有独立作品。演出前先找一部采用该形式的作品，或者自己创作。
+Use Perform to rehearse this form. We can discuss a completed performance afterwards.	用演出菜单练习这个形式。演完后我们再聊。
+Choose a part in Perform. Members of {s} can take the other parts when space and instruments allow.	在演出菜单选一个声部。场地和乐器合适时，{s1}的团员可以担任其他声部。
+Use the troupe conversation options to arrange partners for the other parts.	可以用原版剧团对话为其他声部安排伙伴。
+Go over the form with me before you try it on your own.	先跟我复习这套形式，然后再自己试试。
+Now you know {s}.	你现在已经掌握《{s1}》了。
+You already know {s}. Let us practice it.	你已经知道《{s1}》了。来练一练吧。
+We performed it together.	我们一起演过了。
+I heard that performance myself.	我亲耳听到了那次表演。
+You finished a performance. Let us go over the form again.	你演完了一场。我们再一起过一下这套形式。
+You practiced the part by imitation.	你用模仿练习了这个声部。
+You played the instrument for that part.	你用乐器演奏了这个声部。
+Rehearsal with {s}	向{s1}学习的曲目
+Here with your troupe, {s}	你的剧团{s1}在场
+Your teacher is nearby.	老师就在附近。
+Your teacher is away. You can practice on your own.	老师不在附近。你可以先自行练习。
+A completed performance is ready to discuss.	你已演完，可以找老师交流。
+Finish the form in the performance menu to record your practice.	从演出菜单完整表演一次，即可记下练习。
+Teacher: {s}	老师：{s1}
+Go over the form with the teacher.	和老师一起复习这种形式。
+Form recorded by the game.	原版已记录为掌握。
+Performed together with the teacher.	与老师一起完成演出。
+The teacher watched the performance.	老师观看了这次演出。
+Performed on your own.	自行完成演出。
+This part was imitated.	本次以模仿完成该声部。
+This part was played on the instrument.	本次使用乐器完成该声部。
+Form proficiency, rank {d} / {d} XP to rank {d} / {d} XP	形式熟练度从 {d1} 级、{d2} 经验变为 {d3} 级、{d4} 经验
+Discussed the performance with the teacher.	已和老师讨论这次演出。
+Complete a performance to continue.	需要完成一场表演。
+Return to the teacher to discuss the performance.	回去与老师讨论这次演出。
+Watched the performance to the end.	完整观看了这次演出。
+Caught part of the performance.	观看了这次演出的一部分。
+Left before the performance ended.	演出结束前离场。
+Learned the form during the performance.	在观看期间学会了这种形式。
+Performer: {s}	表演者：{s1}
+Completed a native composition.	完成了一件原生作品。
+Source form: {s}	源形式：{s1}
+Seek another teacher for further instruction.	请向另一位老师请教。
+Your teacher is away. Check the lesson site when you return.	老师目前不在附近。回来时可到上课地点找他。
+Rehearsal arranged with {s}	已和{s1}约好排练
+Could we call off your part in {s}?	《{s1}》里你的部分可以先取消吗？
+Would you rehearse the dance {s} with me?	你能和我一起排练《{s1}》吗？
+Would you try imitating {s} in {s}?	排练《{s2}》时，你能试着模仿{s1}吗？
+Would you rehearse {s} with me, {s}?	你能和我一起排练《{s1}》的{s2}吗？
+I will leave that part to the rest of the group.	我把那部分留给其他团员吧。
+I can try that part. Start in Perform while we are all here.	我可以试试那部分。大家在场时用演出菜单开始吧。
+Invited {s} for {s}	已邀请{s1}担任{s2}
+Invited {s} to dance	已邀请{s1}伴舞
+Waiting for {s} to arrive.	等待{s1}到场。
+{s} played the assigned part.	{s1}演奏了约定的声部。
+{s} imitated the assigned part.	{s1}模仿了约定的声部。
+{s} chanted the assigned part.	{s1}吟诵了约定的声部。
+{s} spoke the assigned part.	{s1}念了约定的声部。
+{s} sang the assigned part.	{s1}演唱了约定的声部。
+{s} danced with you.	{s1}与你一起跳舞了。
+{s} performed a different part.	{s1}表演了另一个声部。
+{s} watched the rehearsal.	{s1}观看了排练。
+{s} did not take part in the rehearsal.	{s1}没有参加这次排练。
+Withdrew from this lesson.	已退出这堂课。
+Instruction underway	授课中
+Ready to rehearse	可开始排练
+Ready for feedback	可请老师点评
+Lesson completed	课程已完成
+Lesson withdrawn	已退出课程
+Learned work: {s}	学会的作品：《{s1}》
+{s} needs {s} in hand.	{s1}手里需要拿着{s2}。
+Watched a full section of the performance.	完整观看了一个表演段落。
+I heard a section of that performance.	我听到了那场演出的一整段。
+The teacher watched a complete section.	老师完整观看了一个段落。
+What forms of verse do you recite?	你会朗诵哪些诗体？
+What poems do you know?	你会哪些诗？
+What musical forms do you play?	你会演奏哪些曲式？
+What pieces of music do you know?	你会哪些乐曲？
+What styles of dance do you know?	你会哪些舞式？
+What dances do you know?	你会跳哪些舞？
+I know {s}.	我会{s1}。
+I know {s} and {s}.	我会{s1}和{s2}。
+I know {s}, {s}, and {s}.	我会{s1}、{s2}和{s3}。
+One I know is {s}.	我会其中的{s1}。

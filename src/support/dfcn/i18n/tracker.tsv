@@ -1,0 +1,31 @@
+Expand details	展开详情
+Collapse details	收起详情
+Destination on map: {s}	地图上的目的地：{s1}
+Accepted at: {s}	接取地：{s1}
+Acceptance location	接取地
+Pin destination	置顶目的地
+Unpin destination	取消置顶目的地
+Pin acceptance location	置顶接取地
+Unpin acceptance location	取消置顶接取地
+Commission: {s} - {s}	订单：{s1} · {s2}
+Pinned commission: {s} - {s}	置顶订单：{s1} · {s2}
+Order location	接单处
+Order location on map: {s}	地图上的接单处：{s1}
+Pin order location	置顶接单处
+Unpin order location	取消置顶接单处
+Pinned: {s}	已置顶：{s1}
+Supplies: {s}	补料：{s1}
+North	北
+South	南
+East	东
+West	西
+Northeast	东北
+Northwest	西北
+Southeast	东南
+Southwest	西南
+Here	已到达
+Settlement center: {s}	城镇中心：{s1}
+Heard of: {s}	听说过的地点：{s1}
+Quest destination	任务目标
+Quest accepted here	任务接取点
+Commission location	订购点

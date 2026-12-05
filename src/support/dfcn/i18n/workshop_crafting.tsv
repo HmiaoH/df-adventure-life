@@ -1,0 +1,97 @@
+Workshop tasks	工坊作业
+Make items at the workshop underfoot.	用脚下这座工坊制作物品。
+Adventure crafting category: Carpentry	木工
+Adventure crafting category: Stoneworking	石作
+Adventure crafting category: Craftworking	工艺品
+Adventure crafting category: Mechanics	机械制作
+Adventure crafting category: Leatherworking	皮革制作
+Adventure crafting category: Jewelcraft	珠宝加工
+Adventure crafting category: Plant processing	作物加工
+Adventure crafting category: Brewing	酿造
+Adventure crafting category: Milling	磨制
+Adventure crafting category: Cooking	烹饪
+Adventure crafting category: Butchery	屠宰
+Adventure crafting category: Fish processing	鱼类加工
+Adventure crafting category: Tanning	制革
+Adventure crafting category: Bowmaking	制弓
+Adventure crafting category: Weaving	织布
+Adventure crafting category: Clothesmaking	裁缝
+Adventure crafting category: Dyeing	染色
+Adventure crafting category: Metalsmithing	锻造
+Adventure crafting category: Siege engineering	攻城器械制作
+Adventure crafting category: Ash processing	灰料加工
+Adventure crafting category: Wood firing	烧制木料
+Adventure crafting category: Smelting	冶炼
+Adventure crafting category: Glassmaking	玻璃制作
+Adventure crafting category: Pottery	制陶
+Adventure crafting description: Use logs and an edged tool at the carpenter's workshop.	在木匠工坊使用原木和利器制作。
+Adventure crafting description: Shape stone at the stoneworker's workshop.	在石作坊加工石材。
+Adventure crafting description: Make crafts at the craftsdwarf's workshop.	在工艺坊制作工艺品。
+Adventure crafting description: Make mechanisms at the mechanic's workshop.	在机械工坊制作机构。
+Adventure crafting description: Make goods from leather at this workshop.	在皮革工坊制作皮革制品。
+Adventure crafting description: Cut and work gems at this workshop.	在珠宝工坊切割和加工宝石。
+Adventure crafting description: Process crops at the farmer's workshop.	在农夫工坊加工农作物。
+Adventure crafting description: Brew or process plants at the still.	在蒸馏坊用植物酿造或加工。
+Adventure crafting description: Grind usable ingredients in the quern.	用手磨研磨合格的原料。
+Adventure crafting description: Grind usable ingredients in the powered mill.	用有动力的磨坊研磨合格的原料。
+Adventure crafting description: Make meals from suitable ingredients at the kitchen.	在厨房使用合格食材制作餐点。
+Adventure crafting description: Process animal products at the butcher's shop.	在屠宰铺加工动物制品。
+Adventure crafting description: Process fish at this fishery.	在渔业工坊加工鱼类。
+Adventure crafting description: Work hides at the tanner's shop.	在制革工坊加工兽皮。
+Adventure crafting description: Make wooden and bone weapons at the bowyer's workshop.	在弓匠工坊制作木质和骨质武器。
+Adventure crafting description: Weave suitable threads at the loom.	在织布工坊用合适的线织布。
+Adventure crafting description: Make cloth goods at the clothier's shop.	在裁缝工坊制作布制品。
+Adventure crafting description: Dye textiles at the dyer's shop.	在染坊给织物染色。
+Adventure crafting description: Work metal at the forge using tools and fuel.	在锻炉用工具与燃料加工金属。
+Adventure crafting description: Work metal at the magma forge.	在岩浆锻炉加工金属。
+Adventure crafting description: Construct siege equipment in this workshop.	在攻城工坊制作攻城器械。
+Adventure crafting description: Process ash and lye at the ashery.	在灰料工坊加工灰和碱液。
+Adventure crafting description: Fire wood to make ash or charcoal.	烧制木料得到灰或木炭。
+Adventure crafting description: Smelt or melt eligible metal using fuel.	用燃料冶炼或熔化相应金属。
+Adventure crafting description: Smelt or melt eligible metal at the magma furnace.	用岩浆炉冶炼或熔化相应金属。
+Adventure crafting description: Work glass using suitable ingredients and fuel.	使用合格原料和燃料加工玻璃。
+Adventure crafting description: Work glass at the magma glass furnace.	在岩浆玻璃炉加工玻璃。
+Adventure crafting description: Fire ceramic ingredients at the kiln.	在窑中烧制陶瓷原料。
+Adventure crafting description: Fire ceramic ingredients at the magma kiln.	在岩浆窑中烧制陶瓷原料。
+Adventure crafting description: Use the recipes available at this workshop.	使用这座工坊提供的配方。
+Adventure crafting description: Choose a workshop recipe.	选择一项工坊配方。
+Adventure crafting category: Go fishing	钓鱼
+Adventure crafting description: Choose a direction to fish from the bank.	站在水边，选一个方向钓鱼。
+Adventure crafting description: Choose the required workshop materials.	选择配方所需的工坊材料。
+Adventure crafting category: Specify image	指定图样
+Adventure crafting category: Let the worker choose the image	让工匠挑选图样
+Adventure crafting category: Use the default decoration style	按惯例装饰
+Adventure crafting description: Choose an image for this job	为这件作品挑选图样。
+Adventure crafting description: Choose a decoration style	为这件物品挑选装饰样式。
+Adventure crafting reagent: logs	原木
+Adventure crafting reagent: stone boulders	岩块
+Adventure crafting reagent: Carving knife	雕刻刀
+Adventure crafting message: Make wooden figurine: select logs (Item, consumed).	制作木制小像。选择要用的原木。
+Adventure crafting message: Make wooden figurine: select Carving knife (Item, not consumed).	制作木制小像。选择要用的雕刻刀。
+Specify image	指定图样
+Build kitchen	建造厨房
+Build butcher's shop	建造屠宰铺
+Build fishery	建造渔业工坊
+Build tanner's shop	建造制革工坊
+Build bowyer's workshop	建造弓匠工坊
+Build loom	建造织布工坊
+Build clothier's shop	建造裁缝工坊
+Build metalsmith's forge	建造锻炉
+Build wood furnace	建造木炉
+Build smelter	建造冶炼炉
+Build glass furnace	建造玻璃炉
+Build kiln	建造窑
+One fire-safe building material.	需要一件耐火建材。
+One fire-safe building material and one fire-safe anvil.	需要一件耐火建材和一座耐火铁砧。
+Bring a fire-safe boulder or block.	请准备一块耐火岩块或方块。
+Bring a fire-safe anvil.	请准备一座耐火铁砧。
+Choose a fire-safe anvil.	选择耐火铁砧。
+Choose a fire-safe building material.	选择耐火建材。
+Requires an empty barrel and a suitable bucket. Building this workshop is not yet supported.	需要空桶和合格的水桶，冒险施工暂未接通。
+Requires a block, an empty barrel and a suitable bucket. Building this workshop is not yet supported.	需要方块、空桶和合格的水桶，冒险施工暂未接通。
+Requires a millstone, a mechanism and a source of power.	需要成品磨盘、机械部件和动力来源。
+Requires three building materials. Building this workshop is not yet supported.	需要三件建材，冒险施工暂未接通。
+Requires magma beneath the open work tile, a magma-safe anvil and magma-safe building material.	需要开放工位下方有岩浆，以及耐岩浆铁砧和建材。
+Requires magma beneath the open work tile and magma-safe building material.	需要开放工位下方有岩浆，以及耐岩浆建材。
+Hold the required workshop tool: {s}.	请把所需工具拿在手上：{s1}。
+Wield or hold the selected workshop tool to continue.	请持握选定的工坊工具后继续。

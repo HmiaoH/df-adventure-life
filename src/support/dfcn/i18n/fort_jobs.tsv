@@ -1,0 +1,177 @@
+# Job names and labels with a map direction.
+Fell tree	砍倒树木
+Build wall	砌墙
+Build floor	铺设地板
+Build carpenter's workshop	建造木匠工坊
+Build stoneworker's workshop	建造石匠工坊
+Build craftsdwarf's workshop	建造工艺工坊
+Build mechanic's workshop	建造机械工坊
+Build leather works	建造皮革工坊
+Build jeweler's workshop	建造宝石工坊
+Place bed	安放床铺
+Make wooden cups	制作木杯
+Make stone cups	制作石杯
+Make wooden figurine	制作木制小像
+Make stone figurine	制作石制小像
+Mine wall	开挖岩壁
+Construct armor stand	制作盔甲架
+Construct bed	制作床铺
+Construct bin	制作货箱
+Construct blocks	制作四块方块
+Construct cabinet	制作柜子
+Construct chest	制作箱子
+Construct coffin	制作棺材
+Construct crutch	制作拐杖
+Construct door	制作门
+Construct floodgate	制作闸门
+Construct grate	制作格栅
+Construct hatch cover	制作活动盖板
+Construct millstone	制作磨盘
+Construct quern	制作手磨
+Construct slab	制作石碑
+Construct splint	制作夹板
+Construct table	制作桌子
+Construct throne	制作宝座
+Construct weapon rack	制作武器架
+Make barrel	制作大桶
+Make bucket	制作提桶
+Make animal trap	制作捕兽笼
+Make cage	制作笼子
+Construct mechanisms	制作机械部件
+Construct leather bag	制作皮袋
+Construct waterskin	制作水囊
+Construct backpack	制作背包
+Construct quiver	制作箭袋
+Cut gems	切割宝石
+
+Fell tree ({s})	砍倒树木（{s1}）
+Build wall ({s})	砌墙（{s1}）
+Build floor ({s})	铺设地板（{s1}）
+Build carpenter's workshop ({s})	建造木匠工坊（{s1}）
+Build stoneworker's workshop ({s})	建造石匠工坊（{s1}）
+Build craftsdwarf's workshop ({s})	建造工艺工坊（{s1}）
+Build mechanic's workshop ({s})	建造机械工坊（{s1}）
+Build leather works ({s})	建造皮革工坊（{s1}）
+Build jeweler's workshop ({s})	建造宝石工坊（{s1}）
+Place bed ({s})	安放床铺（{s1}）
+Make wooden cups ({s})	制作木杯（{s1}）
+Make stone cups ({s})	制作石杯（{s1}）
+Make wooden figurine ({s})	制作木制小像（{s1}）
+Make stone figurine ({s})	制作石制小像（{s1}）
+Mine wall ({s})	开挖岩壁（{s1}）
+Construct armor stand ({s})	制作盔甲架（{s1}）
+Construct bed ({s})	制作床铺（{s1}）
+Construct bin ({s})	制作货箱（{s1}）
+Construct blocks ({s})	制作四块方块（{s1}）
+Construct cabinet ({s})	制作柜子（{s1}）
+Construct chest ({s})	制作箱子（{s1}）
+Construct coffin ({s})	制作棺材（{s1}）
+Construct crutch ({s})	制作拐杖（{s1}）
+Construct door ({s})	制作门（{s1}）
+Construct floodgate ({s})	制作闸门（{s1}）
+Construct grate ({s})	制作格栅（{s1}）
+Construct hatch cover ({s})	制作活动盖板（{s1}）
+Construct millstone ({s})	制作磨盘（{s1}）
+Construct quern ({s})	制作手磨（{s1}）
+Construct slab ({s})	制作石碑（{s1}）
+Construct splint ({s})	制作夹板（{s1}）
+Construct table ({s})	制作桌子（{s1}）
+Construct throne ({s})	制作宝座（{s1}）
+Construct weapon rack ({s})	制作武器架（{s1}）
+Make barrel ({s})	制作大桶（{s1}）
+Make bucket ({s})	制作提桶（{s1}）
+Make animal trap ({s})	制作捕兽笼（{s1}）
+Make cage ({s})	制作笼子（{s1}）
+Construct mechanisms ({s})	制作机械部件（{s1}）
+Construct leather bag ({s})	制作皮袋（{s1}）
+Construct waterskin ({s})	制作水囊（{s1}）
+Construct backpack ({s})	制作背包（{s1}）
+Construct quiver ({s})	制作箭袋（{s1}）
+Cut gems ({s})	切割宝石（{s1}）
+
+# Tools, materials, and starting positions.
+Fell a mature tree with a wielded axe.	手持斧头砍倒一棵成树。
+One log, stone boulder, or block.	需要一段原木、一块岩石或一个方块。
+One log, stone boulder, or block. Select the northwest corner of a clear 3x3 area.	需要一段原木、一块岩石或一个方块。请选择一片空置的三乘三区域的西北角。
+One bed from your inventory or the ground under you.	需要一张随身携带或放在脚下的床。
+One log makes three cups.	用一段原木制作三个杯子。
+One stone boulder makes three cups.	用一块岩石制作三个杯子。
+One log.	需要一段原木。
+Hold a blunt tool, such as a hammer or mace, for construction.	施工需要手持钝器，例如锤或钉头锤。
+One stone boulder.	需要一块岩石。
+Dig a natural wall with a wielded pick.	手持镐开挖一格天然墙壁。
+One piece of leather.	需要一张皮革。
+One rough gem.	需要一颗未切割的宝石。
+One log makes four blocks.	用一段原木制作四个方块。
+One stone boulder makes four blocks.	用一块岩石制作四个方块。
+Bring a log, stone boulder, or block.	请带来一段原木、一块岩石或一个方块。
+Bring a bed.	请带来一张床。
+Bring a log.	请带来一段原木。
+Bring a stone boulder.	请带来一块岩石。
+Bring a piece of leather.	请带来一张皮革。
+Bring a rough gem.	请带来一颗未切割的宝石。
+Stand next to a mature tree and wield an axe.	站到成树旁，并手持斧头。
+Stand beside an open floor tile. Bring building materials.	站到空地旁，并带上建筑材料。
+Stand on or beside a finished workshop.	站进已建成的工坊或站在工坊旁。
+Stand next to a natural wall and wield a pick.	站到天然墙壁旁，并手持镐。
+
+# Unavailable or interrupted jobs.
+You cannot work in your current condition.	你目前的身体状况无法作业。
+Clear the building area and stand beside it.	清理建筑占地，然后站到工地旁。
+The ground here cannot hold a building.	这里的地面无法承载建筑。
+The ground here is not flat enough for a building.	这里的地面不平整，无法施工。
+Choose a visible tile for the building.	请选择一格可见的地面再施工。
+Clear the liquid from the building area.	请先排除建筑占地上的液体。
+Move the other creatures out of the building area.	请让其他生物离开建筑占地。
+Clear the other building from the area.	请先清走占地上的其他建筑。
+Stand next to the work site.	请站到工位旁。
+Select the base of a mature tree.	请选择成树的树干根部。
+Select a natural wall.	请选择一格天然墙壁。
+Wield an axe to continue.	请手持斧头继续作业。
+Wield a pick to continue.	请手持镐继续作业。
+The workshop is no longer here.	这座工坊已不在原处。
+Finish the workshop before starting work.	请先建成工坊，再开始作业。
+The workshop is busy.	工坊正在进行其他作业。
+Return the selected workshop tool to the work area.	请把选中的工坊工具带回作业范围。
+Select a work category.	请选择作业类型。
+Select a tile on or next to your position.	请选择脚下或相邻的方格。
+Return to your original position to resume work.	请回到原来的位置再继续作业。
+You are already doing another job.	你正在进行另一项作业。
+This job is no longer available.	这项作业已不可用。
+Return the original material to your inventory or the ground under you.	请把原先选用的材料带在身上或放到脚下。
+Finish or cancel your current job first.	请先完成或取消当前作业。
+Select a valid job.	请选择可执行的作业。
+There is no paused job.	当前没有暂停的作业。
+The game could not complete this job here.	游戏无法在这里完成这项作业。
+
+# Work status with a job name or completed and total turns.
+Working · {s}	工作中 · {s1}
+Work paused · {s}	工作暂缓 · {s1}
+Work interrupted · {s}	作业中断 · {s1}
+Work finished · {s}	作业完成 · {s1}
+Work cancelled · {s}	作业已取消 · {s1}
+Working · {d} / {d}	工作中 · {d1} / {d2}
+Work paused · {d} / {d}	工作暂缓 · {d1} / {d2}
+Work interrupted · {d} / {d}	作业中断 · {d1} / {d2}
+Work finished · {d} / {d}	作业完成 · {d1} / {d2}
+Work cancelled · {d} / {d}	作业已取消 · {d1} / {d2}
+
+# DFHack diagnostics.
+Could not assign the native job.	无法分配原版作业。
+Could not start the native job.	无法启动原版作业。
+Could not split the building material.	无法拆分建筑材料。
+Could not place the building.	无法放置建筑。
+Could not prepare the construction.	无法准备建造。
+Could not install the building material.	无法放入建筑材料。
+Could not use the workshop material.	无法使用工坊材料。
+Return the selected materials to this workshop or your inventory.	请把选定的材料放回这座工坊内，或带在身上。
+A building you completed here is no longer standing.	你在这里建成的建筑已经不在了。
+An unfinished building here is gone.	这里未完工的建筑不见了。
+Something else now occupies a place you built on.	你建造的位置现在被别的东西占用了。
+Your lost building could not be restored.	丢失的建筑无法恢复。
+The unfinished building is no longer available. Its material could not be returned.	未完工的建筑已经不在了，材料无法退回。
+The building was removed, but its material could not be recovered.	建筑已拆除，但材料没能收回。
+The building was removed, but its material is not where you can pick it up.	建筑已拆除，但材料不在可拾取的位置。
+The matching material is forbidden, in use, or not yours.	同类材料已被禁用、占用或不属于你。
+Choose a building site beside you.	请选择身旁相邻的施工位置。
+Wait for creatures to move clear before completing the building.	请等在场生物离开施工位置，再完成建筑。

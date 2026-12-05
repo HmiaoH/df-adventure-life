@@ -1,0 +1,31 @@
+# Workshop category selectors and material tooltip lines.
+Required materials	所需材料
+Rock	石材
+Wood	木材
+Bone	骨料
+Shell	贝壳
+Weapons	武器
+Armor	护甲
+Furniture	家具
+Siege equipment	攻城器械
+Trap components	陷阱部件
+Other objects	其他物品
+Make instrument piece	制作乐器部件
+Make instrument	制作乐器
+Logs	原木
+Fuel	燃料
+Stone	石块
+Rough gem	原石
+Clay	黏土
+Written-on quire	已写的书帖
+Book binding	书封
+Scroll rollers	卷轴轴杆
+{d} sheet	纸张 ×{d1}
+{d} collected thread	线 ×{d1}
+{d} wax glob	蜡团用量 {d1}
+{d} unused plant cloth	未用过的植物纤维布 ×{d1}
+{d} unused silk cloth	未用过的丝布 ×{d1}
+{d} unused yarn cloth	未用过的毛线布 ×{d1}
+Solid cooking ingredient	固体食材
+Cooking ingredient	食材
+Unrotten totemable body part	未腐烂的可制图腾部位

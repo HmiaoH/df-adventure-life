@@ -1,0 +1,104 @@
+# Native manuscript conversations and their journal cards
+May I return {s}?	我能归还《{s1}》吗？
+Here is the copy of {s}.	这是《{s1}》的抄本。
+May I borrow {s}?	我能借阅《{s1}》吗？
+Would you like a spare copy of {s}?	你想要一本《{s1}》的备用抄本吗？
+Can you tell me about {s}?	能和我说说《{s1}》的来历吗？
+That manuscript offer has changed.	这项手稿约定已变更。
+Come one step closer to exchange the manuscript.	再走近一步，就可以当面交接手稿。
+The manuscript could not be passed over.	手稿交接未成功。
+Take this copy to read or transcribe, and bring this same copy back to me.	把这份带去阅读或抄写，再把这一份亲自归还给我。
+This is no longer the manuscript I lent you.	这份已不是我借给你的那件手稿。
+Thank you for bringing back my copy.	谢谢你归还我的这份手稿。
+Please bring me a readable copy with the original author and work.	请带来一份可阅读的抄本，保留原作者和原作。
+I have the copy now. Thank you for keeping the original work intact.	我收到了这份抄本，多谢你保留了原作。
+This work was written by {p}.	这部作品出自{p1}之手。
+I recognize the work. Its author is unknown to me.	我认得这部作品，但不清楚它的作者。
+{p} wrote this work using {s}.	{p1}用「{s1}」创作了这部作品。
+I recognize the form {s} in this work.	我认得这部作品中的「{s1}」。
+I wrote that work. You may study the form of my original.	这部作品是我写的，你可以研习原作所采用的形式。
+Transcribed by {p}.	抄写者为{p1}。
+Reading experience from the game: +{d}	原版阅读经验 +{d1}
+{s}, written by {p}.	《{s1}》，作者为{p1}。
+Learned form: {s}	习得形式「{s1}」
+Form in the manuscript: {s}	手稿中的形式「{s1}」
+Form first devised by {p}.	此形式由{p1}最先创制。
+Form originated with {s}.	此形式源自{s1}。
+Read {s}	读过《{s1}》
+Returned {s}	已归还《{s1}》
+Borrowed {s}	借阅《{s1}》
+Unknown lender	出借者不详
+Returned to {p}.	已归还给{p1}。
+Return this same copy to {p}.	把这份手稿原件归还给{p1}。
+Delivered manuscript: {s}	已交付手稿《{s1}》
+Commissioned manuscript: {s}	手稿委托《{s1}》
+Unknown recipient	收件人不详
+Delivered to {p}.	已交给{p1}。
+Bring a readable copy to {p}.	把可阅读的抄本带给{p1}。
+Discussed {s}	谈过《{s1}》的来历
+Discussed with {p}.	与{p1}谈过这部作品。
+Would you like a copy of my work {s}?	你愿意收一份我的作品《{s1}》吗？
+Learned {s} by {p}.	习得{p1}创作的《{s1}》。
+Based on a lesson with {p}.	这部作品源于{p1}的课程。
+Learned scholar topic: {s}	习得学术主题{s1}
+Known scholar topic in this manuscript: {s}	手稿中的已知学术主题{s1}
+Scholar topic referenced: {s}	手稿提及的学术主题{s1}
+Historical account in this manuscript: {s}	手稿中的史事记述{s1}
+Would you like a copy of my lesson notebook {s}?	你想要一份我的工艺课笔记《{s1}》吗？
+Please bring me a readable copy of your lesson notebook.	请带给我一份可阅读的课程笔记抄本。
+This notebook records the craft work I reviewed.	这份笔记记下了我验收过的工艺作业。
+Craft teacher: {p}	工艺课老师：{p1}
+Craft skill recorded: {s}	笔记记载的技艺：{s1}
+Demonstration item #{d}	示范成品 #{d1}
+Demonstration engraving {d}/{d}	示范雕刻 {d1}/{d2}
+Reviewed practice item #{d}	已验收的练习成品 #{d1}
+Reviewed practice engraving {d}/{d}	已验收的练习雕刻 {d1}/{d2}
+May I borrow {s} for {d} days?	我能借阅《{s1}》{d1}天吗？
+You have recovered {s}. Can we close the loan?	你已经找回了《{s1}》。我们能结清借约了吗？
+I cannot find {s}.	我找不到《{s1}》了。
+May I keep {s} for {d} more days?	我能再借《{s1}》{d1}天吗？
+May I have {d} more days for {s}?	《{s1}》能宽限我{d1}天吗？
+May I replace {s} with my transcription?	我能用自己抄写的《{s1}》补上遗失的原件吗？
+May I make up for {s} with goods?	我能交付实物赔偿《{s1}》吗？
+Here is my replacement copy of {s}.	这是我用来补偿的《{s1}》抄本。
+I offer {s} (value {d}) to settle this loan.	我愿用{s1}（价值 {d1}）结清借约。
+We still need to settle the loan for {s}.	《{s1}》的借约还没有结清。
+{s} is due. Please bring it back within the grace period.	《{s1}》已到期。请在宽限期内归还。
+{s} is overdue. I need the original back or a replacement we agree on.	《{s1}》已逾期。请归还原件，或和我商量如何补偿。
+May I borrow another manuscript?	我能再借一份手稿吗？
+Bring the original back within {d} days. You have {d} days of grace after that.	请在{d1}天内归还原件，之后还有{d2}天宽限期。
+I can give you {d} more days.	我可以再给你{d1}天。
+We still have the loan. Let us agree on a replacement or compensation.	借约还在，我们来商量补抄或赔偿。
+Bring me your own readable transcription containing the whole original manuscript.	请带来你亲手抄写、内容完整且可读的副本。
+I will accept one possession worth at least {d} as compensation.	我接受一件至少值{d1}的物品作为赔偿。
+The settlement item could not be passed over.	用于结清借约的物品交接未成功。
+Your transcription replaces the lost manuscript. Our loan is settled.	我收下你的抄本，它会替代遗失的手稿。这笔借约已结清。
+I accept the compensation. Our loan is settled.	我收下赔偿，这笔借约结清了。
+{s} is still on loan from me. Please settle that loan first.	《{s1}》仍借给你。请先结清那笔借约。
+Ask me again in year {d}, day {d}.	到第{d1}年第{d2}日再来问我。
+No return date agreed	尚未约定归还日期
+On loan	借阅中
+Return grace period	归还宽限期
+Overdue	已逾期
+Loan returned	借约已归还
+Replaced with a transcription	已补交抄本
+Settled with compensation	已交付赔偿
+Settled loan for {s}	已结清《{s1}》的借约
+Replacement copy #{d} delivered to {p}.	已将补抄本 #{d1} 交给{p1}。
+Compensation delivered to {p}: {s} (value {d}).	交给{p1}的赔偿是{s1}（价值 {d1}）。
+Return by year {d}, day {d}.	请于第{d1}年第{d2}日之前归还。
+Grace period ends in year {d}, day {d}.	宽限期至第{d1}年第{d2}日结束。
+The lender already granted one extension.	出借人已同意过一次续期。
+The original agreement has no deadline. Discuss a date with the lender if needed.	原借约未约定期限，可与出借人商定日期。
+Loss reported	已报告遗失
+Bring a transcription of the entire original manuscript.	带来一份抄录了完整原稿的副本。
+Bring one possession worth at least {d}.	带来一件至少值{d1}的自有物品。
+Discuss a replacement or compensation with the lender.	与出借人商量补抄或赔偿。
+New loans can be discussed in year {d}, day {d}.	第{d1}年第{d2}日可再次协商借阅。
+Would you accept {s} at its current value of {d}?	你愿接受{s1}按当前价值{d1}作为赔付吗？
+Show me a possession you can spare and we can agree on what it is worth.	拿一件你能割舍的物品给我看，我们可以议定它的价值。
+I agree to accept {s} at its value of {d}. Hand it over when you are ready.	我同意接受{s1}，价值按{d1}算。你准备好了就交给我。
+Negotiated compensation for {p}: {s} (agreed value {d}).	交给{p1}的协商赔付是{s1}（议定价值 {d1}）。
+Settled with negotiated compensation	已协商赔付
+Agreed compensation: {s} (value {d}).	已议定以{s1}（价值 {d1}）赔付。
+Offer a specific possession and agree its value with the lender.	选一件具体的自有物品，与出借人议定价值。

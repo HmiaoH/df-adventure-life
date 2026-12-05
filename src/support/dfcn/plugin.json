@@ -1,0 +1,9 @@
+{
+  "id": "dfcn",
+  "suite_api": 1,
+  "requires": [
+    "core"
+  ],
+  "entry": "dfcn_adapter",
+  "priority": 95
+}

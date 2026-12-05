@@ -1,0 +1,128 @@
+# Placeable furniture and current construction requirements.
+Build still	建造蒸馏坊
+Build farmer's workshop	建造农夫工坊
+Build screw press	建造螺旋压榨机
+Place nest box	安放巢箱
+Place quern	安放手磨
+One finished quern.	需要一台做好的手磨。
+Bring a finished quern.	请带来一台做好的手磨。
+Nest box	巢箱
+One finished nest box.	需要一只做好的巢箱。
+Bring a finished nest box.	请带来一只做好的巢箱。
+Screw press	螺旋压榨机
+Two mechanisms. Choose a clear tile.	需要两个机械部件。请选择一格空地。
+Bring two different mechanisms.	请带来两个机械部件。
+Choose the first mechanism.	选择第一个机械部件。
+Choose the second mechanism.	选择第二个机械部件。
+This workshop is unavailable in this world.	此世界未启用这座工坊所需的建筑定义。
+Place table	安放桌子
+Place chair	安放椅子
+Place throne	安放宝座
+Place door	安放门
+Place storage box	安放储物箱
+One log, stone boulder, or block. Select the center of a clear 3x3 area.	需要一段原木、一块岩石或一个方块。请选择一片空置的三乘三区域的中心。
+One bed.	需要一张床。
+One table.	需要一张桌子。
+One wooden chair.	需要一把木椅。
+One throne.	需要一个宝座。
+One door. Choose a floor tile beside a wall.	需要一扇门。请选择与墙相邻的地面。
+One empty chest, coffer, or box.	需要一个空的储物箱、石箱或盒子。
+Bring a table.	请带来一张桌子。
+Bring a wooden chair.	请带来一把木椅。
+Bring a throne.	请带来一个宝座。
+Bring a door.	请带来一扇门。
+Bring an empty chest, coffer, or box.	请带来一个空的储物箱、石箱或盒子。
+Carry a building material or furniture, or place it at your feet.	请把建筑材料或成品家具带在身上，或放在脚下。
+Carry the selected building material or place it at your feet.	请带上原先选定的建筑材料，或把它放在脚下。
+Choose a building site on your current level.	请选择与你处于同一层的工地。
+Stand outside the building footprint.	请站到建筑占地范围以外。
+A door needs a wall beside it.	门至少要与一格墙相邻。
+Clear other loose items from the building footprint.	请清理建筑占地内的其他散落物品。
+Walk beside the marked building site with your selected material.	请带上所选材料，走到已选工地边上。
+Bring the original material in your inventory or place it on the ground within reach.	请把原先选用的材料带在身上，或放到身边一格内。
+Could not clear the rest of the material stack.	无法移开剩余的成堆材料。
+Place cabinet	安放柜子
+Place coffin	安放棺材
+Place statue	安放雕像
+Place slab	安放石碑
+Place weapon rack	安放武器架
+Place armor stand	安放盔甲架
+One empty cabinet.	需要一个空柜子。
+One empty coffin.	需要一个空棺材。
+One finished statue.	需要一座成品雕像。
+One slab.	需要一块石碑。
+One weapon rack.	需要一个武器架。
+One armor stand.	需要一个盔甲架。
+Bring an empty cabinet.	请带来一个空柜子。
+Bring an empty coffin.	请带来一个空棺材。
+Bring a finished statue.	请带来一座成品雕像。
+Bring a slab.	请带来一块石碑。
+Bring a weapon rack.	请带来一个武器架。
+Bring an armor stand.	请带来一个盔甲架。
+
+# Adventure construction categories and unavailable buildings
+Choose a category or building.	选择建筑分类或建筑。
+This building is unavailable in Adventure Mode.	冒险模式无法建造这座建筑。
+Workshops	工坊
+Doors and Hatches	门和舱盖
+Constructions	墙与地面
+Machines and Fluids	机械与流体
+Cages and Restraints	笼子和拴绳
+Traps	陷阱
+Military	军事
+Trade Depot	贸易站
+Furnaces	炉窑
+Clothing and Leather	布料与皮革
+Farming	农业
+Clothier's Shop	制衣工坊
+Tanner's Shop	制革坊
+Kennel	兽栏
+Ramp	坡道
+Stairs	楼梯
+Bridge	桥
+Paved Road	铺面道路
+Dirt Road	土路
+Fortification	墙垛
+Gem Window	宝石窗
+Support	支柱
+Track	轨道
+Track Stop	轨道止挡
+Lever	拉杆
+Well	水井
+Screw Pump	螺旋泵
+Water Wheel	水车
+Windmill	风车
+Gear Assembly	齿轮组件
+Horizontal Axle	水平传动轴
+Vertical Axle	垂直传动轴
+Rollers	滚轮
+Pressure Plate	压力板
+Stone-Fall Trap	落石陷阱
+Weapon Trap	武器陷阱
+Cage Trap	笼式陷阱
+Upright Weapon	竖置武器
+Archery Target	箭靶
+Ballista	弩炮
+Catapult	投石机
+Bolt Thrower	投矛器
+Doors/hatches	门和舱盖
+Machines/fluids	机械与流体
+Cages/restraints	笼子和拴绳
+Trade depot	贸易站
+Chest	箱子
+Burial	棺材
+Display	展示家具
+Offering place	祭台
+Vermin Catcher's Shop	害虫捕坊
+Butcher	屠宰场
+Tanner	制革坊
+Farmer	农夫工坊
+Carpenter	木工坊
+Stoneworker	石作坊
+Mechanic	机械坊
+Jeweler	珠宝工坊
+Craftsdwarf	手工艺工坊
+Clothing/leather	布料与皮革
+Bowyer	制弓工坊
+Metalsmith	金属锻造工坊
+Siege	攻城器械工坊

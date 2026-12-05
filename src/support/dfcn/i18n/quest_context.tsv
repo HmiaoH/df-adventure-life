@@ -1,0 +1,112 @@
+Find seeds for planting	寻找可播种的种子
+Bring me a seed I can sow.	请给我带一颗能播种的种子。
+Bring a plant specimen	采集植物样本
+Bring me a harvested plant to examine.	我想研究植物，请带一株采下来的给我。
+Supply a carpenter	为木匠备料
+I need one log for my workshop.	我的工坊需要一段原木。
+Supply a woodcrafter	为木工艺师备料
+I need one log for carving.	我做木雕需要一段原木。
+Supply a stoneworker	为石匠备料
+Bring me one piece of workable stone.	请带一块可以加工的石头给我。
+Bring an engraving slab	寻找刻字石板
+Bring me a slab for an inscription.	请替我找块石板，我要在上面刻字。
+Find a kitchen ingredient	为厨房寻找食材
+Bring me a prepared fish for the kitchen.	厨房需要一条处理好的鱼。
+Outfit a fisher	为渔夫准备器具
+Bring me an empty bucket.	请给我带一只空桶。
+Supply a weaver	为织工备料
+Bring me a stack of thread for weaving.	请找些织布用的线来。
+Supply a clothier	为裁缝备料
+Bring me a bolt of cloth.	请给我带一匹布。
+Supply a leatherworker	为皮匠备料
+Bring me a tanned hide.	请给我带一张鞣好的皮。
+Supply a metalsmith	为铁匠备料
+Bring me a metal bar for forging.	我打铁需要一根金属锭。
+Scout {s}	侦察{s1}
+Shall I scout {s} for you?	要我替你去侦察{s1}吗？
+Visit {s} and tell me what you found.	请去一趟{s1}，回来告诉我那里的情况。
+I have heard of this settlement and want fresh news of it.	我听说过这个聚落，想知道那里的近况。
+I would like a firsthand account to compare with what I have read.	我想听听亲眼所见的人怎么说，好和书上的记载比较。
+I like to learn what lies beyond our settlement.	我对聚落外面的世界很好奇。
+I need a recent account from someone who has been there.	我想从刚去过的人那里打听近况。
+Patrol the approaches to {s}	巡查通往{s1}的道路
+Visit the approaches to {s} and report back so we can plan the journey.	请到{s1}一带探探路，回来告诉我们该怎么走。
+There is an active struggle over control of this settlement.	如今还有人在争夺这个聚落。
+This settlement was attacked in year {d}.	这个聚落在第{d1}年遭到袭击。
+This settlement was destroyed in year {d}.	这个聚落在第{d1}年遭到毁坏。
+This settlement was plundered in year {d}.	这个聚落在第{d1}年遭到劫掠。
+This settlement was in revolt in year {d}.	这个聚落在第{d1}年发生过叛乱。
+Our civilization is at war.	我们的文明正处于战争之中。
+A recent witness report reached me. I want the road checked.	我最近收到一份目击报告，想请人查探路况。
+Carry word to {s}	向{s1}传话
+Tell a resident of {s} that we are asking for news. Bring me their answer.	向{s1}的居民转达一声：我们想知道他们的近况。请把答复带回来。
+My duties call for regular contact with our neighbors.	我的职务需要和邻近聚落保持联系。
+We need to keep in touch with our neighbors during the war.	战时更需要与邻近聚落保持联系。
+I want to keep the route between our settlements open.	我盼着两个聚落之间能保持往来。
+Find {s}	寻找{s1}
+Find {s} and make sure they are alive. Then return to me.	请找到{s1}，亲眼确认对方平安，再回来告诉我。
+We have a personal connection, and I want news of them.	我们有些交情，我想听听对方的消息。
+I can put this to use in my trade.	我干这行正好用得上。
+Bring a prepared meal	带回一份做好的饭菜
+Bring me one prepared meal for our table.	请给我们带一份做好的饭菜。
+I remember what it was like to go hungry.	我还记得挨饿的滋味。
+I want to give someone here a proper meal.	我想让这里的人吃上一顿好饭。
+Bring a drink	带回一份饮品
+Please bring one serving of a drink.	请给我带一份饮品。
+I remember going thirsty.	我记得口渴难耐的滋味。
+Find a keepsake	寻找一件纪念物
+Bring me a crafted figurine.	请给我带一件雕好的小像。
+I want something to remember someone we lost.	我想留件东西，纪念逝去的人。
+I remember a work of art that left an impression on me.	我还记得曾让我动容的一件作品。
+I take pleasure in a carefully made figure.	我喜欢精心制作的小像。
+Deliver a message from {s}	转达{s1}的口信
+I bring a message from {s}. They ask for news of this place.	我带来了{s1}的口信，对方向你们打听这里的近况。
+Hunt {s}	追捕{s1}
+Will you pursue {s}?	你愿意去追捕{s1}吗？
+We have identified a living enemy at {s}.	我们确认了一名仍在{s1}活动的敌人。
+The resident has changed.	交谈的居民已经改变。
+Return to a local site.	请回到聚落。
+This request is no longer available.	这项委托已经无法接取。
+Return to the resident who issued the request.	请回到发布委托的居民身边。
+Select a suitable item to hand over.	请选择一件符合要求的物品交付。
+Patrol the site	巡查据点
+Deliver supplies	交付物资
+Find the person	寻人
+Carry the message	传信
+Completed	已完成
+The missing person has died	要找的人已故
+Visit {s} and report back.	前往{s1}并带回消息。
+Return to {s} with your news.	回到{s1}身边带去消息。
+Return to {s} for the bounty.	回到{s1}身边领赏。
+Find {s} near {s}.	寻找{s1}，最后线索在{s2}一带。
+Start looking near: {s}	从这里开始打听：{s1}
+Issued by	委托人
+Report to the resident - {s}	返回领赏：{s1}
+Scouting reward collected - {s}	侦察已交付：{s1}
+Claim the bounty - {s}	返回领取悬赏：{s1}
+Target killed by someone else - {s}	目标已被他人击败：{s1}
+Completed - {s}	已完成：{s1}
+The missing person has died - {s}	要找的人已故：{s1}
+Bring me one log for carpentry.	请给我带一段原木，我做木工要用。
+Please bring me one prepared meal.	请给我带一份做好的饭菜。
+I am hungry right now.	我现在饿了。
+I am thirsty right now.	我现在渴了。
+Find {s} and tell me how they are doing.	请去找找{s1}，回来告诉我对方近况。
+They are close to me. I would like news of them.	对方是我亲近的人，我想知道情况。
+Check conditions at {s}	查看{s1}的近况
+That settlement was attacked in year {d}.	那个聚落在第{d1}年遭到袭击。
+That settlement was plundered in year {d}.	那个聚落在第{d1}年遭到劫掠。
+You will receive my {s} in exchange.	事成之后，我会给你我的{s1}作为交换。
+I am asking a favor. There is no payment.	这是请你帮个忙，没有报酬。
+The terms have changed. Ask about the request again.	约定的条件变了，请再问问这件事。
+Choose the agreed reward.	请选择约定好的报酬。
+Bring workshop supplies for {s}	为「{s1}」补充工坊材料
+Please bring {d} x {s}.	请带{s1} × {d1}来。
+This is for the workshop task "{s}".	这是给工坊的「{s1}」作业准备的。
+I can bring {d} x {i}.	我可以交付{i1} × {d1}。
+I have put those supplies away. The workshop still needs {d}.	这些材料我收下了，工坊还缺 {d1} 件。
+The workshop has been restocked. Keep your materials.	工坊已经补足材料了，你的材料自己留着吧。
+I cannot confirm what the workshop needs right now.	眼下还确认不了工坊缺什么材料。
+fresh raw hide	新鲜生皮
+leather	熟皮
+Workshop restocked	工坊材料已补足

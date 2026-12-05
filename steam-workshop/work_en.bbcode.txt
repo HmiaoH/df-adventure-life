@@ -1,0 +1,45 @@
+[h1]Adventure Life - Work & Build[/h1]
+[b]Live, build, craft, farm, and haul across the world in Adventure Mode.[/b]
+
+[url=https://github.com/HmiaoH/df-adventure-life/blob/main/README_EN.md]English Manual on GitHub[/url] | [url=https://github.com/HmiaoH/df-adventure-life]简体中文说明（GitHub）[/url]
+
+[h2]Getting Started[/h2]
+[list]
+[*] [b]Requires DFHack[/b] (free on Steam): https://store.steampowered.com/app/2346660/DFHack_Dwarf_Fortress_Modding_Engine/
+[*] [b]Works on existing saves:[/b] Loads via [code]scripts_modinstalled[/code]. No new world required.
+[*] [b]Standalone & modular:[/b] Bundles only the shared core modules it needs. No separate core mod required. Works alone or alongside any other Adventure Life mod.
+[*] [b]Tested on:[/b] Dwarf Fortress 53.17 and DFHack 53.17-r1.
+[*] [b]Verify in-game:[/b] Load an Adventure save and run [code]resident-contracts status[/code] in the DFHack console to confirm [code]work[/code] is active.
+[/list]
+
+[h2]What It Adds[/h2]
+
+[b]Construction & Furniture[/b]
+Press [code]b[/code] to open the native-style build catalog for walls, floors, stairs, workshops, and farm plots using carried or underfoot materials and a wielded blunt tool. Right-click a tile on your level to install or remove hauled furniture.
+
+[b]Workshops, Paper & Bookbinding[/b]
+Stand inside any finished workshop or furnace and press [code]x[/code] (or right-click its footprint and choose [b]Craft at this workshop[/b]). Select actual physical inputs slot by slot, wield required hand tools, and craft items, paper, scrolls, quires, and bound books while preserving written content references.
+
+[b]Companion Workshop Assignments[/b]
+Prepare a workshop task, leave it available, and ask a companion in native [code]k[/code] conversation to take over. Companions accept, defer, or refuse based on skill, relationships, reachability, and current tasks.
+
+[b]Fishing, Felling, Digging & Engraving[/b]
+Stand by visible unfrozen water and press [code]x[/code] -> [b]Go fishing[/b] to run a native Fish job with no rod or workshop required. Right-click nearby trees, diggable stone, or smooth surfaces with an axe, pick, or sharp knife to fell, dig, smooth, or engrave using the native image selector.
+
+[b]Farming, Beekeeping & Husbandry[/b]
+Prepare rectangular farm plots with [code]b[/code], sow and fertilize with real inputs, and harvest mature crops with native [code]g[/code]. Manage live bee colonies in hives, set cage traps, milk livestock with an empty bucket, shear with a sharp tool, and lead tame animals by hand.
+
+[b]Handcarts, Minecarts & Pack Animals[/b]
+Right-click actual wheelbarrows, carts, or draft animals to pull, hitch, or inspect cargo—retaining the exact vehicle and goods across steps, ramps, and fast travel. Use [code]k[/code] -> [b]Trade[/b] with your own pack animal (within 9 tiles on the same level) to batch-load or unload stacks without payment, or use [code]Alt+P[/code] to unload directly to the ground at your feet.
+
+[h2]Adventure Life Modular Suite[/h2]
+[list]
+[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849167042][b]Adventure Life - Work & Build[/b][/url] (this mod)
+[*] [b]Adventure Life - Trade & Orders[/b] — Adventure world economy, freight contracts, artisan orders, markets, and optional Living Realms bridge.
+[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849167173][b]Adventure Life - Book & Art[/b][/url] — Poetry, music, dance composition, performances, manuscript writing, copying, and Markdown export.
+[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849167382][b]Adventure Life - Simplified Chinese (DFCN)[/b][/url] — Standalone Chinese localization (requires DFCN).
+[/list]
+
+[h2]Source Code & Feedback[/h2]
+Full documentation, source code, and manual download packages: https://github.com/HmiaoH/df-adventure-life
+If you find a bug, please share what happened together with your DFHack console output in Discussions or GitHub Issues.

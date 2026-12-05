@@ -1,0 +1,7 @@
+[ID:dfcn_resident_contracts_zh_hans]
+[NUMERIC_VERSION:19]
+[DISPLAYED_VERSION:19.0]
+[EARLIEST_COMPATIBLE_NUMERIC_VERSION:1]
+[EARLIEST_COMPATIBLE_DISPLAYED_VERSION:1.0]
+[NAME:Resident Contracts - Chinese translation]
+[DESCRIPTION:Chinese translations for the Resident Contracts DFHack script, loaded by DFCN.]

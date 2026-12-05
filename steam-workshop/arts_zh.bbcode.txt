@@ -1,0 +1,41 @@
+[h1]冒险模式的生活：艺术创作 / Adventure Life - Book & Art[/h1]
+[b]在冒险模式作诗、作曲、编舞、演艺预览、撰写分章书稿与旅行日志，抄录传世并导出 Markdown。[/b]
+
+[url=https://github.com/HmiaoH/df-adventure-life]GitHub 中文主页与完整手册[/url] | [url=https://github.com/HmiaoH/df-adventure-life/blob/main/README_EN.md]English Documentation[/url]
+
+[h2]上手与前置[/h2]
+[list]
+[*] [b]需要 DFHack[/b]（Steam 免费安装）：https://store.steampowered.com/app/2346660/DFHack_Dwarf_Fortress_Modding_Engine/
+[*] [b]支持已有旧档：[/b]无需重开新世界，使用现有艺术形式、书帖、卷轴和书籍即可直接体验。
+[*] [b]独立模块化：[/b]已内置所需最小核心前置，无需额外订阅核心包，可单独使用或与同系列任意模组自由组合。
+[*] [b]简体中文界面：[/b]需另行订阅 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849167382][b]Adventure Life 简体中文汉化 (DFCN)[/b][/url] 与 DFCN 汉化框架。
+[*] [b]适配版本：[/b]Dwarf Fortress 53.17 与 DFHack 53.17-r1。加载冒险存档后在 DFHack 控制台输入 [code]resident-contracts status[/code]，确认列出 [code]arts[/code] 即可。
+[/list]
+
+[h2]核心玩法[/h2]
+
+[b]演出预览与乐器配方查询[/b]
+按 [code]P[/code] 打开原生演出，查看已掌握曲式或作品的场地条件、伴奏、声部及所需便携或固定乐器；点击预览中的乐器名称即可展开当前世界的总装工坊、部件与用料。
+
+[b]作诗、作曲与编舞[/b]
+在 [code]P[/code] →「创作」中选择简易、精细、改编或原版快速流程。精细双栏编辑器可编排相容的节奏型、速度、诗节或舞段，并通过原生图像选择器确定题材。
+
+[b]端详雕刻取材[/b]
+右键相邻石面选择「端详这幅雕刻」，将真实图样收入见闻，供日后作诗、作曲或写书时复用。
+
+[b]书稿、旅行日志与分版本续写[/b]
+按 [code]i[/code] 选中实际书帖或卷轴 →「…」，进入简易/精细写作或直接撰写私密「旅行日志」。书帖支持分章与未装订续写（旧章只读，早期抄本继续指向原版本），双栏编辑支持 [code]Tab[/code] 切栏与 [code]Ctrl+S[/code] 存稿。
+
+[b]抄写、阅读、UTF-8 导入与 Markdown 导出[/b]
+在真实书帖与卷轴之间抄写并保留原作者与版本；已读或本人作品可从「…」或 [code]Ctrl+R[/code] 阅读正文。支持从游戏目录 [code]dfhack-config/resident-contracts-manuscript.txt[/code] 载入最多 64 KiB UTF-8 文本，并在世界内通过 [code]resident-contracts export-book "书名"[/code] 或 [code]--edition ID[/code] 导出 Markdown。
+
+[h2]Adventure Life 系列模组[/h2]
+[list]
+[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849167173][b]Adventure Life - Book & Art（艺术创作）[/b][/url]（本模组）
+[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849167042][b]Adventure Life - Work & Build（工作与建造）[/b][/url] — 合装后可亲手造纸、制作书帖卷轴并装订成书。
+[*] [b]Adventure Life - Trade & Orders（贸易与订单）[/b] — 冒险模式世界经济、商队承运与工匠订货。
+[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849167382][b]Adventure Life 简体中文汉化 (DFCN)[/b][/url] — 独立简体中文汉化插件，自动识别已安装模组。
+[/list]
+
+[h2]源码与反馈[/h2]
+完整手册、源码及离线包下载：https://github.com/HmiaoH/df-adventure-life

@@ -1,0 +1,148 @@
+Adventure work	冒险作业
+Felling	伐木
+Build	建造
+Workshop	工坊
+Dig	挖掘
+Go fishing	钓鱼
+Point toward the water, then click or press Enter to fish.	用光标指向水面，点击或按 Enter 开始钓鱼。
+Cast here	在此钓鱼
+Click the water or press Enter to begin fishing.	点击水面或按 Enter 开始钓鱼。
+Choose an adjacent stretch of open water.	选身边一处未结冰的水面。
+Return to the water to keep fishing.	回到水边再继续钓鱼。
+You watch the water.	你望着水面，等鱼上钩。
+You caught a fish.	你钓上来一条鱼。
+You came away without a catch.	你没有钓到鱼。
+You stopped fishing.	你收手不钓了。
+Gather	采集
+Choose the base of an adjacent tree. Equip a cutting axe.	先装备能砍树的斧头，然后选身边的树干根部。
+Choose a worksite, then select a building and check its materials.	选工地，再选要建的建筑，并查看所需材料。
+Choose a nearby workshop to see its jobs and required materials.	选身边的工坊，查看能做的作业及所需材料。
+Choose an adjacent wall. Equip a mining pick.	先装备镐，再选身边的岩壁。
+Choose a nearby plant to gather.	选身边可采集的植物。
+Browse nearby work	浏览身边的作业
+Click a map tile or browse the nearby worksites.	点击地图方格，或浏览身边的工位。
+Choose map tile	在地图选点
+Select a job to inspect its requirements.	选择一项作业，查看工具、材料和开工条件。
+No work is available on this tile.	此格没有可进行的作业。
+Time advances in short, evenly spaced waits while you work.	工作时会按固定节奏短暂等待。可随时暂停。
+Start work	开始作业
+Pause work	暂停作业
+Resume work	继续作业
+Work finished	作业完成
+Work cancelled	作业已取消
+Work cancelled.	作业已取消。
+Work interrupted	作业中断
+Worksite marked.	已标记工地。
+Started work: {s}.	开始工作：{s1}。
+Cancelled: {s}.	已取消：{s1}。
+Finished: {s}.	已完成：{s1}。
+Construction stage: {d} / {d}.	施工阶段：{d1} / {d2}。
+Working	工作中
+Cancel job	取消作业
+Return to the worksite to cancel this job.	请回到工地取消这项作业。
+Cancel this job?	要取消这项作业吗？
+The worksite is unavailable.	该工位当前不可用。
+Inspect	查看详情
+At your feet	脚下
+Movement, another menu or nearby danger pauses timed work.	移动、打开其他菜单或遇到危险，会暂停自动作业。
+Choose material	选择用料
+Material: {s}	用料：{s1}
+Select the material to use for this job.	请选择本次作业实际使用的材料。
+You need a working hand.	需要一只能工作的手。
+The selected material is no longer available.	选定的材料已不可用，请重新选料。
+Construction	建造
+Choose a building. Use materials you carry or items at your feet.	选要建造的东西。可用材料来自随身物品或脚下这一格。
+Next page	下一页
+Previous page	上一页
+Wall	墙
+Floor	地板
+Bed	床
+Table	桌子
+Chair	椅子
+Throne	宝座
+Door	门
+Storage box	箱柜
+Carpentry	木工坊
+Stonework	石作坊
+Crafts	工艺坊
+Mechanics	机械工坊
+Leatherworks	皮革工坊
+Jewelcraft	珠宝工坊
+Carried	随身
+Move the cursor with the mouse or direction keys. Click or press Enter to place.	用鼠标或方向键移动光标，点击或按 Enter 选址。
+Select this site	选定工地
+Clear footprint. Select this site to choose materials.	此处可建。确认工地后可以选料。
+Walk beside this worksite with the chosen material before starting.	可在此放置工地。带所选材料走到工地旁即可开工。
+Choose the material to mark this worksite.	选一种材料，标出这处工地。
+Choose the material to start construction.	选择实际使用的材料后开始建造。
+{s} ({d}x{d})	{s1}（{d1}×{d2}）
+{s} (Carried)	{s1}（随身）
+Leather	皮革
+Cabinet	柜子
+Coffin	棺材
+Statue	雕像
+Slab	石碑
+Weapon rack	武器架
+Armor stand	盔甲架
+Worksite marked	已标工地
+Worksite direction: {s}	工地方向：{s1}
+Progress: {d} / {d}	进度：{d1} / {d2}
+Choose a job, then point to its worksite on the map.	选一项作业，再用地图光标指定工作地点。
+Click the target or press Enter to continue.	点击目标或按 Enter 确认，然后选用料或工具。
+Choose the equipped tool to begin the job.	请选择本次作业要用的已装备工具。
+Choose the material to begin the job.	请选择本次作业要用的材料。
+Choose tool	选用工具
+Equipped	已装备
+{s} (Equipped)	{s1}（已装备）
+Return to the map to continue, stop or finish the action.	返回地图，可继续一步、暂停或等待作业完成。
+Choose a working tile of the workshop for this job.	请选择这项作业对应的工坊地块。
+Continue action	继续行动
+Stop action	停止行动
+Finish action	完成行动
+Continue working	继续工作
+Cancel work	取消工作
+Finish work	完成工作
+Your work is done.	活儿干完了。
+Your work is nearly done.	手上的活儿快做完了。
+You carry on with your work.	你接着干手上的活儿。
+The earth is nearly ready for seed.	这片地快能下种了。
+You turn over the earth for the field.	你又翻了一阵土，把土块打散。
+The field is ready for seed.	田地平整好了，可以下种了。
+The {s} is nearly done.	{s1}就快造好了。
+You work on the {s}.	你接着修建{s1}。
+The {s} creaks. It will fall soon.	{s1}吱呀作响，眼看就要倒了。
+Your axe bites deeper into the {s}.	你的斧子又往{s1}的树干深处啃进了一截。
+The ground is about to give way.	镐尖下的地层眼看就要松开了。
+Your pick breaks more of the ground.	你又从镐尖下凿开了一些地层。
+You left the {s} unfinished.	你撂下了尚未完工的{s1}。
+You lowered your axe and left the {s} standing.	你放下斧头，留{s1}立在原处。
+You put down your pick and left the excavation unfinished.	你放下矿镐，把未开凿完的地方留在了身后。
+You set aside your work.	你搁下了手里的活儿。
+You finished making {s}.	你做好了{s1}。
+You smoothed the {s}.	你磨平了{s1}。
+You finished engraving the {s}.	你在{s1}上刻完了最后一道花纹。
+You put the {s} in place.	你把{s1}放到了位。
+You built the {s} out of {s}.	你用{s2}造好了{s1}。
+You built the {s}.	你造好了{s1}。
+Your pick broke through. You uncovered {s}.	你挥镐凿通了地层，挖出了{s1}。
+Your pick broke through. The excavation is done.	你挥镐凿通了地层，挖完了。
+You felled the {s}. Its timber lies beside you.	你砍倒了{s1}，原木落在你身旁。
+You felled the {s}.	你砍倒了{s1}。
+You cannot finish felling this tree from here. Try from another side.	从这边砍不倒这棵树。换一边再试试。
+Finishing action...	正在完成行动…
+Choose the tool to mark this worksite.	选择要用的工具，标出这处工地。
+Mark the worksite, then approach with the selected tool.	可先标记目标，再带选定的工具走近开工。
+Finishing up...	正在完成行动……
+You chop into the tree with your axe.	你挥斧砍进了树干。
+One more swing should fell the tree.	再砍一斧，这棵树就要倒了。
+Stand next to the trunk to chop it.	请站到树干旁挥斧。
+You felled the tree.	你砍倒了这棵树。
+Walk to the marked farm plot.	请走到标记的田地旁。
+Prepare one tile of soil for planting.	整理一格土地用于播种。
+The unfinished building is no longer available.	这处在建工地已经不存在了。
+The construction material is no longer in place.	工地上的建材已不在原处。
+Pick strikes at ({d}, {d}, {d}): {d} / {d}.	（{d1}, {d2}, {d3}）的挥镐进度：{d4} / {d5}。
+Finished: {s} at ({d}, {d}, {d}).	已在（{d1}, {d2}, {d3}）完成{s1}。
+Finished: {s} at ({d}, {d}, {d}). Uncovered {d} item(s).	已在（{d1}, {d2}, {d3}）完成{s1}，挖出了 {d4} 件物品。
+Felled a {s} at ({d}, {d}, {d}). Recovered {d} log(s).	在（{d1}, {d2}, {d3}）砍倒了一棵{s1}，得到了 {d4} 根原木。
+Chopped a {s} at ({d}, {d}, {d}). About {d} swing(s) remain.	在（{d1}, {d2}, {d3}）砍了一斧{s1}，大约还需砍 {d4} 斧。

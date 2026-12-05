@@ -1,0 +1,37 @@
+Material needed: {s}	选择材料：{s1}
+Tool to keep: {s}	选择工具（完工后保留）：{s1}
+Material needed ({d}): {s}	选择材料：{s1} × {d1}
+{i} (At the workshop)	{i1}（工坊内）
+Who should do this job?	由谁来做这项作业？
+Do it myself	我自己做
+The workshop materials are selected.	已选好这项工坊作业的用料。
+Leave this job ready for a companion	保留作业，等待同伴接手
+Workshop job prepared. Ask a companion to take it in conversation.	工坊作业已准备好。可以与同伴交谈，请其接手。
+Cancel prepared workshop job	取消待接手的工坊作业
+The prepared workshop job was cancelled.	已取消待接手的工坊作业。
+The prepared workshop job is gone.	待接手的工坊作业已不存在。
+This workshop job is no longer available.	这项工坊作业已不可用。
+No workshop workers.	当前没有工坊作业人员。
+Waiting for a companion	等待同伴接手
+Preparing to start	准备开工
+Waiting to work	等待开工
+Assign to {p}	分派给 {p1}
+Workshop job assigned to {p}.	工坊作业已分派给 {p1}。
+Assigned to {p}. Missing workshop tool: {s}.	已分派给 {p1}，缺少工具：{s1}。
+Finish or cancel the current companion job first.	请先完成或取消已分派的队员作业。
+That companion is unavailable.	这名队员目前无法接受分派。
+Manage companion workshop job	查看队员工坊作业
+Cancel companion workshop job	取消队员工坊作业
+The companion workshop job was cancelled.	已取消队员工坊作业。
+Bring the companion to the workshop.	请让队员进入工坊。
+The companion workshop is out of reach.	队员无法到达工坊工位。
+The companion workshop is gone. The job was cancelled.	工坊已不存在，队员作业已取消。
+Edged item	利器
+The companion cannot work in their current condition.	队员当前的身体状况无法工作。
+The companion is doing another job.	队员正在做其他作业。
+{p} finished the workshop job.	{p1} 完成了工坊作业。
+Choose a decoration style	选择装饰样式
+Choose an image for this job	为这项作业选择图像
+Use the default decoration style	使用默认装饰样式
+Let the worker choose the image	由工人决定图像
+No usable image is available for that subject.	这个题材目前没有可用图像。

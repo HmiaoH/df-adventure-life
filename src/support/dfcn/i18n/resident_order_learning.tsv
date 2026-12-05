@@ -1,0 +1,103 @@
+I agree. I will collect it later.	我同意，过段时间再来取。
+I agree. I will wait here.	我同意，就在这里等。
+I can start while you wait.	我现在就能开工，你可以在这里等。
+I will wait here while you work.	我在这里等你做完。
+I will keep the order for you to collect later.	我会保留这笔订单，你可以稍后来取。
+Making one batch takes about {d} days.	制作一批大约需要 {d1} 日。
+Making one batch takes about {d} hours.	制作一批大约需要 {d1} 小时。
+Making one batch takes about {d} minutes.	制作一批大约需要 {d1} 分钟。
+Making one batch takes a moment.	制作一批只需片刻。
+Gathering the first batch takes about {d} days.	先备齐第一批大约需要 {d1} 日。
+Gathering the first batch takes about {d} hours.	先备齐第一批大约需要 {d1} 小时。
+Gathering the first batch takes about {d} minutes.	先备齐第一批大约需要 {d1} 分钟。
+Gathering the first batch takes a moment.	先备齐第一批只需片刻。
+This material source is unavailable.	现在无法用这种方式备料。
+The artisan needs an edged tool for this work.	做这件活需要工匠有一件利器。
+The artisan needs a suitable tool for this work.	做这件活需要工匠有合适的工具。
+The artisan needs fuel for this work.	工匠需要燃料才能做这件活。
+This smithy needs a working forge with an installed anvil.	这间铁作坊需要一座已经装好铁砧、可用的锻炉。
+This smithy needs magma beneath the forge.	这间铁作坊需要锻炉下方有合适的岩浆。
+I am not authorized to use this smithy.	我没有权限在这间铁作坊做活。
+This smithy works in a different trade.	这间铁作坊做的是别的工种。
+The smith needs a working hammer.	铁匠需要一把可用的锤子。
+The forge is occupied by another job.	这座锻炉还有别的作业。
+The smithy can no longer take this recipe.	这间铁作坊已无法承接这项配方。
+The smithy could not start the native job.	铁作坊未能开始这项作业。
+The smithy cannot verify the original materials or the finished goods.	铁作坊暂时无法核实原来的材料或成品。
+The materials for a full batch are missing.	材料凑不齐一批所需的份量。
+Sow in {s}. With the right ground, sow on {s} for a harvest around {s}.	可在{s1}播种。地块合适时，若在{s2}播种，预计于{s3}收获。
+Sow in {s}. There is no full growing window under these conditions.	可在{s1}播种。按当前条件，没有足够长的生长期。
+These seeds can grow above or below ground.	这些种子在地表或地下都能生长。
+These seeds grow above ground.	这些种子适合在地表种植。
+These seeds grow below ground.	这些种子适合在地下种植。
+The harvest estimate starts with sowing. The order has its own collection time.	收获日期从播种算起。订单另有取货时间。
+Estimated pickup if work proceeds on schedule: {s}.	如果作业按计划进行，预计可在{s1}取货。
+Could you {s}? Sow in {s}. Harvest around {s}.	能请你{s1}吗？可在{s2}播种，预计于{s3}收获。
+Could you {s}? Sow in {s}. No full growing window.	能请你{s1}吗？可在{s2}播种，当前没有足够长的生长期。
+About {d} days of work remain.	还要做大约 {d1} 个游戏日。
+About {d} hours of work remain.	还要做大约 {d1} 小时。
+About {d} minutes of work remain.	还要做大约 {d1} 分钟。
+Only a moment of work remains.	再等片刻就能完工。
+No matching choices.	没有符合条件的选项。
+Agreement settled: {s}. {s}.	约定已结清：{s1}。{s2}。
+Spring	春季
+Summer	夏季
+Autumn	秋季
+Winter	冬季
+There is no usable forge for orders at this shop or nearby.	本店及附近没有能承接订单的实体锻炉。
+The local forges cannot make any goods on this shop order list.	本地的锻炉做不了这张货单上的东西。
+I have taken {d} off the batch price for the material I will actually use.	按这一批实际会用到的来料，我从总价里减去 {d1}。
+I will start once I have the materials for this batch.	这一批的材料备齐，我就开工。
+Put in the order and wait for the materials.	先下单，等你备齐材料。
+Use your own materials for the batch.	这批用你手头的材料吧。
+Could not reserve the supplied material.	还没能把这批材料留出来。
+Waiting for batch supplies	等待备齐本批材料
+Waiting for source confirmation	待确认货源
+Preparing the shipment	正在备货或制作
+Shipment in transit	货物在途
+I am still waiting for confirmation of the goods from the other settlement.	我还在等另一处聚落核实这批货。
+The carrier has the original goods. I am waiting for them to reach this shop.	原货还在送货人手上，我等他送到店里。
+I cannot verify the original goods or their carrier yet.	我暂时核实不了原货或送货人。
+The ordered goods are here. You can pay in coins and collect them.	订的货到了，你可以付钱币取货。
+I know no other settlement of our civilization on these roads.	据我所知，这些道路没有通往我们文明的其他聚落。
+Return to the original armor shop for this order.	这笔订单请回原来的盔甲铺处理。
+The route or the quoted price has changed.	路线或报价有变，得重新商量。
+The other settlement can no longer fill this order.	另一处聚落已经无法接这笔订单。
+You do not have the exact price in coins I recognize.	你手头能用的钱币凑不齐这笔价款。
+I could not secure the original coins for this order.	我还没能收妥这笔订单的钱币。
+The goods changed hands. I still need to settle the original coins.	货已交付，原来的钱币还要结清。
+The other shop is preparing your order.	那边正在备你的货。
+Ask for supplies in {s}.	向{s1}问问货源。
+Goods {d}, road freight {d}, handling {d}. The whole order is {d} in coins.	货价 {d1}，运费 {d2}，经办费 {d3}，整笔共 {d4} 钱币。
+The route passes through {d} world map tiles and follows {d} road tiles.	这条路经过 {d1} 个世界地图格，沿路走 {d2} 个细格。
+The town legs are estimated at {d} and {d} local tiles.	起运地和收货地的镇内路程约为 {d1} 格和 {d2} 格。
+If the goods left today, the earliest estimate would be {s}.	如果今天能发货，估计最早{s1}能到。
+I will confirm the original goods and their carrier before I promise a pickup date.	等我核实了原货和送货人，再跟你定取货的日子。
+How is my shipment of {s}?	我订的{s1}送到哪里了？
+Order armor from another settlement.	向其他聚落订盔甲。
+Can you bring in {d} of {s}?	能调来 {d1} 件{s1}吗？
+I will pay in coin and take the goods.	我付钱币取货。
+Here are the original goods.	这是你订的货。
+This shop can now make the requested goods locally.	本店现在能在当地制作你订的货了。
+Whole order in coins: {d}	整笔钱币价款：{d1}
+Source settlement: {s}	货源聚落：{s1}
+The order was cancelled. The shop is holding the original goods for their owner.	订单已取消，店里留着原货，等交还给货主。
+These goods are held for a cash order at the original shop.	这是原店为一笔钱币订单留的货。
+I need suitable thread for a full piece of cloth.	织一匹完整的布，得先有够用的线。
+I need a working loom here to weave your cloth.	要给你织布，我这儿得有架能用的织机。
+Return to the original shop for this order.	这桩生意得回原来的店里办。
+Our trading partners have no shipment I can promise you today.	和我们做生意的几家，眼下都没有我能答应运来的货。
+What can you order through your trading partners?	你能托平日往来的商家订些什么？
+The goods will come from {s}, then pass through {s}.	货从{s1}发来，接着依次走{s2}。
+I will use the shipment of {s} to make your order here.	等这批{s1}到了，我就在店里给你做。
+Can you import the material to make {s}?	你能进些料，给我做{s1}吗？
+That batch has already been promised.	这批货已经许给别人了。
+Our trading partners are bringing the order along the agreed route.	往来的商家正沿说好的路送这批货。
+The road is closed. I am waiting for word of another way.	那段路封了，我在等别条路的消息。
+Is there another way to bring it here?	还能换条路把货运来吗？
+By that road the total is {d} coins. I would expect the goods around {s}.	换这条路总共要{d1}枚钱，估摸{s1}前后能到。
+The materials have arrived. I can begin the work.	料到了，我可以开工了。
+The materials are here. I still need the coin to buy them from the carrier.	料运到了，我还得凑齐付给送货人的钱。
+I cannot account for all of the original goods yet.	这批货的原物我还没点齐。
+Ask {s} in {s} for supplies.	向{s2}的{s1}订货。
+The batch is finished. I am taking it back to the shop.	这批货做好了，我这就带回铺子。

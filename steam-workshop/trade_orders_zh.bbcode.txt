@@ -1,0 +1,45 @@
+[h1]冒险模式的生活：贸易与订单 / Adventure Life - Trade & Orders[/h1]
+[b]真实商路、商队承运、工匠跨城订货、寄售市场，以及独立运转的冒险模式世界经济。[/b]
+
+[url=https://github.com/HmiaoH/df-adventure-life]GitHub 中文主页与完整手册[/url] | [url=https://github.com/HmiaoH/df-adventure-life/blob/main/README_EN.md]English Documentation[/url]
+
+[h2]上手与前置[/h2]
+[list]
+[*] [b]需要 DFHack[/b]（Steam 免费安装）：https://store.steampowered.com/app/2346660/DFHack_Dwarf_Fortress_Modding_Engine/
+[*] [b]支持已有旧档：[/b]纯冒险存档可直接运行，无需新建世界；旧工匠订单保留原接单人、来料与进度。
+[*] [b]独立模块化：[/b]已内置所需最小核心、车辆/驮畜运输与原生贸易界面模块，无需额外核心前置。
+[*] [b]可选 Living Realms 跨模式交接：[/b]兼容 Render 的 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3848401900]Living Realms[/url]（0.5.1 / 0.5.0 / 0.4.0），支持要塞与冒险同一时间线交接库存、资金、供货合同与在途商队；不装 Living Realms 也可完全独立运行。
+[*] [b]简体中文界面：[/b]需另行订阅 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849167382][b]Adventure Life 简体中文汉化 (DFCN)[/b][/url] 与 DFCN 汉化框架。
+[*] [b]适配版本：[/b]Dwarf Fortress 53.17 与 DFHack 53.17-r1。在 DFHack 控制台输入 [code]resident-contracts status[/code]，确认列出 [code]trade-orders[/code] 即可。
+[/list]
+
+[h2]核心玩法[/h2]
+
+[b]冒险模式每日世界经济[/b]
+每个聚落每天按真实人口消耗、可用工坊生产、工程需求与市场存货结算公账。持续缺货会签出季度供货合同，商号沿真实路网组织商队，你的承运与买卖都会真实改变当地供需与价格。
+
+[b]商队承运与两地独立脚钱[/b]
+按 [code]k[/code] 找发货地贸易负责人接取供货合同下的运单，答应时当场领取本地脚钱与采买款，随后向指定店主买货、用同伴/驮畜/手推车运抵目的地收货点卸货，再找当地贸易官或约定店主报到领到付。发货地与收货地各自按本地已知信誉、负责人性格与当地繁荣度独立定价；即使全损亦可如实说明领到付。
+
+[b]自然盘点、多队分摊与信使传誉[/b]
+卸货、报到与清点各自独立：等知情职员或约定店主自然经过收货点时才清点入库，同规格替代品同样履约，多队同批交货按需求比例分摊并平分额外货值。评价结果经信使沿商路传回发货地并向其他据点扩散，决定后续接单资格、货量上限与脚钱报价。
+
+[b]工匠订货与商路转订[/b]
+在工坊与登记店铺用原生 [code]k[/code] 对话向工匠下单，支持自供材料或请店主沿已有通商记录的商路从他城调货、进料开工。在原生 [code]Q → 约定[/code] 随时查看报价、交期、取货点与退料。
+
+[b]寄售市场、自由跑商、驮畜与手推车[/b]
+可在贸易站寄售实物，离开后当地居民与商号会按真实需求分批买走，回头即可领币或取回余货。杂货铺可备出木手推车，畜主可出售笼中驮畜，按 [code]k → 交易[/code] 无偿批量装卸驮畜货物，按 [code]Alt+P[/code] 可直接将买到的或卸下的货物放在脚下；也可完全自费低买高卖。
+
+[b]快旅商队实遇与多文明习俗[/b]
+快旅地图以白边紫点标出在途商队，在对应路段结束快旅即可遇见同行商队交谈（到站才买卖）；紫色方框与边缘箭头标出你的目标交付地。通商遵守多文明外交、战和与习俗（包括精灵树城生长木与树冠树铺、哥布林暗堡通商条件）。
+
+[h2]Adventure Life 系列模组[/h2]
+[list]
+[*] [b]Adventure Life - Trade & Orders（贸易与订单）[/b]（本模组）
+[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849167042][b]Adventure Life - Work & Build（工作与建造）[/b][/url] — 建造、钓鱼、工坊、农牧与车辆运输。
+[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849167173][b]Adventure Life - Book & Art（艺术创作）[/b][/url] — 诗乐舞创作、演出预览、书稿写作抄写与 Markdown 导出。
+[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849167382][b]Adventure Life 简体中文汉化 (DFCN)[/b][/url] — 独立简体中文汉化插件，自动识别已安装模组。
+[/list]
+
+[h2]源码与反馈[/h2]
+完整手册、源码及离线包下载：https://github.com/HmiaoH/df-adventure-life

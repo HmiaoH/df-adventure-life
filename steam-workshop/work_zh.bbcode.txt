@@ -1,0 +1,45 @@
+[h1]冒险模式的生活：工作与建造 / Adventure Life - Work & Build[/h1]
+[b]在冒险模式里亲手施工、钓鱼、开炉制作、耕作养蜂、牵畜拉车，过真正的冒险生活。[/b]
+
+[url=https://github.com/HmiaoH/df-adventure-life]GitHub 中文主页与完整手册[/url] | [url=https://github.com/HmiaoH/df-adventure-life/blob/main/README_EN.md]English Documentation[/url]
+
+[h2]上手与前置[/h2]
+[list]
+[*] [b]需要 DFHack[/b]（Steam 免费安装）：https://store.steampowered.com/app/2346660/DFHack_Dwarf_Fortress_Modding_Engine/
+[*] [b]支持已有旧档：[/b]脚本通过 [code]scripts_modinstalled[/code] 加载，无需重开新世界。
+[*] [b]独立模块化：[/b]已内置所需最小核心前置，无需额外订阅核心包，可单独使用或与同系列任意模组自由组合。
+[*] [b]简体中文界面：[/b]需另行订阅 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849167382][b]Adventure Life 简体中文汉化 (DFCN)[/b][/url] 与 DFCN 汉化框架。
+[*] [b]适配版本：[/b]Dwarf Fortress 53.17 与 DFHack 53.17-r1。加载冒险存档后在 DFHack 控制台输入 [code]resident-contracts status[/code]，确认列出 [code]work[/code] 即可。
+[/list]
+
+[h2]核心玩法[/h2]
+
+[b]施工与家具[/b]
+按 [code]b[/code] 打开原生风格建造目录，消耗随身或脚下的原木、石块与方块（手持保留钝器）砌墙、铺地、建工坊与整地；右键同层地块即可安放或拆下实际家具。
+
+[b]工坊制作、造纸与装订[/b]
+站进任意已完工工坊或炉窑按 [code]x[/code]（或右键占地选「在这里制作」），逐槽挑选真实材料并握持配方要求的工具亲手制作；支持造纸、卷轴、书帖与装订，装订保留原有书页记录。
+
+[b]同伴工坊派工[/b]
+在原生工坊准备好任务并保留后，用原生 [code]k[/code] 对话请具体同伴接手。同伴会根据技能、关系、可达性与手头事务答应、推迟或拒绝。
+
+[b]岸边钓鱼、伐木、采掘与雕刻[/b]
+靠近未结冰可见水面按 [code]x[/code] →「钓鱼」，直接发起原生捕鱼作业，无需鱼竿或工坊；右键附近树干、岩壁或石面，使用斧、镐或锐利小刀完成伐木、采掘、打磨与原生选图雕刻。
+
+[b]农耕、养蜂与畜牧[/b]
+用 [code]b[/code] 两角框选农田并消耗真实种子与肥料耕作，成熟后用原生 [code]g[/code] 收获；右键蜂箱管理活蜂群分群与采蜜；支持布设笼陷阱、提桶挤奶、剪毛与空手牵引家畜。
+
+[b]手推车、矿车与驮畜装卸[/b]
+右键实际车辆或挽畜即可握住、松开、拴车或查看货厢，跨地形、坡道与快旅均追踪同一辆车及其真实货物；对自有驮畜按 [code]k[/code] →「交易」（同层 9 格内）可无偿批量装卸货物，按 [code]Alt+P[/code] 可直接将货物卸在脚下。
+
+[h2]Adventure Life 系列模组[/h2]
+[list]
+[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849167042][b]Adventure Life - Work & Build（工作与建造）[/b][/url]（本模组）
+[*] [b]Adventure Life - Trade & Orders（贸易与订单）[/b] — 冒险模式世界经济、商队承运、工匠订货、寄售市场与可选 Living Realms 跨模式交接。
+[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849167173][b]Adventure Life - Book & Art（艺术创作）[/b][/url] — 诗乐舞创作、演出预览、书稿写作抄写与 Markdown 导出。
+[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849167382][b]Adventure Life 简体中文汉化 (DFCN)[/b][/url] — 独立简体中文汉化插件，自动识别已安装模组。
+[/list]
+
+[h2]源码与反馈[/h2]
+完整手册、源码及离线包下载：https://github.com/HmiaoH/df-adventure-life
+遇到问题请在讨论区或 GitHub Issues 附上操作步骤与 DFHack 控制台输出。

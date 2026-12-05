@@ -1,0 +1,64 @@
+What news have you heard?	你最近听说了什么？
+Have you heard any news about workshop work?	工坊最近有什么消息？
+Have you heard news of art or learning?	有艺术或学艺方面的消息吗？
+Have you heard of any threats or notable deeds?	听说过什么威胁或值得一提的事迹吗？
+Is there any family news you can share?	有可以告诉我的亲友消息吗？
+Have you heard any news about local offices?	本地官职有什么消息吗？
+What have you heard?	你听说了什么？
+How do you know that?	你怎么知道的？
+What else can you tell me about it?	这件事你还知道些什么？
+Who could teach me this?	谁能教我这个？
+{p} taught this work. You could ask them about learning it.	是{p1}教的。你可以问对方愿不愿教你。
+I have news to share.	我有件事想告诉你。
+Tell about {s}.	说说{s1}。
+Could we revisit the news about {s}?	我们可以再谈谈{s1}这件事吗？
+Thank you for telling me what you know.	谢谢你把知道的事告诉我。
+I took part myself.	我亲自参与了。
+I saw it myself.	我是亲眼看到的。
+This is an account of what the extension worked out.	这是扩展根据当时的情形推演的。
+The extension inferred that {p} told me when we spoke.	扩展推演认为，是我和{p1}交谈时听到的。
+The extension inferred that someone told me at an encounter.	扩展推演认为，有人在一次会面中告诉了我。
+I do not know who told the first account.	我不知道是谁最先传出这件事的。
+I made up that account.	那件事是我编的。
+I can only guess.	我也只能猜测。
+Took part	亲自参与
+Extension activity	扩展活动
+Uncertain inference	不确定的推测
+Invented account	编造的说法
+Heard in a native exchange	原生谈话中听闻
+Reconstructed exchange	依据原生接触推演
+Native rumor	原生传闻
+Told in conversation	交谈中听闻
+Reported account	转述
+Later evidence corrected this account.	后来的证据修正了这一说法。
+Later evidence contradicted this report.	后来的证据与此说法矛盾。
+Immediate source: {p}	直接消息来源：{p1}
+Passed on {d} times.	已转述 {d1} 次。
+Native history event #{d}	原生历史事件第 {d1} 号
+Native faction #{d} has Hero standing {d} for the slayer.	原生势力第 {d1} 号记录击杀者的英雄声望为 {d2}。
+Native culture #{d} has Hero standing {d} for the slayer.	原生文化第 {d1} 号记录击杀者的英雄声望为 {d2}。
+Native faction #{d} has Hunter standing {d} for the slayer.	原生势力第 {d1} 号记录击杀者的猎人声望为 {d2}。
+Native culture #{d} has Hunter standing {d} for the slayer.	原生文化第 {d1} 号记录击杀者的猎人声望为 {d2}。
+{p} killed {p}.	{p1}杀死了{p2}。
+{p} died.	{p1}去世了。
+A native report placed {p} in this area.	有原生传闻说，{p1}曾在这一带出没。
+A native report named {p} as a new office holder.	有原生传闻说，{p1}新近接任了一个官职。
+{p} received a private family message.	{p1}收到了亲友的私下口信。
+{p} received news about their family.	{p1}听到了家人的消息。
+{p} and {p} met again.	{p1}和{p2}重逢了。
+{p} received supplies when they were needed.	{p1}在缺料时得到了补给。
+{p} finished a notable commission.	{p1}完成了一笔值得一提的订单。
+{p} returned valuable materials when the work could not be completed.	作业无法完成时，{p1}退回了贵重来料。
+{p} reviewed an apprentice's work.	{p1}点评了学徒的作品。
+{p} received a scout's report.	{p1}收到了侦察回报。
+{p} received word of a sighting.	{p1}听说有人被认出来了。
+{p} received a message.	{p1}收到了口信。
+{p} received an answer to a message.	{p1}收到了口信的回音。
+{p} delivered workshop goods to {p}.	{p1}将工坊货物交给了{p2}。
+{p} returned the original hide to {p}.	{p1}把那张原来的生皮退给了{p2}。
+{p} finished tanning a hide.	{p1}鞣好了一张生皮。
+The agreed workshop goods did not arrive.	说好的工坊货物没有送到。
+It was said that {p} had died.	有人说{p1}已经去世。
+It was said that {p} had been seen alive.	有人说曾见到{p1}还活着。
+The estimated work period ended. The result still needs checking.	预估工期已到，结果还需现场核实。
+The residents revised the plan after checking the circumstances.	居民核对现场情况后修改了计划。
