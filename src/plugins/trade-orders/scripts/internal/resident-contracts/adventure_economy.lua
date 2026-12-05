@@ -6,6 +6,7 @@ local bridge=reqscript('internal/resident-contracts/living_realms_bridge')
 local store=reqscript('internal/resident-contracts/living_realms_store')
 local world_time=reqscript('internal/resident-contracts/world_time')
 local key='resident-contracts/trade-orders/v1/economy'
+local WARMUP_DAYS=14
 local checkpoint=reqscript('internal/resident-contracts/adventure_economy_checkpoint')
 local policy=reqscript('internal/resident-contracts/trade_policy')
 local station=reqscript('internal/resident-contracts/freight_station')
@@ -19,12 +20,20 @@ decode_good=native.decode_good
 item_key=native.item_key
 native_price=native.base
 
+local function town_clock(world,now)
+    return world and world.warmup and world.warmup.start or now
+end
+
 local function loaded(create)
     if not dfhack.isWorldLoaded() then return end
+    local created=false
     if not state then
         checkpoint.restore()
         state=dfhack.persistent.getWorldData(key)
-        if not state and create then state=ledger.new(world_time.now()) end
+        if not state and create then
+            state=ledger.new(world_time.now())
+            created=true
+        end
         if not state then return end
         last_save=state.clock
         for carrier,active in pairs(state.active_jobs or {}) do
@@ -55,7 +64,7 @@ local function loaded(create)
         end
     end
     if state.version~=1 then return nil,'unsupported-world-ledger-version' end
-    return state
+    return state,nil,created
 end
 
 function save()
@@ -98,6 +107,7 @@ local function resume_standalone(world,now)
         if letter.phase=='travelling' and not letter.contract_id then letter.at=delay_trip(letter.at) end
     end
     reqscript('internal/resident-contracts/trade_contracts').resume(world,now,delay)
+    world.warmup=nil
     world.fortress_paused=nil
 end
 
@@ -105,7 +115,7 @@ function enter_world()
     local fortress=dfhack.world.isFortressMode()
     local ready=dfhack.world.isAdventureMode() and
         (adv_prepared or dfhack.isMapLoaded() and dfhack.world.getAdventurer()~=nil)
-    local current,reason=loaded(ready)
+    local current,reason,created=loaded(ready)
     if not current and not reason and fortress then return true end
     if not current then return nil,reason end
     if fortress then
@@ -142,6 +152,15 @@ function enter_world()
         return nil,problem
     end
     if type(result)=='table' then state=result end
+    if created and not state.bridge.owner and not (bridge.installed and bridge.installed()) and now>0 then
+        local start_tick=math.max(0,now-WARMUP_DAYS*ledger.DAY)
+        if start_tick<now then
+            state.clock=start_tick
+            state.next_day=start_tick+ledger.DAY
+            state.warmup={start=start_tick,target=now}
+            last_save=start_tick
+        end
+    end
     if state.shop_imports_paused then
         local elapsed=math.max(0,now-state.shop_imports_paused)
         for _,r in pairs(state.shop_imports or {}) do
@@ -173,7 +192,7 @@ end
 function get_town(site_id)
     local world=get_state()
     if world and math.type(site_id)=='integer' and site_id>=0 then
-        return native.town(world,site_id,world_time.now())
+        return native.town(world,site_id,town_clock(world,world_time.now()))
     end
 end
 
@@ -261,7 +280,7 @@ end
 function routes(site_id,carrier)
     local world=get_state()
     if not world then return {} end
-    native.local_routes(world,site_id,world_time.now())
+    native.local_routes(world,site_id,town_clock(world,world_time.now()))
     local rows={}
     for _,edge in ipairs(ledger.routes(world,site_id)) do
         if policy.route(site_id,edge.site,carrier) then rows[#rows+1]=edge end
@@ -427,12 +446,12 @@ end
 
 function shipments_at(site_id)
     local world=get_state()
-    return world and traffic.list(world,site_id) or {}
+    return world and not world.warmup and traffic.list(world,site_id) or {}
 end
 
 function shipments()
     local world=get_state()
-    return world and traffic.list(world) or {}
+    return world and not world.warmup and traffic.list(world) or {}
 end
 
 function shipment_position(shipment,now)
@@ -506,55 +525,70 @@ function background(_,adv,site)
     local world=get_state()
     if not world then return end
     local now=world_time.now()
+    local warmup=world.warmup
+    local town_now=town_clock(world,now)
     if site and site.id~=local_site then
         local_site=site.id
-        native.local_routes(world,local_site,now)
+        native.local_routes(world,local_site,town_now)
     elseif not site then local_site=nil end
-    if site and native.observe_market and native.observe_market(world,adv,site,now,active_book and active_book()) then background_dirty=true end
-    if site and adv and reqscript('internal/resident-contracts/freight_consignments').observe(world,adv,site,now) then
-        background_dirty=true
+    if not warmup then
+        if site and native.observe_market and native.observe_market(world,adv,site,now,active_book and active_book()) then background_dirty=true end
+        if site and adv and reqscript('internal/resident-contracts/freight_consignments').observe(world,adv,site,now) then
+            background_dirty=true
+        end
     end
     if not survey_done or native.survey_pending and native.survey_pending() then
-        survey_done=native.survey(world,now)
+        survey_done=native.survey(world,town_now)
         if survey_done then background_dirty=true end
     end
-    if now~=last_advanced then
+    if warmup and not survey_done then return end
+    if warmup or now~=last_advanced then
         local party=player_party(adv)
-        local changed,caught_up=traffic.advance(world,now,{
-            budget=24,consume_public=function(town,good,wanted)
+        local target=warmup and math.max(now,warmup.target) or now
+        local options={
+            budget=24,
+            consignment_yield=bridge.consignment_yield,
+            travel_loss=bridge.travel_loss,living_good=bridge.to_living,
+            confirm_departure=native.freight_departure,
+            trade_route=policy.route,trade_good=policy.good,freight_stops=native.freight_stops,
+            available=function(id) return id and not party[id] and native.living(id) end,
+        }
+        if not warmup then
+            options.consume_public=function(town,good,wanted)
                 if town.site~=local_site then return 0 end
                 return reqscript('internal/resident-contracts/freight_goods').consume_public(town,good,wanted)
-            end,
-            consignment_allowed=function(entry,id,buyer)
+            end
+            options.consignment_allowed=function(entry,id,buyer)
                 return reqscript('internal/resident-contracts/freight_consignments').allowed(entry,id,buyer)
-            end,
-            consignment_day=function(w,tick)
+            end
+            options.consignment_day=function(w,tick)
                 local consigned=reqscript('internal/resident-contracts/freight_consignments')
                 local buyers=reqscript('internal/resident-contracts/consignment_buyers')
                 buyers.day(w,tick,consigned.allowed)
                 buyers.remote(w,tick,local_site,function(id) return not party[id] and native.living(id) end,consigned.allowed)
-            end,
-            consignment_change=function(mint,amount)
+            end
+            options.consignment_change=function(mint,amount)
                 return reqscript('internal/resident-contracts/trade').reward_coins({civ_id=mint},amount,true)~=nil
-            end,
-            consignment_load=function(w,s)
+            end
+            options.consignment_load=function(w,s)
                 reqscript('internal/resident-contracts/freight_consignments').load_carrier(w,s,nil,true)
-            end,
-            consignment_onboard=function(sale)
+            end
+            options.consignment_onboard=function(sale)
                 return reqscript('internal/resident-contracts/freight_consignments').onboard(sale)
-            end,
-            consignment_yield=bridge.consignment_yield,
-            travel_loss=bridge.travel_loss,living_good=bridge.to_living,confirm_departure=native.freight_departure,
-            crew_home=function(s) return reqscript('internal/resident-contracts/freight_convoy_army').home(s) end,
-            crew_stop=function(s) reqscript('internal/resident-contracts/freight_convoy_army').arrive(s) end,
-            trade_route=policy.route,trade_good=policy.good,freight_stops=native.freight_stops,
-            confirm_freight=function(shipment,job,tick) return native.remote_freight(shipment,job,tick,local_site) end,
-            available=function(id) return id and not party[id] and native.living(id) end,
-        })
+            end
+            options.crew_home=function(s) return reqscript('internal/resident-contracts/freight_convoy_army').home(s) end
+            options.crew_stop=function(s) reqscript('internal/resident-contracts/freight_convoy_army').arrive(s) end
+            options.confirm_freight=function(shipment,job,tick) return native.remote_freight(shipment,job,tick,local_site) end
+        end
+        local changed,caught_up=traffic.advance(world,target,options)
         if changed then background_dirty=true end
         -- Checkpoint the complete catch-up once. The intermediate steps
         -- only change the economy, and their due dates are replayable.
         if caught_up~=true then return end
+        if warmup then
+            world.warmup=nil
+            background_dirty=true
+        end
         last_advanced=now
     end
     if background_dirty or world.clock-last_save>=ledger.DAY then save() end

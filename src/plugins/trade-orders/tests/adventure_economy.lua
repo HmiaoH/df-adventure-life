@@ -5,7 +5,8 @@ local now=100*year+260000
 local mode,map_loaded,adventurer='selection',false,nil
 local persisted,restored,retirement
 local writes,encodes,watched,reported,handoffs=0,0,0,0,0
-local party_reads,surveys=0,0
+local party_reads,surveys,lr_installed=0,0,false
+local survey_steps,last_survey_tick,on_survey_ready=1,nil,nil
 
 local function copy(value)
     if type(value)~='table' then return value end
@@ -16,7 +17,14 @@ end
 
 local modules={
     adventure_economy_world={
-        survey=function(_,tick) assert(tick==now);surveys=surveys+1;return true end,
+        survey=function(world,tick)
+            last_survey_tick=tick
+            surveys=surveys+1
+            if surveys<survey_steps then return false end
+            if on_survey_ready then on_survey_ready(world,tick) end
+            return true
+        end,
+        living=function() return true end,
         reset=function() end,
     },
     adventure_economy_checkpoint={
@@ -24,6 +32,7 @@ local modules={
         watch=function(prepare) watched=watched+1;retirement=prepare end,
     },
     living_realms_bridge={
+        installed=function() return lr_installed end,
         enter_adventure=function(_,tick) assert(tick==now);return true end,
         enter_fortress=function(state,site)
             assert(site==645)
@@ -99,8 +108,55 @@ economy.world_unloaded()
 persisted=nil
 mode,map_loaded,adventurer='adventure',true,{id=1,hist_figure_id=2}
 now=adventure_tick
+local warmup_start=now-14*ledger.DAY
 local fresh=assert(economy.get_state())
-assert(fresh.clock==now and fresh.next_day==now+ledger.DAY and watched==1)
+assert(fresh.clock==warmup_start and fresh.next_day==warmup_start+ledger.DAY and watched==1)
+assert(fresh.warmup and fresh.warmup.start==warmup_start and fresh.warmup.target==now)
+assert(#economy.shipments()==0)
+
+-- Warm-up waits for survey to finish before simulating 14 dwarven days of caravans and settlement.
+local settled_before=nil
+on_survey_ready=function(world,tick)
+    assert(tick==warmup_start)
+    local exporter=ledger.town(world,{
+        site=1,x=10,y=10,market=true,people=40,cash=500,carrier=101,carriers={101},
+        stock={['BAR:-1:0:8']=40,['PLANT:-1:0:1']=30},
+        goods={['BAR:-1:0:8']={base=20},['PLANT:-1:0:1']={base=4}},
+        supply={['BAR:-1:0:8']=5,['PLANT:-1:0:1']=4},
+    },tick)
+    local importer=ledger.town(world,{
+        site=2,x=12,y=10,market=true,people=40,cash=500,carrier=102,carriers={102},
+        stock={['PLANT:-1:0:1']=30},
+        goods={['BAR:-1:0:8']={base=20},['PLANT:-1:0:1']={base=4}},
+        supply={['PLANT:-1:0:1']=4},
+    },tick)
+    ledger.route(world,exporter.site,importer.site,{ticks=ledger.DAY,distance=2,road=true,cost=2,capacity=40})
+    settled_before=importer.stock['BAR:-1:0:8'] or 0
+end
+surveys,survey_steps=0,2
+local writes_before_warmup=writes
+economy.background(nil,adventurer,nil)
+assert(surveys==1 and fresh.clock==warmup_start and fresh.warmup~=nil and writes==writes_before_warmup)
+local guard=0
+while fresh.warmup do
+    guard=guard+1
+    assert(guard<=20,'warmup did not finish in bounded background steps')
+    economy.background(nil,adventurer,nil)
+end
+assert(fresh.clock==now and fresh.next_day==now+ledger.DAY and last_survey_tick==warmup_start)
+assert(writes==writes_before_warmup+1 and persisted.clock==now and persisted.warmup==nil)
+assert((fresh.towns['2'].stock['BAR:-1:0:8'] or 0)>settled_before or next(fresh.shipments)~=nil,
+    '14-day pre-entry warmup should dispatch and settle standalone caravans')
+assert(fresh.trade_volume and (fresh.trade_volume['1/2'] or 0)>0,
+    '14-day pre-entry warmup should settle caravan commerce')
+survey_steps,on_survey_ready=1,nil
+
+-- When Living Realms is installed, standalone 14-day warmup is skipped.
+economy.world_unloaded()
+persisted,lr_installed=nil,true
+local bridged_fresh=assert(economy.get_state())
+assert(bridged_fresh.clock==now and bridged_fresh.next_day==now+ledger.DAY and not bridged_fresh.warmup)
+lr_installed=false
 
 -- Cold loading restores the checkpoint before decoding the world ledger.
 economy.world_unloaded()

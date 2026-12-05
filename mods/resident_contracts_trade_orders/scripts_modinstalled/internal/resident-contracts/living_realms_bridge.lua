@@ -37,6 +37,15 @@ local function deep_copy(v)
     return out
 end
 
+function installed()
+    local ok,manager=pcall(require,'script-manager')
+    if not ok then return false end
+    for _,mod in ipairs(manager.get_active_mods()) do
+        if mod.id=='living_realms' then return true end
+    end
+    return false
+end
+
 function available()
     local ok,manager=pcall(require,'script-manager')
     if not ok then return false end

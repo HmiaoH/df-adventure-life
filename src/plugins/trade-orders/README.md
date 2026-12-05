@@ -22,7 +22,7 @@ python3 install.py --plugin trade-orders "/path/to/Dwarf Fortress"
 
 **按单采买。** 负责人按每件商品的单价配好零钱。若本地文明没有铸过币，会使用与当地没有敌对关系的文明实际铸造的钱币。在指定店主的原生易货面板选货。若这些钱币列在物品栏，选足约定面值，再点「交易」或「购买并放置在地上」。已经买到的数量会从本单剩余的按约采买数量中扣除。
 
-**向工匠订货。** 在原店同接单人谈妥材料、数量和底价。当地做好的货可以在原生易货里用货物、钱币或两者一起支付。异地调来的定制单按整批交割，选齐订单上的原物，再按约定总额付款。可在原生货币栏出钱，也可在物品栏选中订货地或店主文明铸造的币堆。退出易货仍可回来取货。
+**向工匠订货。** 在原店同接单人谈妥材料、数量和底价；订购农作物种子时不再额外附带播种与收获季节提示。当地做好的货可以在原生易货里用货物、钱币或两者一起支付。异地调来的定制单按整批交割，选齐订单上的原物，再按约定总额付款。可在原生货币栏出钱，也可在物品栏选中订货地或店主文明铸造的币堆。退出易货仍可回来取货。
 
 **工匠从哪里进货。** 本地能做的活可以直接向工匠订。例如织工需要能用的织机和一批合适的线，你也可以自己供线。缺货时在登记店主的原生订货对话问往来的商家。店主可调成品，也可给本店的工序订原料。沿途每段都要有实际交易记录或双方确认的供货约，还要有运力并允许这批货通行。报价会说出来源、中转地点、整批货价、脚钱和预计日期。公货按可支配数量留出。同行最近一周实际展示过的原件或能备齐原料的工序也可以报价。店主收到进料并付清供货人的钱才开工。封路时可以等，若有另一条可走的商路，可以回去听新报价再决定。旧运单继续按原约定取货。
 
@@ -40,7 +40,7 @@ python3 install.py --plugin trade-orders "/path/to/Dwarf Fortress"
 
 **跨模式。** 支持 Render 的 Living Realms **0.5.1**、**0.5.0** 和 **0.4.0**。新版桥接以 0.5.1 为主。启用其经济和物流后，同一时间线交接库存、资金、适用的供货合同和在途商队。合同带着本期实收、欠款和下一交期继续运行。堡垒专单、不能映射的商队或仍待核对的易货用各自的原账。重回目标要塞时，仍可识别的已收原货交给可接收的实际库存，原版盘点把它认作真实货物。没有可达且适用的库存格时，原货等待接收。退出时通过原生退隐保存到同一时间线，再重新接管该要塞。遇到存储格式或接棒冲突，可查看 DFHack 控制台。
 
-没有 Living Realms 时，可以直接从冒险开始。独立版在冒险推进经济，切到要塞期间只接收实物。原交期照世界日历保留。回到冒险时，过期仍欠的货按迟交处理。新规则也适用于从旧档接的下一张货单。
+没有 Living Realms 时，可以直接从冒险开始。首次进入独立冒险模式时，系统会在进入游戏前的 14 个矮人日准备期内预演并结算据点供需、供货合同与商队往来，使开局即有活跃商路与可接货单。独立版在冒险推进经济，切到要塞期间只接收实物。原交期照世界日历保留。回到冒险时，过期仍欠的货按迟交处理。新规则也适用于从旧档接的下一张货单。
 
 ## English handbook
 
@@ -60,7 +60,7 @@ Older signed contracts keep their original pickup arrangements. The official che
 
 **Buying on a freight bill.** The official gives you change for each article. A settlement that has never minted coins uses actual coinage from a civilization on non-hostile terms. Select the listed goods in the named shopkeeper’s native barter sheet. If the shopping coins appear in the item list, select the agreed mint’s coins for the exact quoted amount, then choose Trade or **Purchase and place on the ground**. Completed purchases reduce the quantity covered by the bill.
 
-**Ordering from a craftsperson.** Agree on materials, quantity and the minimum price with the supplier. For locally made goods you can offer merchandise, coin or both in native barter. A custom shipment from another town is sold as a whole. Select all the original goods and offer the exact agreed amount. You can use the native currency control or select coin stacks minted by the ordering settlement’s civilization or the merchant’s civilization. Leaving barter keeps the goods available for pickup.
+**Ordering from a craftsperson.** Agree on materials, quantity and the minimum price with the supplier; crop seed orders omit sowing and harvest season forecasts. For locally made goods you can offer merchandise, coin or both in native barter. A custom shipment from another town is sold as a whole. Select all the original goods and offer the exact agreed amount. You can use the native currency control or select coin stacks minted by the ordering settlement’s civilization or the merchant’s civilization. Leaving barter keeps the goods available for pickup.
 
 **Where a shop gets its supplies.** Commission a local artisan directly when they have the workplace and inputs. A weaver needs a working loom and suitable thread, which you may supply yourself. Ask a registered shopkeeper about their trading partners to import finished goods or bring in materials for a local job. Every leg needs a recorded exchange or a confirmed supply contract, spare transport capacity and permission to carry the goods. The shop names the source and intermediate settlements and quotes the lot price, freight and estimated date. Public suppliers set aside available stock. Another artisan can quote goods they held or a batch they could make from observed inputs within the past week. The ordering shop pays for imported materials before starting work. A blocked shipment can wait. When a detour is available, return to hear its terms and decide whether to accept. Existing orders retain their agreed pickup terms.
 
@@ -78,7 +78,7 @@ Older signed contracts keep their original pickup arrangements. The official che
 
 **Changing modes.** The bridge supports Render’s Living Realms **0.5.1**, **0.5.0** and **0.4.0**. The expanded contract handoff targets 0.5.1. On the same timeline with its economy and logistics enabled, compatible stocks, balances, supply contracts and convoys carry across modes. Contracts retain the current installment’s receipts, unpaid balances and next due date. Fortress-specific orders and cargo still being reconciled follow their existing records. On reclaim, identifiable original deliveries move into reachable fortress stockpiles that accept them. The native inventory count includes those originals. Save to the same timeline when retiring the adventurer and then reclaim or unretire the destination fortress. The DFHack console reports schema and transfer conflicts.
 
-Standalone play can start directly in Adventure Mode. The economy advances while playing an adventurer. Fortress Mode receives physical deliveries. Original deadlines follow the world calendar and outstanding installments can be overdue when you return. New agreements use these rules in an existing save.
+Standalone play can start directly in Adventure Mode. On the first standalone Adventure entry without Living Realms, the economy warms up across the 14 dwarven days leading into game start to dispatch and settle caravans and supply contracts smoothly. The economy advances while playing an adventurer. Fortress Mode receives physical deliveries. Original deadlines follow the world calendar and outstanding installments can be overdue when you return. New agreements use these rules in an existing save.
 
 [Living Realms · Render](https://steamcommunity.com/sharedfiles/filedetails/?id=3848401900)
 

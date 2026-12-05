@@ -28,38 +28,19 @@ local remaining_work={
     moment='Only a moment of work remains.',
 }
 
-local function seed_forecast(r,tick)
-    if r.type~=df.item_type.SEEDS then return end
-    local raw=crops.raw_for_material(r.mt,r.mi)
-    return raw and crops.forecast(raw,tick or calendar.native_now())
-end
-
-local function seed_hint(forecast)
-    if not forecast then return end
-    local seasons=table.concat(forecast.seasons,', ')
-    if forecast.mature then
-        return ('Sow in %s. With the right ground, sow on %s for a harvest around %s.'):format(
-            seasons,calendar.date(forecast.sow),calendar.date(forecast.mature))
-    end
-    if #forecast.seasons>0 then
-        return ('Sow in %s. There is no full growing window under these conditions.'):format(seasons)
-    end
-end
-
 function dialogue_options(_,actor,book,listener,context)
     if not context.is_resident then return end
     local choice,navigation,page=context.choice,context.navigation,context.page
     local check,reply,finish=context.check,context.reply,context.finish
     local merchandise,ask_order
-    local function describe_seed(r,tick)
-        local forecast=seed_forecast(r,tick)
-        if not forecast then return end
-        local hint=seed_hint(forecast)
-        if hint then reply(hint) end
-        if forecast.above and forecast.below then reply('These seeds can grow above or below ground.')
-        elseif forecast.above then reply('These seeds grow above ground.')
-        elseif forecast.below then reply('These seeds grow below ground.') end
-        reply('The harvest estimate starts with sowing. The order has its own collection time.')
+    local function describe_seed(r)
+        if r.type~=df.item_type.SEEDS then return end
+        local raw=crops.raw_for_material(r.mt,r.mi)
+        if not raw then return end
+        local above,below=crops.environment(raw)
+        if above and below then reply('These seeds can grow above or below ground.')
+        elseif above then reply('These seeds grow above ground.')
+        elseif below then reply('These seeds grow below ground.') end
     end
 
     local function discuss_recipe(r)
@@ -81,7 +62,6 @@ function dialogue_options(_,actor,book,listener,context)
             if preparation>0 then reply(calendar.format(preparation,gather_templates)) end
             local ready=not waiting_for_supply and orders.estimated_completion(calendar.native_now(),work+preparation)
             if ready then reply(('Estimated pickup if work proceeds on schedule: %s.'):format(calendar.date(ready))) end
-            describe_seed(r,ready)
             local function accept(wait_here)
                 local adv,book,supplier=check()
                 local o=orders.commission(book,adv,supplier,r,raw_id,terms,waiting_for_supply)
@@ -209,17 +189,8 @@ function dialogue_options(_,actor,book,listener,context)
         local goods,shop_reason=catalog.list(npc,site,false,orders.native_catalog)
         for _,r in ipairs(goods) do
             local label='Could you '..utf(r.name)..'?'
-            local forecast=seed_forecast(r)
-            if forecast and #forecast.seasons>0 then
-                local seasons=table.concat(forecast.seasons,', ')
-                if forecast.mature then
-                    label=('Could you %s? Sow in %s. Harvest around %s.'):format(utf(r.name),seasons,calendar.date(forecast.mature))
-                else
-                    label=('Could you %s? Sow in %s. No full growing window.'):format(utf(r.name),seasons)
-                end
-            end
             local option=choice(label,'request item '..utf(r.name),function() discuss_recipe(r) end)
-            option.speech='Could you '..utf(r.name)..'?'
+            option.speech=label
             rows[#rows+1]=option
         end
         if shop_reason then reply(shop_reason) end
