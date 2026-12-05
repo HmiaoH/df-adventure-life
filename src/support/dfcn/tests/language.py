@@ -146,6 +146,17 @@ def run(knowledge):
     cart = "{@bt_item1|::resident_contracts::item_name}"
     assert prose_pair("Take hold of the {i}", "拉住{i1}") == (
         f"Take hold of the {cart}", f"拉住{cart}")
+    assert native["I would like to pay for the shipment."] == ("我要付钱提这批货。", "hPD")
+    assert native["Finish settling the coins I already handed over."] == ("把刚才交出的钱币结清吧。", "hPD")
+    assert native["Select the whole order and offer only the agreed coins."][1] == "hPD"
+    assert native["Select only the whole order for this price."][1] == "hPD"
+    assert native["I can take only the coins recognized here."][1] == "hPD"
+    assert native["The whole order comes to exactly {d} in coins."] == ("这整批货正好是 {d1} 钱币。", "hPtD")
+    assert native["I could not complete the exchange."] == ("这笔交易没能完成。", "hPD")
+    assert '"Gathering materials" = "正在备料"' in rules
+    assert '"Making the item" = "正在制作物品"' in rules
+    assert '"counting tree" = "账房树屋"' in rules
+    assert 'Delivery at {@bt_s1|::resident_contracts::words} in {@bt_place1|::text::english_site}, {@d1} levels {@bt_s2|::resident_contracts::words}' in rules
     print("DFCN conversations, native crafting, and journal fields OK")
 
 

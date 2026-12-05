@@ -101,3 +101,11 @@ The materials are here. I still need the coin to buy them from the carrier.	料�
 I cannot account for all of the original goods yet.	这批货的原物我还没点齐。
 Ask {s} in {s} for supplies.	向{s2}的{s1}订货。
 The batch is finished. I am taking it back to the shop.	这批货做好了，我这就带回铺子。
+Gathering materials	正在备料
+Making the item	正在制作物品
+I would like to pay for the shipment.	我要付钱提这批货。
+Finish settling the coins I already handed over.	把刚才交出的钱币结清吧。
+Select the whole order and offer only the agreed coins.	请选中整批订货，并只给出约定的钱币。
+Select only the whole order for this price.	这个价钱只对应这一整批订货，请勿多选或少选。
+I can take only the coins recognized here.	我只能收本地通行的钱币。
+The whole order comes to exactly {d} in coins.	这整批货正好是 {d1} 钱币。

@@ -103,13 +103,11 @@ I will not bargain with an enemy of this settlement.	我不与此地的敌人议
 We will take no goods made from felled trees.	我们不收砍伐树木制成的货物。
 We will take no goods made by killing animals.	我们不收靠宰杀动物得来的货物。
 We will not trade in the remains of people.	我们不买卖人的遗骸。
-Delivery at the {s} in {e}, {d} levels {s}	交付点在{e1}的{s1}，往{s2}{d1}层
-Delivery at the {s} in {e}, {d} steps {s} and {d} levels {s}	交付点在{e1}的{s1}，向{s2}{d1}步、往{s3}{d2}层
-Delivery at the {s} in {e}, {d} steps {s} and {d} steps {s} and {d} levels {s}	交付点在{e1}的{s1}，向{s2}{d1}步、向{s3}{d2}步、往{s4}{d3}层
 up	上
 down	下
 I reckon those goods themselves are worth about {d}.	依我看，这批货本身约值{d1}。
 These goods come to exactly {d} in the coins on your bill.	按你货单上约定的钱币，这些货正好值{d1}。
 I still need to return the previous goods or coins.	上一笔的货或钱还未归还，得先把它们还清。
 I could not complete the exchange. Your coins are returned.	这笔买卖没做成，钱已退给你。
+I could not complete the exchange.	这笔交易没能完成。
 That settles the goods on your bill.	你货单上的这批货已经结清。

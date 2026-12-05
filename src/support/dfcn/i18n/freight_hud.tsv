@@ -6,6 +6,9 @@ Delivery at {s} in {e}	交付点在{e1}的{s1}
 Delivery at {s} in {e}, underfoot	脚下是{e1}的{s1}
 Delivery at {s} in {e}, {d} steps {s}	交付点在{e1}的{s1}，向{s2}{d1}步
 Delivery at {s} in {e}, {d} steps {s} and {d} steps {s}	交付点在{e1}的{s1}，向{s2}{d1}步、向{s3}{d2}步
+Delivery at {s} in {e}, {d} levels {s}	交付点在{e1}的{s1}，往{s2}{d1}层
+Delivery at {s} in {e}, {d} steps {s} and {d} levels {s}	交付点在{e1}的{s1}，向{s2}{d1}步、往{s3}{d2}层
+Delivery at {s} in {e}, {d} steps {s} and {d} steps {s} and {d} levels {s}	交付点在{e1}的{s1}，向{s2}{d1}步、向{s3}{d2}步、往{s4}{d3}层
 Money for the shops: {d}	采买款　{d1}
 At {s}, {d} each ({d} total)	在{s1}采买，每件{d1}，共{d2}
 {s}: {d} each, {d} in all	{s1}　单价{d1}，共{d2}
@@ -29,6 +32,7 @@ public meadow	公共草地
 shop counter	商铺柜台
 market stall	摊位
 market tree	贸易树屋
+counting tree	账房树屋
 shaping tree	塑木树屋
 import shop	外来货商铺
 shop	商铺

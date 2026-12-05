@@ -864,6 +864,7 @@ DFHack output: I reckon those goods themselves are worth about {d}.	依我看，
 DFHack output: These goods come to exactly {d} in the coins on your bill.	按你货单上约定的钱币，这些货正好值{d1}。	l
 DFHack output: I still need to return the previous goods or coins.	上一笔的货或钱还未归还，得先把它们还清。	l
 DFHack output: I could not complete the exchange. Your coins are returned.	这笔买卖没做成，钱已退给你。	l
+DFHack output: I could not complete the exchange.	这笔交易没能完成。	l
 DFHack output: That settles the goods on your bill.	你货单上的这批货已经结清。	l
 DFHack output: Install a finished item.	需要一件对应的成品。	l
 DFHack output: Bring the matching finished item.	请带来对应的成品。	l
@@ -1850,6 +1851,12 @@ DFHack output: The materials are here. I still need the coin to buy them from th
 DFHack output: I cannot account for all of the original goods yet.	这批货的原物我还没点齐。	l
 DFHack output: Ask {s} in {s} for supplies.	向{s2}的{s1}订货。	l
 DFHack output: The batch is finished. I am taking it back to the shop.	这批货做好了，我这就带回铺子。	l
+DFHack output: I would like to pay for the shipment.	我要付钱提这批货。	l
+DFHack output: Finish settling the coins I already handed over.	把刚才交出的钱币结清吧。	l
+DFHack output: Select the whole order and offer only the agreed coins.	请选中整批订货，并只给出约定的钱币。	l
+DFHack output: Select only the whole order for this price.	这个价钱只对应这一整批订货，请勿多选或少选。	l
+DFHack output: I can take only the coins recognized here.	我只能收本地通行的钱币。	l
+DFHack output: The whole order comes to exactly {d} in coins.	这整批货正好是 {d1} 钱币。	l
 DFHack output: I took part in this.	我参与的事	l
 DFHack output: I witnessed this.	目击	l
 DFHack output: About the performance you heard.	谈谈你听过的那场演出。	l
@@ -3715,9 +3722,6 @@ Decline invitation	取消演出之约	hPD
 Deliver a message from {p}	转达{p1}的口信	hPtD
 Delivered manuscript: {s}	已交付手稿《{s1}》	hPtD
 Delivered to {p}.	已交给{p1}。	hPtD
-Delivery at the {s} in {e}, {d} levels {s}	交付点在{e1}的{s1}，往{s2}{d1}层	hPtD
-Delivery at the {s} in {e}, {d} steps {s} and {d} levels {s}	交付点在{e1}的{s1}，向{s2}{d1}步、往{s3}{d2}层	hPtD
-Delivery at the {s} in {e}, {d} steps {s} and {d} steps {s} and {d} levels {s}	交付点在{e1}的{s1}，向{s2}{d1}步、向{s3}{d2}步、往{s4}{d3}层	hPtD
 Demonstration arranged	已约好示范	hPD
 Demonstration engraving {d}/{d}	示范雕刻 {d1}/{d2}	hPtD
 Demonstration item #{d}	示范成品 #{d1}	hPtD
@@ -3775,6 +3779,7 @@ Find {p} near {p} and return if the threat is ended.	去{s2}一带找{p1}。危�
 Find {p} near {e}.	寻找{p1}，最后线索在{e1}一带。	hPtD
 Finish introductions and discuss trade.	结束寒暄，谈谈交易。	hPD
 Finish or pause the other demonstration first.	请先完成或暂停另一场示范。	hPD
+Finish settling the coins I already handed over.	把刚才交出的钱币结清吧。	hPD
 Finish the form in the performance menu to record your practice.	从演出菜单完整表演一次，即可记下练习。	hPD
 Finished goods were placed in the artisan's barter inventory.	成品已放入工匠的原版交易库存。	hPD
 Finished; waiting for the artisan to be present.	货物已做好，待工匠回来备货。	hPD
@@ -3791,6 +3796,7 @@ From a book: {s}	书中记叙：{s1}	hPtD
 Fuel at non-magma furnaces.	非岩浆炉需要燃料。	hPD
 Fuel required.	需要燃料。	hPD
 Game confirms roles and space.	可用声部和场地由游戏最终确认。	hPD
+Gathering materials	正在备料	hPD
 Gathering the first batch takes a moment.	先备齐第一批只需片刻。	hPD
 Gathering the first batch takes about {d} days.	先备齐第一批大约需要 {d1} 日。	hPtD
 Gathering the first batch takes about {d} hours.	先备齐第一批大约需要 {d1} 小时。	hPtD
@@ -4103,6 +4109,7 @@ I can start while you wait.	我现在就能开工，你可以在这里等。	hPD
 I can stay here and go through the lesson with you.	我可以留在这儿跟你上这堂课。	hPD
 I can stay here safely.	我可以安全地留在这里。	hPD
 I can supply {s}. Shall I gather the materials?	我能提供{s1}。需要我去备料吗？	hPtD
+I can take only the coins recognized here.	我只能收本地通行的钱币。	hPD
 I can take this on if we agree on the terms.	条件谈好，我就能接下这单。	hPD
 I can take this order.	这单我能接。	hPD
 I can tell you about a performance of your work {s}.	我想告诉你，有人演出了你的作品《{s1}》。	hPtD
@@ -4128,6 +4135,7 @@ I completed a lesson in {s}.	我完成过一堂{s1}课。	hPtD
 I copied this passage. Let me read it to you.	这段文字是我抄的，我念给你听。	hPD
 I could follow the passage on {s}.	关于{s1}的那一段，我能读懂。	hPtD
 I could hardly speak. I was so relieved to see them.	我当时一句话都说不出来。等缓过神，心里那块石头才落下。	hPD
+I could not complete the exchange.	这笔交易没能完成。	hPD
 I could not complete the exchange. Your coins are returned.	这笔买卖没做成，钱已退给你。	hPD
 I could not find those wares.	这批货我没找到。	hPD
 I could not secure the original coins for this order.	我还没能收妥这笔订单的钱币。	hPD
@@ -5068,6 +5076,7 @@ I would like to help.	我愿意帮忙。	hPD
 I would like to know what those who faced it learned.	我想知道与它打过交道的人学到了什么。	hPD
 I would like to know you better before we make an arrangement.	等我和你熟悉一点，再谈这件事吧。	hPD
 I would like to learn from you.	我想跟你学一门技艺。	hPD
+I would like to pay for the shipment.	我要付钱提这批货。	hPD
 I would need another {d} in goods or coin for that load.	这些货，再添上值{d1}的钱物才成。	hPtD
 I would need at least {d} for everything you selected. You offered {d}.	你选的东西合计至少要 {d1}。你只出了 {d2}。	hPtD
 I would rather keep my distance from you.	我还是想离你远一点。	hPD
@@ -5193,6 +5202,7 @@ Making one batch takes a moment.	制作一批只需片刻。	hPD
 Making one batch takes about {d} days.	制作一批大约需要 {d1} 日。	hPtD
 Making one batch takes about {d} hours.	制作一批大约需要 {d1} 小时。	hPtD
 Making one batch takes about {d} minutes.	制作一批大约需要 {d1} 分钟。	hPtD
+Making the item	正在制作物品	hPD
 Manuscripts	手稿	hPD
 May I ask more about those troubles?	刚才说的烦恼，还能再谈谈吗？	hPD
 May I ask you about learning?	我能向你请教吗？	hPD
@@ -5716,7 +5726,9 @@ See what you notice the next time it comes up.	下回遇到这样的事，看看
 Seeing you perform again would be a pleasure.	下回你再演出，我还想来听。	hPD
 Seek another teacher for further instruction.	请向另一位老师请教。	hPD
 Select a suitable item to hand over.	请选择一件符合要求的物品交付。	hPD
+Select only the whole order for this price.	这个价钱只对应这一整批订货，请勿多选或少选。	hPD
 Select the goods you want to place on the ground.	先选好要放在地上的货物。	hPD
+Select the whole order and offer only the agreed coins.	请选中整批订货，并只给出约定的钱币。	hPD
 Settled loan for {s}	已结清《{s1}》的借约	hPtD
 Settled with compensation	已交付赔偿	hPD
 Settled with negotiated compensation	已协商赔付	hPD
@@ -6317,6 +6329,7 @@ The traveler saw them at {e}.	那位旅人在{e1}亲眼见到了人。	hPtD
 The volunteer reached the agreed site.	志愿者到了约定查访的地方。	hPD
 The volunteer reported the visit to the authorized resident.	志愿者向有权收报的居民回报了查访经过。	hPD
 The wares must be sold on their own account.	这批寄售货得单独结账。	hPD
+The whole order comes to exactly {d} in coins.	这整批货正好是 {d1} 钱币。	hPtD
 The work {s} was written.	《{s1}》写成了。	hPtD
 The workmanship is as fine as I hoped.	这做工确实和我想的一样精巧。	hPD
 The workmanship is what interests me.	我最想了解的是它的工艺。	hPD

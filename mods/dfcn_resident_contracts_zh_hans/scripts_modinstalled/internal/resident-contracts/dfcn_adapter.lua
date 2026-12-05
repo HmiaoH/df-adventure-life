@@ -4,7 +4,13 @@ local components=reqscript('internal/resident-contracts/components')
 local EXTENSION_ID='dfcn_resident_contracts_zh_hans'
 local PLAYABLE={'arts','interaction','trade-orders','work'}
 local PLUGIN_ASSETS={
-    ['trade-orders']={'dfcn/translations.tsv','dfcn/rulesets/zh-Hans/resident_contracts.toml'},
+    ['trade-orders']={
+        'dfcn/translations.tsv',
+        'dfcn/rulesets/zh-Hans/resident_contracts.toml',
+        'dfcn/rulesets/zh-Hans/resident_contracts/words.toml',
+        'dfcn/rulesets/zh-Hans/resident_contracts/crafts.toml',
+        'dfcn/rulesets/zh-Hans/resident_contracts/item_name.toml',
+    },
     work={
         'dfcn/translations.tsv',
         'dfcn/rulesets/zh-Hans/resident_contracts.toml',

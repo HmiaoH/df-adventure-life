@@ -8,7 +8,7 @@
 [DESCRIPTION:Standalone Simplified Chinese DFCN extension that automatically detects and adapts to installed Adventure Life mods.]
 
 [STEAM_TITLE:Adventure Life - Simplified Chinese (DFCN)]
-[STEAM_DESCRIPTION:Standalone Simplified Chinese localization extension for the Adventure Life suite (Requires DFCN). Automatically detects whichever Adventure Life mods are installed (Work & Build, Book & Art, Order & Job, or any combination) and provides scoped DFCN dictionaries and rulesets without requiring world-generation activation. Run resident-contracts l10n or resident-contracts status in DFHack to verify detected mods.]
+[STEAM_DESCRIPTION:Standalone Simplified Chinese localization extension for the Adventure Life suite (Requires DFCN). Automatically detects whichever Adventure Life mods are installed (Work & Build, Trade & Orders, Book & Art, Order & Job, or any combination) and provides scoped DFCN dictionaries and rulesets without requiring world-generation activation. Run resident-contracts l10n or resident-contracts status in DFHack to verify detected mods.]
 [STEAM_TAG:mod]
 [STEAM_TAG:ui]
 [STEAM_TAG:qol]
